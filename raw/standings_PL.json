@@ -60,46 +60,46 @@
      "won": 6
     },
     {
+     "draw": 5,
+     "gd": 13,
+     "lost": 2,
+     "played": 12,
+     "points": 20,
+     "rank": 5,
+     "team": {
+      "id": 402,
+      "name": "Brentford FC",
+      "shortName": "Brentford"
+     },
+     "won": 5
+    },
+    {
+     "draw": 5,
+     "gd": 8,
+     "lost": 2,
+     "played": 12,
+     "points": 20,
+     "rank": 6,
+     "team": {
+      "id": 341,
+      "name": "Leeds United FC",
+      "shortName": "Leeds United"
+     },
+     "won": 5
+    },
+    {
      "draw": 3,
      "gd": 4,
      "lost": 3,
      "played": 11,
      "points": 18,
-     "rank": 5,
+     "rank": 7,
      "team": {
       "id": 1044,
       "name": "AFC Bournemouth",
       "shortName": "Bournemouth"
      },
      "won": 5
-    },
-    {
-     "draw": 5,
-     "gd": 9,
-     "lost": 2,
-     "played": 11,
-     "points": 17,
-     "rank": 6,
-     "team": {
-      "id": 402,
-      "name": "Brentford FC",
-      "shortName": "Brentford"
-     },
-     "won": 4
-    },
-    {
-     "draw": 5,
-     "gd": 5,
-     "lost": 2,
-     "played": 11,
-     "points": 17,
-     "rank": 7,
-     "team": {
-      "id": 341,
-      "name": "Leeds United FC",
-      "shortName": "Leeds United"
-     },
-     "won": 4
     },
     {
      "draw": 1,
@@ -144,30 +144,30 @@
      "won": 4
     },
     {
-     "draw": 5,
-     "gd": 2,
+     "draw": 6,
+     "gd": -3,
      "lost": 3,
-     "played": 11,
-     "points": 14,
+     "played": 12,
+     "points": 15,
      "rank": 11,
      "team": {
-      "id": 322,
-      "name": "Hull City AFC",
-      "shortName": "Hull City"
+      "id": 58,
+      "name": "Aston Villa FC",
+      "shortName": "Aston Villa"
      },
      "won": 3
     },
     {
      "draw": 5,
-     "gd": -3,
+     "gd": 2,
      "lost": 3,
      "played": 11,
      "points": 14,
      "rank": 12,
      "team": {
-      "id": 58,
-      "name": "Aston Villa FC",
-      "shortName": "Aston Villa"
+      "id": 322,
+      "name": "Hull City AFC",
+      "shortName": "Hull City"
      },
      "won": 3
     },
@@ -200,12 +200,26 @@
      "won": 3
     },
     {
-     "draw": 0,
-     "gd": -8,
-     "lost": 7,
-     "played": 11,
+     "draw": 3,
+     "gd": -7,
+     "lost": 6,
+     "played": 12,
      "points": 12,
      "rank": 15,
+     "team": {
+      "id": 349,
+      "name": "Ipswich Town FC",
+      "shortName": "Ipswich Town"
+     },
+     "won": 3
+    },
+    {
+     "draw": 0,
+     "gd": -11,
+     "lost": 8,
+     "played": 12,
+     "points": 12,
+     "rank": 16,
      "team": {
       "id": 1076,
       "name": "Coventry City FC",
@@ -219,27 +233,13 @@
      "lost": 4,
      "played": 11,
      "points": 11,
-     "rank": 16,
+     "rank": 17,
      "team": {
       "id": 63,
       "name": "Fulham FC",
       "shortName": "Fulham"
      },
      "won": 2
-    },
-    {
-     "draw": 2,
-     "gd": -7,
-     "lost": 6,
-     "played": 11,
-     "points": 11,
-     "rank": 17,
-     "team": {
-      "id": 349,
-      "name": "Ipswich Town FC",
-      "shortName": "Ipswich Town"
-     },
-     "won": 3
     },
     {
      "draw": 3,
@@ -257,9 +257,9 @@
     },
     {
      "draw": 5,
-     "gd": -9,
-     "lost": 5,
-     "played": 11,
+     "gd": -13,
+     "lost": 6,
+     "played": 12,
      "points": 8,
      "rank": 19,
      "team": {

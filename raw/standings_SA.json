@@ -5,15 +5,29 @@
    "rows": [
     {
      "draw": 2,
-     "gd": 19,
+     "gd": 20,
      "lost": 0,
-     "played": 12,
-     "points": 32,
+     "played": 13,
+     "points": 35,
      "rank": 1,
      "team": {
       "id": 110,
       "name": "SS Lazio",
       "shortName": "Lazio"
+     },
+     "won": 11
+    },
+    {
+     "draw": 2,
+     "gd": 19,
+     "lost": 1,
+     "played": 13,
+     "points": 32,
+     "rank": 2,
+     "team": {
+      "id": 108,
+      "name": "FC Internazionale Milano",
+      "shortName": "Inter"
      },
      "won": 10
     },
@@ -23,25 +37,11 @@
      "lost": 0,
      "played": 12,
      "points": 30,
-     "rank": 2,
+     "rank": 3,
      "team": {
       "id": 100,
       "name": "AS Roma",
       "shortName": "Roma"
-     },
-     "won": 9
-    },
-    {
-     "draw": 2,
-     "gd": 15,
-     "lost": 1,
-     "played": 12,
-     "points": 29,
-     "rank": 3,
-     "team": {
-      "id": 108,
-      "name": "FC Internazionale Milano",
-      "shortName": "Inter"
      },
      "won": 9
     },
@@ -74,30 +74,30 @@
      "won": 8
     },
     {
+     "draw": 2,
+     "gd": 8,
+     "lost": 4,
+     "played": 13,
+     "points": 23,
+     "rank": 6,
+     "team": {
+      "id": 470,
+      "name": "Frosinone Calcio",
+      "shortName": "Frosinone"
+     },
+     "won": 7
+    },
+    {
      "draw": 3,
      "gd": 7,
      "lost": 3,
      "played": 12,
      "points": 21,
-     "rank": 6,
+     "rank": 7,
      "team": {
       "id": 109,
       "name": "Juventus FC",
       "shortName": "Juventus"
-     },
-     "won": 6
-    },
-    {
-     "draw": 2,
-     "gd": 5,
-     "lost": 4,
-     "played": 12,
-     "points": 20,
-     "rank": 7,
-     "team": {
-      "id": 470,
-      "name": "Frosinone Calcio",
-      "shortName": "Frosinone"
      },
      "won": 6
     },
@@ -131,9 +131,9 @@
     },
     {
      "draw": 1,
-     "gd": -3,
-     "lost": 6,
-     "played": 12,
+     "gd": -7,
+     "lost": 7,
+     "played": 13,
      "points": 16,
      "rank": 10,
      "team": {
@@ -173,9 +173,9 @@
     },
     {
      "draw": 2,
-     "gd": -3,
-     "lost": 6,
-     "played": 12,
+     "gd": -4,
+     "lost": 7,
+     "played": 13,
      "points": 14,
      "rank": 13,
      "team": {
@@ -229,29 +229,29 @@
     },
     {
      "draw": 2,
-     "gd": -12,
+     "gd": -15,
      "lost": 8,
      "played": 12,
      "points": 8,
      "rank": 17,
      "team": {
-      "id": 112,
-      "name": "Parma Calcio 1913",
-      "shortName": "Parma"
+      "id": 471,
+      "name": "US Sassuolo Calcio",
+      "shortName": "Sassuolo"
      },
      "won": 2
     },
     {
      "draw": 2,
      "gd": -15,
-     "lost": 8,
-     "played": 12,
+     "lost": 9,
+     "played": 13,
      "points": 8,
      "rank": 18,
      "team": {
-      "id": 471,
-      "name": "US Sassuolo Calcio",
-      "shortName": "Sassuolo"
+      "id": 112,
+      "name": "Parma Calcio 1913",
+      "shortName": "Parma"
      },
      "won": 2
     },

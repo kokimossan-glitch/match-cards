@@ -2099,6 +2099,111 @@
    "stage": "REGULAR_SEASON",
    "status": "FINISHED",
    "utcDate": "2026-11-27T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 546,
+    "name": "Racing Club de Lens",
+    "shortName": "RC Lens"
+   },
+   "home": {
+    "id": 532,
+    "name": "Angers SCO",
+    "shortName": "Angers SCO"
+   },
+   "id": 559612,
+   "matchday": 12,
+   "score": {
+    "away": 5,
+    "home": 2
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-11-28T16:15:00Z"
+  },
+  {
+   "away": {
+    "id": 521,
+    "name": "Lille OSC",
+    "shortName": "Lille"
+   },
+   "home": {
+    "id": 535,
+    "name": "Le Mans FC",
+    "shortName": "Le Mans"
+   },
+   "id": 559617,
+   "matchday": 12,
+   "score": {
+    "away": 1,
+    "home": 2
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-11-28T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 531,
+    "name": "ES Troyes AC",
+    "shortName": "Troyes"
+   },
+   "home": {
+    "id": 522,
+    "name": "OGC Nice",
+    "shortName": "Nice"
+   },
+   "id": 559620,
+   "matchday": 12,
+   "score": {
+    "away": 1,
+    "home": 4
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-11-28T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 576,
+    "name": "RC Strasbourg Alsace",
+    "shortName": "Strasbourg"
+   },
+   "home": {
+    "id": 533,
+    "name": "Le Havre AC",
+    "shortName": "Le Havre"
+   },
+   "id": 559613,
+   "matchday": 12,
+   "score": {
+    "away": 3,
+    "home": 1
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-11-28T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 525,
+    "name": "FC Lorient",
+    "shortName": "Lorient"
+   },
+   "home": {
+    "id": 524,
+    "name": "Paris Saint-Germain FC",
+    "shortName": "PSG"
+   },
+   "id": 559614,
+   "matchday": 12,
+   "score": {
+    "away": 0,
+    "home": 2
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-11-28T19:45:00Z"
   }
  ]
 }

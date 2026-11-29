@@ -18,12 +18,26 @@
      "won": 12
     },
     {
-     "draw": 0,
-     "gd": 22,
+     "draw": 1,
+     "gd": 17,
      "lost": 2,
-     "played": 13,
-     "points": 33,
+     "played": 14,
+     "points": 34,
      "rank": 2,
+     "team": {
+      "id": 78,
+      "name": "Club Atlético de Madrid",
+      "shortName": "Atleti"
+     },
+     "won": 11
+    },
+    {
+     "draw": 0,
+     "gd": 21,
+     "lost": 3,
+     "played": 14,
+     "points": 33,
+     "rank": 3,
      "team": {
       "id": 86,
       "name": "Real Madrid CF",
@@ -32,24 +46,10 @@
      "won": 11
     },
     {
-     "draw": 1,
-     "gd": 16,
-     "lost": 2,
-     "played": 13,
-     "points": 31,
-     "rank": 3,
-     "team": {
-      "id": 78,
-      "name": "Club Atlético de Madrid",
-      "shortName": "Atleti"
-     },
-     "won": 10
-    },
-    {
      "draw": 3,
-     "gd": 5,
-     "lost": 2,
-     "played": 13,
+     "gd": 4,
+     "lost": 3,
+     "played": 14,
      "points": 27,
      "rank": 4,
      "team": {
@@ -89,45 +89,45 @@
     },
     {
      "draw": 4,
-     "gd": -2,
+     "gd": 4,
      "lost": 4,
      "played": 13,
      "points": 19,
      "rank": 7,
+     "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic"
+     },
+     "won": 5
+    },
+    {
+     "draw": 4,
+     "gd": 1,
+     "lost": 5,
+     "played": 14,
+     "points": 19,
+     "rank": 8,
+     "team": {
+      "id": 263,
+      "name": "Deportivo Alavés",
+      "shortName": "Alavés"
+     },
+     "won": 5
+    },
+    {
+     "draw": 4,
+     "gd": -2,
+     "lost": 4,
+     "played": 13,
+     "points": 19,
+     "rank": 9,
      "team": {
       "id": 559,
       "name": "Sevilla FC",
       "shortName": "Sevilla FC"
      },
      "won": 5
-    },
-    {
-     "draw": 4,
-     "gd": 3,
-     "lost": 4,
-     "played": 12,
-     "points": 16,
-     "rank": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic"
-     },
-     "won": 4
-    },
-    {
-     "draw": 4,
-     "gd": 0,
-     "lost": 5,
-     "played": 13,
-     "points": 16,
-     "rank": 9,
-     "team": {
-      "id": 263,
-      "name": "Deportivo Alavés",
-      "shortName": "Alavés"
-     },
-     "won": 4
     },
     {
      "draw": 3,
@@ -173,11 +173,25 @@
     },
     {
      "draw": 3,
-     "gd": -10,
+     "gd": -6,
      "lost": 6,
      "played": 13,
      "points": 15,
      "rank": 13,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano"
+     },
+     "won": 4
+    },
+    {
+     "draw": 3,
+     "gd": -10,
+     "lost": 6,
+     "played": 13,
+     "points": 15,
+     "rank": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
@@ -191,7 +205,7 @@
      "lost": 4,
      "played": 13,
      "points": 13,
-     "rank": 14,
+     "rank": 15,
      "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
@@ -205,27 +219,13 @@
      "lost": 6,
      "played": 14,
      "points": 12,
-     "rank": 15,
+     "rank": 16,
      "team": {
       "id": 88,
       "name": "Levante UD",
       "shortName": "Levante"
      },
      "won": 2
-    },
-    {
-     "draw": 3,
-     "gd": -7,
-     "lost": 6,
-     "played": 12,
-     "points": 12,
-     "rank": 16,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano"
-     },
-     "won": 3
     },
     {
      "draw": 3,
@@ -257,9 +257,9 @@
     },
     {
      "draw": 5,
-     "gd": -6,
-     "lost": 6,
-     "played": 13,
+     "gd": -7,
+     "lost": 7,
+     "played": 14,
      "points": 11,
      "rank": 19,
      "team": {
@@ -271,9 +271,9 @@
     },
     {
      "draw": 5,
-     "gd": -15,
-     "lost": 8,
-     "played": 13,
+     "gd": -16,
+     "lost": 9,
+     "played": 14,
      "points": 5,
      "rank": 20,
      "team": {

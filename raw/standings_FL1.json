@@ -5,17 +5,17 @@
    "rows": [
     {
      "draw": 2,
-     "gd": 13,
+     "gd": 15,
      "lost": 1,
-     "played": 11,
-     "points": 26,
+     "played": 12,
+     "points": 29,
      "rank": 1,
      "team": {
       "id": 524,
       "name": "Paris Saint-Germain FC",
       "shortName": "PSG"
      },
-     "won": 8
+     "won": 9
     },
     {
      "draw": 2,
@@ -47,9 +47,9 @@
     },
     {
      "draw": 3,
-     "gd": 6,
-     "lost": 2,
-     "played": 11,
+     "gd": 5,
+     "lost": 3,
+     "played": 12,
      "points": 21,
      "rank": 4,
      "team": {
@@ -74,12 +74,26 @@
      "won": 6
     },
     {
+     "draw": 2,
+     "gd": 5,
+     "lost": 4,
+     "played": 12,
+     "points": 20,
+     "rank": 6,
+     "team": {
+      "id": 522,
+      "name": "OGC Nice",
+      "shortName": "Nice"
+     },
+     "won": 6
+    },
+    {
      "draw": 0,
      "gd": 7,
      "lost": 5,
      "played": 11,
      "points": 18,
-     "rank": 6,
+     "rank": 7,
      "team": {
       "id": 516,
       "name": "Olympique de Marseille",
@@ -89,15 +103,15 @@
     },
     {
      "draw": 2,
-     "gd": 2,
-     "lost": 4,
-     "played": 11,
+     "gd": 5,
+     "lost": 5,
+     "played": 12,
      "points": 17,
-     "rank": 7,
+     "rank": 8,
      "team": {
-      "id": 522,
-      "name": "OGC Nice",
-      "shortName": "Nice"
+      "id": 546,
+      "name": "Racing Club de Lens",
+      "shortName": "RC Lens"
      },
      "won": 5
     },
@@ -107,7 +121,7 @@
      "lost": 2,
      "played": 11,
      "points": 17,
-     "rank": 8,
+     "rank": 9,
      "team": {
       "id": 548,
       "name": "AS Monaco FC",
@@ -121,7 +135,7 @@
      "lost": 4,
      "played": 11,
      "points": 17,
-     "rank": 9,
+     "rank": 10,
      "team": {
       "id": 529,
       "name": "Stade Rennais FC 1901",
@@ -131,29 +145,15 @@
     },
     {
      "draw": 4,
-     "gd": 1,
-     "lost": 3,
-     "played": 11,
+     "gd": -1,
+     "lost": 4,
+     "played": 12,
      "points": 16,
-     "rank": 10,
+     "rank": 11,
      "team": {
       "id": 525,
       "name": "FC Lorient",
       "shortName": "Lorient"
-     },
-     "won": 4
-    },
-    {
-     "draw": 2,
-     "gd": 2,
-     "lost": 5,
-     "played": 11,
-     "points": 14,
-     "rank": 11,
-     "team": {
-      "id": 546,
-      "name": "Racing Club de Lens",
-      "shortName": "RC Lens"
      },
      "won": 4
     },
@@ -173,31 +173,31 @@
     },
     {
      "draw": 5,
-     "gd": -6,
+     "gd": -5,
      "lost": 4,
-     "played": 11,
-     "points": 11,
+     "played": 12,
+     "points": 14,
      "rank": 13,
      "team": {
       "id": 535,
       "name": "Le Mans FC",
       "shortName": "Le Mans"
      },
-     "won": 2
+     "won": 3
     },
     {
-     "draw": 2,
-     "gd": -8,
-     "lost": 6,
-     "played": 11,
-     "points": 11,
+     "draw": 1,
+     "gd": -3,
+     "lost": 7,
+     "played": 12,
+     "points": 13,
      "rank": 14,
      "team": {
-      "id": 531,
-      "name": "ES Troyes AC",
-      "shortName": "Troyes"
+      "id": 576,
+      "name": "RC Strasbourg Alsace",
+      "shortName": "Strasbourg"
      },
-     "won": 3
+     "won": 4
     },
     {
      "draw": 2,
@@ -214,24 +214,24 @@
      "won": 3
     },
     {
-     "draw": 1,
-     "gd": -5,
+     "draw": 2,
+     "gd": -11,
      "lost": 7,
-     "played": 11,
-     "points": 10,
+     "played": 12,
+     "points": 11,
      "rank": 16,
      "team": {
-      "id": 576,
-      "name": "RC Strasbourg Alsace",
-      "shortName": "Strasbourg"
+      "id": 531,
+      "name": "ES Troyes AC",
+      "shortName": "Troyes"
      },
      "won": 3
     },
     {
      "draw": 2,
-     "gd": -14,
-     "lost": 7,
-     "played": 11,
+     "gd": -17,
+     "lost": 8,
+     "played": 12,
      "points": 8,
      "rank": 17,
      "team": {
@@ -243,9 +243,9 @@
     },
     {
      "draw": 2,
-     "gd": -15,
-     "lost": 9,
-     "played": 11,
+     "gd": -17,
+     "lost": 10,
+     "played": 12,
      "points": 2,
      "rank": 18,
      "team": {

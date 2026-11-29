@@ -18,11 +18,11 @@
      "won": 7
     },
     {
-     "draw": 4,
+     "draw": 5,
      "gd": 20,
      "lost": 0,
-     "played": 10,
-     "points": 22,
+     "played": 11,
+     "points": 23,
      "rank": 2,
      "team": {
       "id": 5,
@@ -88,11 +88,11 @@
      "won": 5
     },
     {
-     "draw": 3,
+     "draw": 4,
      "gd": -4,
      "lost": 3,
-     "played": 10,
-     "points": 15,
+     "played": 11,
+     "points": 16,
      "rank": 7,
      "team": {
       "id": 19,
@@ -102,11 +102,11 @@
      "won": 4
     },
     {
-     "draw": 1,
+     "draw": 2,
      "gd": 0,
      "lost": 5,
-     "played": 10,
-     "points": 13,
+     "played": 11,
+     "points": 14,
      "rank": 8,
      "team": {
       "id": 10,
@@ -116,16 +116,72 @@
      "won": 4
     },
     {
-     "draw": 1,
-     "gd": -2,
-     "lost": 5,
-     "played": 10,
+     "draw": 4,
+     "gd": 1,
+     "lost": 4,
+     "played": 11,
      "points": 13,
      "rank": 9,
+     "team": {
+      "id": 1,
+      "name": "1. FC Köln",
+      "shortName": "1. FC Köln"
+     },
+     "won": 3
+    },
+    {
+     "draw": 4,
+     "gd": 0,
+     "lost": 4,
+     "played": 11,
+     "points": 13,
+     "rank": 10,
+     "team": {
+      "id": 29,
+      "name": "SC Paderborn 07",
+      "shortName": "SC Paderborn"
+     },
+     "won": 3
+    },
+    {
+     "draw": 1,
+     "gd": -2,
+     "lost": 6,
+     "played": 11,
+     "points": 13,
+     "rank": 11,
+     "team": {
+      "id": 15,
+      "name": "1. FSV Mainz 05",
+      "shortName": "Mainz"
+     },
+     "won": 4
+    },
+    {
+     "draw": 1,
+     "gd": -7,
+     "lost": 6,
+     "played": 11,
+     "points": 13,
+     "rank": 12,
      "team": {
       "id": 719,
       "name": "SV 07 Elversberg",
       "shortName": "Elversberg"
+     },
+     "won": 4
+    },
+    {
+     "draw": 1,
+     "gd": -14,
+     "lost": 6,
+     "played": 11,
+     "points": 13,
+     "rank": 13,
+     "team": {
+      "id": 7,
+      "name": "Hamburger SV",
+      "shortName": "HSV"
      },
      "won": 4
     },
@@ -135,7 +191,7 @@
      "lost": 4,
      "played": 10,
      "points": 12,
-     "rank": 10,
+     "rank": 14,
      "team": {
       "id": 16,
       "name": "FC Augsburg",
@@ -149,7 +205,7 @@
      "lost": 6,
      "played": 10,
      "points": 12,
-     "rank": 11,
+     "rank": 15,
      "team": {
       "id": 2,
       "name": "TSG 1899 Hoffenheim",
@@ -158,66 +214,10 @@
      "won": 4
     },
     {
-     "draw": 0,
-     "gd": -14,
+     "draw": 4,
+     "gd": -13,
      "lost": 6,
-     "played": 10,
-     "points": 12,
-     "rank": 12,
-     "team": {
-      "id": 7,
-      "name": "Hamburger SV",
-      "shortName": "HSV"
-     },
-     "won": 4
-    },
-    {
-     "draw": 1,
-     "gd": -3,
-     "lost": 6,
-     "played": 10,
-     "points": 10,
-     "rank": 13,
-     "team": {
-      "id": 15,
-      "name": "1. FSV Mainz 05",
-      "shortName": "Mainz"
-     },
-     "won": 3
-    },
-    {
-     "draw": 4,
-     "gd": -4,
-     "lost": 4,
-     "played": 10,
-     "points": 10,
-     "rank": 14,
-     "team": {
-      "id": 1,
-      "name": "1. FC Köln",
-      "shortName": "1. FC Köln"
-     },
-     "won": 2
-    },
-    {
-     "draw": 4,
-     "gd": -7,
-     "lost": 4,
-     "played": 10,
-     "points": 10,
-     "rank": 15,
-     "team": {
-      "id": 29,
-      "name": "SC Paderborn 07",
-      "shortName": "SC Paderborn"
-     },
-     "won": 2
-    },
-    {
-     "draw": 4,
-     "gd": -6,
-     "lost": 5,
-     "played": 10,
+     "played": 11,
      "points": 7,
      "rank": 16,
      "team": {
@@ -229,9 +229,9 @@
     },
     {
      "draw": 4,
-     "gd": -18,
-     "lost": 5,
-     "played": 10,
+     "gd": -19,
+     "lost": 6,
+     "played": 11,
      "points": 7,
      "rank": 17,
      "team": {
