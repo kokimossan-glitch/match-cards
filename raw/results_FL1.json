@@ -2204,6 +2204,69 @@
    "stage": "REGULAR_SEASON",
    "status": "FINISHED",
    "utcDate": "2026-11-28T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 516,
+    "name": "Olympique de Marseille",
+    "shortName": "Marseille"
+   },
+   "home": {
+    "id": 519,
+    "name": "AJ Auxerre",
+    "shortName": "Auxerre"
+   },
+   "id": 559619,
+   "matchday": 12,
+   "score": {
+    "away": 2,
+    "home": 0
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-11-29T14:00:00Z"
+  },
+  {
+   "away": {
+    "id": 529,
+    "name": "Stade Rennais FC 1901",
+    "shortName": "Stade Rennais"
+   },
+   "home": {
+    "id": 511,
+    "name": "Toulouse FC",
+    "shortName": "Toulouse"
+   },
+   "id": 559618,
+   "matchday": 12,
+   "score": {
+    "away": 2,
+    "home": 3
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-11-29T16:15:00Z"
+  },
+  {
+   "away": {
+    "id": 548,
+    "name": "AS Monaco FC",
+    "shortName": "Monaco"
+   },
+   "home": {
+    "id": 523,
+    "name": "Olympique Lyonnais",
+    "shortName": "Olympique Lyon"
+   },
+   "id": 559615,
+   "matchday": 12,
+   "score": {
+    "away": 3,
+    "home": 1
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-11-29T19:45:00Z"
   }
  ]
 }

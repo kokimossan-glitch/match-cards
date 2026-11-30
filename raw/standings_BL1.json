@@ -5,9 +5,9 @@
    "rows": [
     {
      "draw": 3,
-     "gd": 10,
-     "lost": 0,
-     "played": 10,
+     "gd": 9,
+     "lost": 1,
+     "played": 11,
      "points": 24,
      "rank": 1,
      "team": {
@@ -32,11 +32,11 @@
      "won": 6
     },
     {
-     "draw": 1,
+     "draw": 2,
      "gd": 11,
      "lost": 2,
-     "played": 10,
-     "points": 22,
+     "played": 11,
+     "points": 23,
      "rank": 3,
      "team": {
       "id": 17,
@@ -46,11 +46,11 @@
      "won": 7
     },
     {
-     "draw": 0,
+     "draw": 1,
      "gd": 18,
      "lost": 3,
-     "played": 10,
-     "points": 21,
+     "played": 11,
+     "points": 22,
      "rank": 4,
      "team": {
       "id": 721,
@@ -61,17 +61,17 @@
     },
     {
      "draw": 1,
-     "gd": 7,
+     "gd": 8,
      "lost": 3,
-     "played": 10,
-     "points": 19,
+     "played": 11,
+     "points": 22,
      "rank": 5,
      "team": {
       "id": 3,
       "name": "Bayer 04 Leverkusen",
       "shortName": "Leverkusen"
      },
-     "won": 6
+     "won": 7
     },
     {
      "draw": 4,
@@ -102,12 +102,26 @@
      "won": 4
     },
     {
+     "draw": 3,
+     "gd": 6,
+     "lost": 4,
+     "played": 11,
+     "points": 15,
+     "rank": 8,
+     "team": {
+      "id": 16,
+      "name": "FC Augsburg",
+      "shortName": "Augsburg"
+     },
+     "won": 4
+    },
+    {
      "draw": 2,
      "gd": 0,
      "lost": 5,
      "played": 11,
      "points": 14,
-     "rank": 8,
+     "rank": 9,
      "team": {
       "id": 10,
       "name": "VfB Stuttgart",
@@ -121,7 +135,7 @@
      "lost": 4,
      "played": 11,
      "points": 13,
-     "rank": 9,
+     "rank": 10,
      "team": {
       "id": 1,
       "name": "1. FC Köln",
@@ -135,7 +149,7 @@
      "lost": 4,
      "played": 11,
      "points": 13,
-     "rank": 10,
+     "rank": 11,
      "team": {
       "id": 29,
       "name": "SC Paderborn 07",
@@ -149,7 +163,7 @@
      "lost": 6,
      "played": 11,
      "points": 13,
-     "rank": 11,
+     "rank": 12,
      "team": {
       "id": 15,
       "name": "1. FSV Mainz 05",
@@ -163,7 +177,7 @@
      "lost": 6,
      "played": 11,
      "points": 13,
-     "rank": 12,
+     "rank": 13,
      "team": {
       "id": 719,
       "name": "SV 07 Elversberg",
@@ -177,7 +191,7 @@
      "lost": 6,
      "played": 11,
      "points": 13,
-     "rank": 13,
+     "rank": 14,
      "team": {
       "id": 7,
       "name": "Hamburger SV",
@@ -186,24 +200,10 @@
      "won": 4
     },
     {
-     "draw": 3,
-     "gd": 2,
-     "lost": 4,
-     "played": 10,
-     "points": 12,
-     "rank": 14,
-     "team": {
-      "id": 16,
-      "name": "FC Augsburg",
-      "shortName": "Augsburg"
-     },
-     "won": 3
-    },
-    {
      "draw": 0,
-     "gd": -2,
-     "lost": 6,
-     "played": 10,
+     "gd": -6,
+     "lost": 7,
+     "played": 11,
      "points": 12,
      "rank": 15,
      "team": {

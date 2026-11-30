@@ -5,17 +5,17 @@
    "rows": [
     {
      "draw": 0,
-     "gd": 36,
+     "gd": 40,
      "lost": 1,
-     "played": 13,
-     "points": 36,
+     "played": 14,
+     "points": 39,
      "rank": 1,
      "team": {
       "id": 81,
       "name": "FC Barcelona",
       "shortName": "Barça"
      },
-     "won": 12
+     "won": 13
     },
     {
      "draw": 1,
@@ -60,12 +60,26 @@
      "won": 8
     },
     {
-     "draw": 1,
+     "draw": 4,
      "gd": 0,
-     "lost": 5,
-     "played": 13,
+     "lost": 4,
+     "played": 14,
      "points": 22,
      "rank": 5,
+     "team": {
+      "id": 559,
+      "name": "Sevilla FC",
+      "shortName": "Sevilla FC"
+     },
+     "won": 6
+    },
+    {
+     "draw": 1,
+     "gd": -2,
+     "lost": 6,
+     "played": 14,
+     "points": 22,
+     "rank": 6,
      "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
@@ -79,7 +93,7 @@
      "lost": 6,
      "played": 14,
      "points": 20,
-     "rank": 6,
+     "rank": 7,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -93,7 +107,7 @@
      "lost": 4,
      "played": 13,
      "points": 19,
-     "rank": 7,
+     "rank": 8,
      "team": {
       "id": 77,
       "name": "Athletic Club",
@@ -107,7 +121,7 @@
      "lost": 5,
      "played": 14,
      "points": 19,
-     "rank": 8,
+     "rank": 9,
      "team": {
       "id": 263,
       "name": "Deportivo Alavés",
@@ -116,30 +130,30 @@
      "won": 5
     },
     {
-     "draw": 4,
-     "gd": -2,
-     "lost": 4,
-     "played": 13,
-     "points": 19,
-     "rank": 9,
-     "team": {
-      "id": 559,
-      "name": "Sevilla FC",
-      "shortName": "Sevilla FC"
-     },
-     "won": 5
-    },
-    {
      "draw": 3,
-     "gd": 1,
+     "gd": 2,
      "lost": 6,
-     "played": 13,
-     "points": 15,
+     "played": 14,
+     "points": 18,
      "rank": 10,
      "team": {
       "id": 94,
       "name": "Villarreal CF",
       "shortName": "Villarreal"
+     },
+     "won": 5
+    },
+    {
+     "draw": 4,
+     "gd": -10,
+     "lost": 6,
+     "played": 14,
+     "points": 16,
+     "rank": 11,
+     "team": {
+      "id": 79,
+      "name": "CA Osasuna",
+      "shortName": "Osasuna"
      },
      "won": 4
     },
@@ -149,7 +163,7 @@
      "lost": 6,
      "played": 13,
      "points": 15,
-     "rank": 11,
+     "rank": 12,
      "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
@@ -159,11 +173,11 @@
     },
     {
      "draw": 6,
-     "gd": -1,
-     "lost": 4,
-     "played": 13,
+     "gd": -5,
+     "lost": 5,
+     "played": 14,
      "points": 15,
-     "rank": 12,
+     "rank": 13,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
@@ -177,7 +191,7 @@
      "lost": 6,
      "played": 13,
      "points": 15,
-     "rank": 13,
+     "rank": 14,
      "team": {
       "id": 87,
       "name": "Rayo Vallecano de Madrid",
@@ -186,24 +200,10 @@
      "won": 4
     },
     {
-     "draw": 3,
-     "gd": -10,
-     "lost": 6,
-     "played": 13,
-     "points": 15,
-     "rank": 14,
-     "team": {
-      "id": 79,
-      "name": "CA Osasuna",
-      "shortName": "Osasuna"
-     },
-     "won": 4
-    },
-    {
      "draw": 7,
-     "gd": -1,
-     "lost": 4,
-     "played": 13,
+     "gd": -2,
+     "lost": 5,
+     "played": 14,
      "points": 13,
      "rank": 15,
      "team": {
@@ -214,32 +214,32 @@
      "won": 2
     },
     {
-     "draw": 6,
-     "gd": -7,
-     "lost": 6,
-     "played": 14,
-     "points": 12,
-     "rank": 16,
-     "team": {
-      "id": 88,
-      "name": "Levante UD",
-      "shortName": "Levante"
-     },
-     "won": 2
-    },
-    {
-     "draw": 3,
+     "draw": 4,
      "gd": -11,
      "lost": 7,
-     "played": 13,
-     "points": 12,
-     "rank": 17,
+     "played": 14,
+     "points": 13,
+     "rank": 16,
      "team": {
       "id": 95,
       "name": "Valencia CF",
       "shortName": "Valencia"
      },
      "won": 3
+    },
+    {
+     "draw": 6,
+     "gd": -7,
+     "lost": 6,
+     "played": 14,
+     "points": 12,
+     "rank": 17,
+     "team": {
+      "id": 88,
+      "name": "Levante UD",
+      "shortName": "Levante"
+     },
+     "won": 2
     },
     {
      "draw": 3,
