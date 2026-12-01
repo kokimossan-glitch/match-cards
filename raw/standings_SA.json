@@ -46,32 +46,32 @@
      "won": 10
     },
     {
+     "draw": 3,
+     "gd": 15,
+     "lost": 1,
+     "played": 13,
+     "points": 30,
+     "rank": 4,
+     "team": {
+      "id": 98,
+      "name": "AC Milan",
+      "shortName": "Milan"
+     },
+     "won": 9
+    },
+    {
      "draw": 2,
      "gd": 13,
      "lost": 2,
      "played": 13,
      "points": 29,
-     "rank": 4,
+     "rank": 5,
      "team": {
       "id": 7397,
       "name": "Como 1907",
       "shortName": "Como 1907"
      },
      "won": 9
-    },
-    {
-     "draw": 3,
-     "gd": 14,
-     "lost": 1,
-     "played": 12,
-     "points": 27,
-     "rank": 5,
-     "team": {
-      "id": 98,
-      "name": "AC Milan",
-      "shortName": "Milan"
-     },
-     "won": 8
     },
     {
      "draw": 2,
@@ -130,12 +130,26 @@
      "won": 5
     },
     {
+     "draw": 3,
+     "gd": -2,
+     "lost": 5,
+     "played": 13,
+     "points": 18,
+     "rank": 10,
+     "team": {
+      "id": 102,
+      "name": "Atalanta BC",
+      "shortName": "Atalanta"
+     },
+     "won": 5
+    },
+    {
      "draw": 1,
      "gd": -7,
      "lost": 7,
      "played": 13,
      "points": 16,
-     "rank": 10,
+     "rank": 11,
      "team": {
       "id": 107,
       "name": "Genoa CFC",
@@ -145,31 +159,17 @@
     },
     {
      "draw": 1,
-     "gd": -7,
-     "lost": 6,
-     "played": 12,
+     "gd": -8,
+     "lost": 7,
+     "played": 13,
      "points": 16,
-     "rank": 11,
+     "rank": 12,
      "team": {
       "id": 104,
       "name": "Cagliari Calcio",
       "shortName": "Cagliari"
      },
      "won": 5
-    },
-    {
-     "draw": 3,
-     "gd": -3,
-     "lost": 5,
-     "played": 12,
-     "points": 15,
-     "rank": 12,
-     "team": {
-      "id": 102,
-      "name": "Atalanta BC",
-      "shortName": "Atalanta"
-     },
-     "won": 4
     },
     {
      "draw": 2,
@@ -201,9 +201,9 @@
     },
     {
      "draw": 1,
-     "gd": -13,
-     "lost": 8,
-     "played": 12,
+     "gd": -14,
+     "lost": 9,
+     "played": 13,
      "points": 10,
      "rank": 15,
      "team": {

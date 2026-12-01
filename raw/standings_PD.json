@@ -145,29 +145,29 @@
     },
     {
      "draw": 4,
-     "gd": -10,
+     "gd": 0,
      "lost": 6,
      "played": 14,
      "points": 16,
      "rank": 11,
      "team": {
-      "id": 79,
-      "name": "CA Osasuna",
-      "shortName": "Osasuna"
+      "id": 80,
+      "name": "RCD Espanyol de Barcelona",
+      "shortName": "Espanyol"
      },
      "won": 4
     },
     {
-     "draw": 3,
-     "gd": 0,
+     "draw": 4,
+     "gd": -10,
      "lost": 6,
-     "played": 13,
-     "points": 15,
+     "played": 14,
+     "points": 16,
      "rank": 12,
      "team": {
-      "id": 80,
-      "name": "RCD Espanyol de Barcelona",
-      "shortName": "Espanyol"
+      "id": 79,
+      "name": "CA Osasuna",
+      "shortName": "Osasuna"
      },
      "won": 4
     },
@@ -228,32 +228,32 @@
      "won": 3
     },
     {
-     "draw": 6,
-     "gd": -7,
-     "lost": 6,
-     "played": 14,
-     "points": 12,
-     "rank": 17,
-     "team": {
-      "id": 88,
-      "name": "Levante UD",
-      "shortName": "Levante"
-     },
-     "won": 2
-    },
-    {
-     "draw": 3,
+     "draw": 4,
      "gd": -13,
      "lost": 7,
-     "played": 13,
-     "points": 12,
-     "rank": 18,
+     "played": 14,
+     "points": 13,
+     "rank": 17,
      "team": {
       "id": 82,
       "name": "Getafe CF",
       "shortName": "Getafe"
      },
      "won": 3
+    },
+    {
+     "draw": 6,
+     "gd": -7,
+     "lost": 6,
+     "played": 14,
+     "points": 12,
+     "rank": 18,
+     "team": {
+      "id": 88,
+      "name": "Levante UD",
+      "shortName": "Levante"
+     },
+     "won": 2
     },
     {
      "draw": 5,
