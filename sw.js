@@ -1,7 +1,7 @@
 // Match Cards のサービスワーカー
 // 画面・エンブレム：保存したものを先に使う（すばやく開く・電波がなくても開ける）
 // 試合データ（data/app.json）：まずネットから取り、取れなければ保存した前回のデータ
-const VERSION = "mc-v1";
+const VERSION = "mc-v2";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
