@@ -186,12 +186,26 @@
      "won": 3
     },
     {
+     "draw": 0,
+     "gd": -9,
+     "lost": 8,
+     "played": 13,
+     "points": 15,
+     "rank": 14,
+     "team": {
+      "id": 1076,
+      "name": "Coventry City FC",
+      "shortName": "Coventry City"
+     },
+     "won": 5
+    },
+    {
      "draw": 3,
      "gd": -5,
      "lost": 6,
      "played": 12,
      "points": 12,
-     "rank": 14,
+     "rank": 15,
      "team": {
       "id": 351,
       "name": "Nottingham Forest FC",
@@ -201,31 +215,17 @@
     },
     {
      "draw": 3,
-     "gd": -7,
-     "lost": 6,
-     "played": 12,
+     "gd": -9,
+     "lost": 7,
+     "played": 13,
      "points": 12,
-     "rank": 15,
+     "rank": 16,
      "team": {
       "id": 349,
       "name": "Ipswich Town FC",
       "shortName": "Ipswich Town"
      },
      "won": 3
-    },
-    {
-     "draw": 0,
-     "gd": -11,
-     "lost": 8,
-     "played": 12,
-     "points": 12,
-     "rank": 16,
-     "team": {
-      "id": 1076,
-      "name": "Coventry City FC",
-      "shortName": "Coventry City"
-     },
-     "won": 4
     },
     {
      "draw": 5,
