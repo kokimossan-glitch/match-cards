@@ -566,10 +566,115 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2026-12-13T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 516,
+    "name": "Olympique de Marseille",
+    "shortName": "Marseille"
+   },
+   "home": {
+    "id": 512,
+    "name": "Stade Brestois 29",
+    "shortName": "Brest"
+   },
+   "id": 559587,
+   "matchday": 15,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-02T16:00:00Z"
+  },
+  {
+   "away": {
+    "id": 529,
+    "name": "Stade Rennais FC 1901",
+    "shortName": "Stade Rennais"
+   },
+   "home": {
+    "id": 531,
+    "name": "ES Troyes AC",
+    "shortName": "Troyes"
+   },
+   "id": 559588,
+   "matchday": 15,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-02T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 532,
+    "name": "Angers SCO",
+    "shortName": "Angers SCO"
+   },
+   "home": {
+    "id": 511,
+    "name": "Toulouse FC",
+    "shortName": "Toulouse"
+   },
+   "id": 559589,
+   "matchday": 15,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-02T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 522,
+    "name": "OGC Nice",
+    "shortName": "Nice"
+   },
+   "home": {
+    "id": 548,
+    "name": "AS Monaco FC",
+    "shortName": "Monaco"
+   },
+   "id": 559590,
+   "matchday": 15,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-02T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 519,
+    "name": "AJ Auxerre",
+    "shortName": "Auxerre"
+   },
+   "home": {
+    "id": 525,
+    "name": "FC Lorient",
+    "shortName": "Lorient"
+   },
+   "id": 559592,
+   "matchday": 15,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-02T20:00:00Z"
   }
  ],
  "window": {
-  "from": "2026-11-25",
-  "to": "2027-01-01"
+  "from": "2026-11-26",
+  "to": "2027-01-02"
  }
 }

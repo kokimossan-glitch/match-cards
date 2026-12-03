@@ -5,43 +5,43 @@
    "rows": [
     {
      "draw": 0,
-     "gd": 40,
+     "gd": 41,
      "lost": 1,
-     "played": 14,
-     "points": 39,
+     "played": 15,
+     "points": 42,
      "rank": 1,
      "team": {
       "id": 81,
       "name": "FC Barcelona",
       "shortName": "Barça"
      },
-     "won": 13
-    },
-    {
-     "draw": 1,
-     "gd": 17,
-     "lost": 2,
-     "played": 14,
-     "points": 34,
-     "rank": 2,
-     "team": {
-      "id": 78,
-      "name": "Club Atlético de Madrid",
-      "shortName": "Atleti"
-     },
-     "won": 11
+     "won": 14
     },
     {
      "draw": 0,
-     "gd": 21,
+     "gd": 25,
      "lost": 3,
-     "played": 14,
-     "points": 33,
-     "rank": 3,
+     "played": 15,
+     "points": 36,
+     "rank": 2,
      "team": {
       "id": 86,
       "name": "Real Madrid CF",
       "shortName": "Real Madrid"
+     },
+     "won": 12
+    },
+    {
+     "draw": 1,
+     "gd": 16,
+     "lost": 3,
+     "played": 15,
+     "points": 34,
+     "rank": 3,
+     "team": {
+      "id": 78,
+      "name": "Club Atlético de Madrid",
+      "shortName": "Atleti"
      },
      "won": 11
     },
@@ -75,9 +75,9 @@
     },
     {
      "draw": 1,
-     "gd": -2,
-     "lost": 6,
-     "played": 14,
+     "gd": -6,
+     "lost": 7,
+     "played": 15,
      "points": 22,
      "rank": 6,
      "team": {
