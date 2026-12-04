@@ -2708,6 +2708,27 @@
    "stage": "REGULAR_SEASON",
    "status": "FINISHED",
    "utcDate": "2026-12-02T20:15:00Z"
+  },
+  {
+   "away": {
+    "id": 63,
+    "name": "Fulham FC",
+    "shortName": "Fulham"
+   },
+   "home": {
+    "id": 73,
+    "name": "Tottenham Hotspur FC",
+    "shortName": "Tottenham"
+   },
+   "id": 560662,
+   "matchday": 13,
+   "score": {
+    "away": 1,
+    "home": 1
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-12-03T20:00:00Z"
   }
  ]
 }

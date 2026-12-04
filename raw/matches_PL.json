@@ -414,10 +414,10 @@
    "matchday": 13,
    "score": {
     "away": 1,
-    "home": 0
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "utcDate": "2026-12-03T20:00:00Z"
   },
   {
@@ -1637,10 +1637,52 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-02T17:30:00Z"
+  },
+  {
+   "away": {
+    "id": 67,
+    "name": "Newcastle United FC",
+    "shortName": "Newcastle"
+   },
+   "home": {
+    "id": 61,
+    "name": "Chelsea FC",
+    "shortName": "Chelsea"
+   },
+   "id": 560728,
+   "matchday": 19,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-03T14:00:00Z"
+  },
+  {
+   "away": {
+    "id": 73,
+    "name": "Tottenham Hotspur FC",
+    "shortName": "Tottenham"
+   },
+   "home": {
+    "id": 65,
+    "name": "Manchester City FC",
+    "shortName": "Man City"
+   },
+   "id": 560731,
+   "matchday": 19,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-03T16:30:00Z"
   }
  ],
  "window": {
-  "from": "2026-11-26",
-  "to": "2027-01-02"
+  "from": "2026-11-27",
+  "to": "2027-01-03"
  }
 }
