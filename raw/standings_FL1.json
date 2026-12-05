@@ -5,17 +5,17 @@
    "rows": [
     {
      "draw": 2,
-     "gd": 15,
+     "gd": 17,
      "lost": 1,
-     "played": 12,
-     "points": 29,
+     "played": 13,
+     "points": 32,
      "rank": 1,
      "team": {
       "id": 524,
       "name": "Paris Saint-Germain FC",
       "shortName": "PSG"
      },
-     "won": 9
+     "won": 10
     },
     {
      "draw": 2,
@@ -131,9 +131,9 @@
     },
     {
      "draw": 5,
-     "gd": 2,
-     "lost": 3,
-     "played": 12,
+     "gd": 0,
+     "lost": 4,
+     "played": 13,
      "points": 17,
      "rank": 10,
      "team": {

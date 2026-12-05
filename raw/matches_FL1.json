@@ -2,27 +2,6 @@
  "matches": [
   {
    "away": {
-    "id": 1045,
-    "name": "Paris FC",
-    "shortName": "Paris FC"
-   },
-   "home": {
-    "id": 512,
-    "name": "Stade Brestois 29",
-    "shortName": "Brest"
-   },
-   "id": 559616,
-   "matchday": 12,
-   "score": {
-    "away": 0,
-    "home": 1
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-11-27T19:45:00Z"
-  },
-  {
-   "away": {
     "id": 546,
     "name": "Racing Club de Lens",
     "shortName": "RC Lens"
@@ -203,11 +182,11 @@
    "id": 559609,
    "matchday": 13,
    "score": {
-    "away": null,
-    "home": null
+    "away": 2,
+    "home": 0
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-04T19:45:00Z"
   },
   {
@@ -758,7 +737,7 @@
   }
  ],
  "window": {
-  "from": "2026-11-27",
-  "to": "2027-01-03"
+  "from": "2026-11-28",
+  "to": "2027-01-04"
  }
 }

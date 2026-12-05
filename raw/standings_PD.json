@@ -88,12 +88,26 @@
      "won": 7
     },
     {
+     "draw": 5,
+     "gd": 1,
+     "lost": 5,
+     "played": 15,
+     "points": 20,
+     "rank": 7,
+     "team": {
+      "id": 263,
+      "name": "Deportivo Alavés",
+      "shortName": "Alavés"
+     },
+     "won": 5
+    },
+    {
      "draw": 2,
      "gd": -10,
      "lost": 6,
      "played": 14,
      "points": 20,
-     "rank": 7,
+     "rank": 8,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -107,25 +121,11 @@
      "lost": 4,
      "played": 13,
      "points": 19,
-     "rank": 8,
+     "rank": 9,
      "team": {
       "id": 77,
       "name": "Athletic Club",
       "shortName": "Athletic"
-     },
-     "won": 5
-    },
-    {
-     "draw": 4,
-     "gd": 1,
-     "lost": 5,
-     "played": 14,
-     "points": 19,
-     "rank": 9,
-     "team": {
-      "id": 263,
-      "name": "Deportivo Alavés",
-      "shortName": "Alavés"
      },
      "won": 5
     },
@@ -144,11 +144,11 @@
      "won": 5
     },
     {
-     "draw": 4,
+     "draw": 5,
      "gd": 0,
      "lost": 6,
-     "played": 14,
-     "points": 16,
+     "played": 15,
+     "points": 17,
      "rank": 11,
      "team": {
       "id": 80,

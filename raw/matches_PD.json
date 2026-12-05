@@ -2,27 +2,6 @@
  "matches": [
   {
    "away": {
-    "id": 5335,
-    "name": "Real Racing Club de Santander",
-    "shortName": "Santander"
-   },
-   "home": {
-    "id": 88,
-    "name": "Levante UD",
-    "shortName": "Levante"
-   },
-   "id": 564765,
-   "matchday": 14,
-   "score": {
-    "away": 3,
-    "home": 1
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-11-27T20:00:00Z"
-  },
-  {
-   "away": {
     "id": 87,
     "name": "Rayo Vallecano de Madrid",
     "shortName": "Rayo Vallecano"
@@ -266,11 +245,11 @@
    "id": 564770,
    "matchday": 15,
    "score": {
-    "away": null,
-    "home": null
+    "away": 2,
+    "home": 2
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-04T20:00:00Z"
   },
   {
@@ -779,27 +758,6 @@
   },
   {
    "away": {
-    "id": 88,
-    "name": "Levante UD",
-    "shortName": "Levante"
-   },
-   "home": {
-    "id": 82,
-    "name": "Getafe CF",
-    "shortName": "Getafe"
-   },
-   "id": 564789,
-   "matchday": 17,
-   "score": {
-    "away": null,
-    "home": null
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "SCHEDULED",
-   "utcDate": "2026-12-20T00:00:00Z"
-  },
-  {
-   "away": {
     "id": 84,
     "name": "Málaga CF",
     "shortName": "Málaga"
@@ -839,6 +797,27 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2026-12-20T15:15:00Z"
+  },
+  {
+   "away": {
+    "id": 88,
+    "name": "Levante UD",
+    "shortName": "Levante"
+   },
+   "home": {
+    "id": 82,
+    "name": "Getafe CF",
+    "shortName": "Getafe"
+   },
+   "id": 564789,
+   "matchday": 17,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2026-12-20T17:30:00Z"
   },
   {
    "away": {
@@ -1115,7 +1094,7 @@
   }
  ],
  "window": {
-  "from": "2026-11-27",
-  "to": "2027-01-03"
+  "from": "2026-11-28",
+  "to": "2027-01-04"
  }
 }

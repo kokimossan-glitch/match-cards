@@ -4,32 +4,32 @@
    "group": "Matchday",
    "rows": [
     {
+     "draw": 5,
+     "gd": 21,
+     "lost": 0,
+     "played": 12,
+     "points": 26,
+     "rank": 1,
+     "team": {
+      "id": 5,
+      "name": "FC Bayern München",
+      "shortName": "Bayern"
+     },
+     "won": 7
+    },
+    {
      "draw": 3,
      "gd": 9,
      "lost": 1,
      "played": 11,
      "points": 24,
-     "rank": 1,
+     "rank": 2,
      "team": {
       "id": 4,
       "name": "Borussia Dortmund",
       "shortName": "Dortmund"
      },
      "won": 7
-    },
-    {
-     "draw": 5,
-     "gd": 20,
-     "lost": 0,
-     "played": 11,
-     "points": 23,
-     "rank": 2,
-     "team": {
-      "id": 5,
-      "name": "FC Bayern München",
-      "shortName": "Bayern"
-     },
-     "won": 6
     },
     {
      "draw": 2,
@@ -145,9 +145,9 @@
     },
     {
      "draw": 4,
-     "gd": 0,
-     "lost": 4,
-     "played": 11,
+     "gd": -1,
+     "lost": 5,
+     "played": 12,
      "points": 13,
      "rank": 11,
      "team": {

@@ -2,27 +2,6 @@
  "matches": [
   {
    "away": {
-    "id": 18,
-    "name": "Borussia Mönchengladbach",
-    "shortName": "M'gladbach"
-   },
-   "home": {
-    "id": 12,
-    "name": "SV Werder Bremen",
-    "shortName": "Bremen"
-   },
-   "id": 565869,
-   "matchday": 11,
-   "score": {
-    "away": 3,
-    "home": 3
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-11-27T19:30:00Z"
-  },
-  {
-   "away": {
     "id": 719,
     "name": "SV 07 Elversberg",
     "shortName": "Elversberg"
@@ -203,11 +182,11 @@
    "id": 565882,
    "matchday": 12,
    "score": {
-    "away": null,
-    "home": null
+    "away": 0,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-04T19:30:00Z"
   },
   {
@@ -758,7 +737,7 @@
   }
  ],
  "window": {
-  "from": "2026-11-27",
-  "to": "2027-01-03"
+  "from": "2026-11-28",
+  "to": "2027-01-04"
  }
 }
