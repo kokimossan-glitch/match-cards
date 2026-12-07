@@ -2813,6 +2813,90 @@
    "stage": "REGULAR_SEASON",
    "status": "FINISHED",
    "utcDate": "2026-12-05T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 586,
+    "name": "Torino FC",
+    "shortName": "Torino"
+   },
+   "home": {
+    "id": 107,
+    "name": "Genoa CFC",
+    "shortName": "Genoa"
+   },
+   "id": 558499,
+   "matchday": 14,
+   "score": {
+    "away": 2,
+    "home": 2
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-12-06T11:30:00Z"
+  },
+  {
+   "away": {
+    "id": 102,
+    "name": "Atalanta BC",
+    "shortName": "Atalanta"
+   },
+   "home": {
+    "id": 110,
+    "name": "SS Lazio",
+    "shortName": "Lazio"
+   },
+   "id": 558504,
+   "matchday": 14,
+   "score": {
+    "away": 2,
+    "home": 2
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-12-06T14:00:00Z"
+  },
+  {
+   "away": {
+    "id": 115,
+    "name": "Udinese Calcio",
+    "shortName": "Udinese"
+   },
+   "home": {
+    "id": 109,
+    "name": "Juventus FC",
+    "shortName": "Juventus"
+   },
+   "id": 558500,
+   "matchday": 14,
+   "score": {
+    "away": 0,
+    "home": 4
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-12-06T17:00:00Z"
+  },
+  {
+   "away": {
+    "id": 112,
+    "name": "Parma Calcio 1913",
+    "shortName": "Parma"
+   },
+   "home": {
+    "id": 98,
+    "name": "AC Milan",
+    "shortName": "Milan"
+   },
+   "id": 558505,
+   "matchday": 14,
+   "score": {
+    "away": 0,
+    "home": 1
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-12-06T19:45:00Z"
   }
  ]
 }

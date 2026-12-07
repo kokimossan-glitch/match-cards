@@ -18,11 +18,11 @@
      "won": 15
     },
     {
-     "draw": 0,
+     "draw": 1,
      "gd": 25,
      "lost": 3,
-     "played": 15,
-     "points": 36,
+     "played": 16,
+     "points": 37,
      "rank": 2,
      "team": {
       "id": 86,
@@ -33,9 +33,9 @@
     },
     {
      "draw": 1,
-     "gd": 16,
-     "lost": 3,
-     "played": 15,
+     "gd": 15,
+     "lost": 4,
+     "played": 16,
      "points": 34,
      "rank": 3,
      "team": {
@@ -47,17 +47,17 @@
     },
     {
      "draw": 3,
-     "gd": 4,
+     "gd": 5,
      "lost": 3,
-     "played": 14,
-     "points": 27,
+     "played": 15,
+     "points": 30,
      "rank": 4,
      "team": {
       "id": 90,
       "name": "Real Betis Balompié",
       "shortName": "Real Betis"
      },
-     "won": 8
+     "won": 9
     },
     {
      "draw": 4,
@@ -103,11 +103,25 @@
     },
     {
      "draw": 5,
+     "gd": 4,
+     "lost": 4,
+     "played": 14,
+     "points": 20,
+     "rank": 8,
+     "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic"
+     },
+     "won": 5
+    },
+    {
+     "draw": 5,
      "gd": 1,
      "lost": 5,
      "played": 15,
      "points": 20,
-     "rank": 8,
+     "rank": 9,
      "team": {
       "id": 263,
       "name": "Deportivo Alavés",
@@ -121,7 +135,7 @@
      "lost": 7,
      "played": 15,
      "points": 20,
-     "rank": 9,
+     "rank": 10,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -131,15 +145,15 @@
     },
     {
      "draw": 4,
-     "gd": 4,
-     "lost": 4,
-     "played": 13,
+     "gd": -8,
+     "lost": 6,
+     "played": 15,
      "points": 19,
-     "rank": 10,
+     "rank": 11,
      "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic"
+      "id": 79,
+      "name": "CA Osasuna",
+      "shortName": "Osasuna"
      },
      "won": 5
     },
@@ -149,7 +163,7 @@
      "lost": 5,
      "played": 15,
      "points": 18,
-     "rank": 11,
+     "rank": 12,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
@@ -163,7 +177,7 @@
      "lost": 6,
      "played": 14,
      "points": 18,
-     "rank": 12,
+     "rank": 13,
      "team": {
       "id": 87,
       "name": "Rayo Vallecano de Madrid",
@@ -177,7 +191,7 @@
      "lost": 6,
      "played": 15,
      "points": 17,
-     "rank": 13,
+     "rank": 14,
      "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
@@ -187,15 +201,15 @@
     },
     {
      "draw": 4,
-     "gd": -10,
-     "lost": 6,
-     "played": 14,
+     "gd": -8,
+     "lost": 7,
+     "played": 15,
      "points": 16,
-     "rank": 14,
+     "rank": 15,
      "team": {
-      "id": 79,
-      "name": "CA Osasuna",
-      "shortName": "Osasuna"
+      "id": 95,
+      "name": "Valencia CF",
+      "shortName": "Valencia"
      },
      "won": 4
     },
@@ -205,7 +219,7 @@
      "lost": 6,
      "played": 15,
      "points": 13,
-     "rank": 15,
+     "rank": 16,
      "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
@@ -215,23 +229,9 @@
     },
     {
      "draw": 4,
-     "gd": -11,
-     "lost": 7,
-     "played": 14,
-     "points": 13,
-     "rank": 16,
-     "team": {
-      "id": 95,
-      "name": "Valencia CF",
-      "shortName": "Valencia"
-     },
-     "won": 3
-    },
-    {
-     "draw": 4,
-     "gd": -13,
-     "lost": 7,
-     "played": 14,
+     "gd": -16,
+     "lost": 8,
+     "played": 15,
      "points": 13,
      "rank": 17,
      "team": {
@@ -257,9 +257,9 @@
     },
     {
      "draw": 5,
-     "gd": -7,
-     "lost": 7,
-     "played": 14,
+     "gd": -9,
+     "lost": 8,
+     "played": 15,
      "points": 11,
      "rank": 19,
      "team": {

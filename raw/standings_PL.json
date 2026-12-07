@@ -4,11 +4,11 @@
    "group": "Matchday",
    "rows": [
     {
-     "draw": 3,
+     "draw": 4,
      "gd": 10,
      "lost": 1,
-     "played": 13,
-     "points": 30,
+     "played": 14,
+     "points": 31,
      "rank": 1,
      "team": {
       "id": 57,
@@ -130,11 +130,11 @@
      "won": 5
     },
     {
-     "draw": 4,
+     "draw": 5,
      "gd": 3,
      "lost": 4,
-     "played": 13,
-     "points": 19,
+     "played": 14,
+     "points": 20,
      "rank": 10,
      "team": {
       "id": 73,
@@ -144,26 +144,12 @@
      "won": 5
     },
     {
-     "draw": 4,
-     "gd": -1,
-     "lost": 4,
-     "played": 13,
-     "points": 19,
-     "rank": 11,
-     "team": {
-      "id": 67,
-      "name": "Newcastle United FC",
-      "shortName": "Newcastle"
-     },
-     "won": 5
-    },
-    {
      "draw": 7,
      "gd": -2,
      "lost": 3,
      "played": 14,
      "points": 19,
-     "rank": 12,
+     "rank": 11,
      "team": {
       "id": 58,
       "name": "Aston Villa FC",
@@ -172,11 +158,25 @@
      "won": 4
     },
     {
-     "draw": 5,
+     "draw": 4,
+     "gd": -2,
+     "lost": 5,
+     "played": 14,
+     "points": 19,
+     "rank": 12,
+     "team": {
+      "id": 67,
+      "name": "Newcastle United FC",
+      "shortName": "Newcastle"
+     },
+     "won": 5
+    },
+    {
+     "draw": 6,
      "gd": -3,
      "lost": 4,
-     "played": 13,
-     "points": 17,
+     "played": 14,
+     "points": 18,
      "rank": 13,
      "team": {
       "id": 62,
@@ -214,11 +214,11 @@
      "won": 3
     },
     {
-     "draw": 6,
+     "draw": 7,
      "gd": -3,
      "lost": 5,
-     "played": 13,
-     "points": 12,
+     "played": 14,
+     "points": 13,
      "rank": 16,
      "team": {
       "id": 63,
@@ -242,30 +242,30 @@
      "won": 3
     },
     {
+     "draw": 3,
+     "gd": -11,
+     "lost": 8,
+     "played": 14,
+     "points": 12,
+     "rank": 18,
+     "team": {
+      "id": 71,
+      "name": "Sunderland AFC",
+      "shortName": "Sunderland"
+     },
+     "won": 3
+    },
+    {
      "draw": 5,
      "gd": -12,
      "lost": 7,
      "played": 14,
      "points": 11,
-     "rank": 18,
+     "rank": 19,
      "team": {
       "id": 66,
       "name": "Manchester United FC",
       "shortName": "Man United"
-     },
-     "won": 2
-    },
-    {
-     "draw": 3,
-     "gd": -12,
-     "lost": 8,
-     "played": 13,
-     "points": 9,
-     "rank": 19,
-     "team": {
-      "id": 71,
-      "name": "Sunderland AFC",
-      "shortName": "Sunderland"
      },
      "won": 2
     },

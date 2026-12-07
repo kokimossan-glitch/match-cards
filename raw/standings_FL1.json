@@ -18,16 +18,44 @@
      "won": 10
     },
     {
+     "draw": 0,
+     "gd": 10,
+     "lost": 5,
+     "played": 13,
+     "points": 24,
+     "rank": 2,
+     "team": {
+      "id": 516,
+      "name": "Olympique de Marseille",
+      "shortName": "Marseille"
+     },
+     "won": 8
+    },
+    {
      "draw": 3,
      "gd": 10,
      "lost": 3,
      "played": 13,
      "points": 24,
-     "rank": 2,
+     "rank": 3,
      "team": {
       "id": 1045,
       "name": "Paris FC",
       "shortName": "Paris FC"
+     },
+     "won": 7
+    },
+    {
+     "draw": 2,
+     "gd": 6,
+     "lost": 4,
+     "played": 13,
+     "points": 23,
+     "rank": 4,
+     "team": {
+      "id": 523,
+      "name": "Olympique Lyonnais",
+      "shortName": "Olympique Lyon"
      },
      "won": 7
     },
@@ -37,7 +65,7 @@
      "lost": 2,
      "played": 13,
      "points": 23,
-     "rank": 3,
+     "rank": 5,
      "team": {
       "id": 548,
       "name": "AS Monaco FC",
@@ -51,7 +79,7 @@
      "lost": 3,
      "played": 13,
      "points": 22,
-     "rank": 4,
+     "rank": 6,
      "team": {
       "id": 521,
       "name": "Lille OSC",
@@ -60,26 +88,12 @@
      "won": 6
     },
     {
-     "draw": 0,
-     "gd": 9,
-     "lost": 5,
-     "played": 12,
-     "points": 21,
-     "rank": 5,
-     "team": {
-      "id": 516,
-      "name": "Olympique de Marseille",
-      "shortName": "Marseille"
-     },
-     "won": 7
-    },
-    {
      "draw": 3,
-     "gd": 8,
-     "lost": 3,
-     "played": 12,
+     "gd": 7,
+     "lost": 4,
+     "played": 13,
      "points": 21,
-     "rank": 6,
+     "rank": 7,
      "team": {
       "id": 512,
       "name": "Stade Brestois 29",
@@ -89,11 +103,11 @@
     },
     {
      "draw": 2,
-     "gd": 5,
-     "lost": 4,
-     "played": 12,
+     "gd": 4,
+     "lost": 5,
+     "played": 13,
      "points": 20,
-     "rank": 7,
+     "rank": 8,
      "team": {
       "id": 522,
       "name": "OGC Nice",
@@ -103,15 +117,15 @@
     },
     {
      "draw": 2,
-     "gd": 5,
-     "lost": 4,
-     "played": 12,
+     "gd": 0,
+     "lost": 5,
+     "played": 13,
      "points": 20,
-     "rank": 8,
+     "rank": 9,
      "team": {
-      "id": 523,
-      "name": "Olympique Lyonnais",
-      "shortName": "Olympique Lyon"
+      "id": 529,
+      "name": "Stade Rennais FC 1901",
+      "shortName": "Stade Rennais"
      },
      "won": 6
     },
@@ -121,7 +135,7 @@
      "lost": 4,
      "played": 13,
      "points": 19,
-     "rank": 9,
+     "rank": 10,
      "team": {
       "id": 525,
       "name": "FC Lorient",
@@ -135,7 +149,7 @@
      "lost": 6,
      "played": 13,
      "points": 17,
-     "rank": 10,
+     "rank": 11,
      "team": {
       "id": 546,
       "name": "Racing Club de Lens",
@@ -149,27 +163,13 @@
      "lost": 4,
      "played": 13,
      "points": 17,
-     "rank": 11,
+     "rank": 12,
      "team": {
       "id": 511,
       "name": "Toulouse FC",
       "shortName": "Toulouse"
      },
      "won": 4
-    },
-    {
-     "draw": 2,
-     "gd": -1,
-     "lost": 5,
-     "played": 12,
-     "points": 17,
-     "rank": 12,
-     "team": {
-      "id": 529,
-      "name": "Stade Rennais FC 1901",
-      "shortName": "Stade Rennais"
-     },
-     "won": 5
     },
     {
      "draw": 6,
@@ -215,9 +215,9 @@
     },
     {
      "draw": 2,
-     "gd": -11,
-     "lost": 7,
-     "played": 12,
+     "gd": -12,
+     "lost": 8,
+     "played": 13,
      "points": 11,
      "rank": 16,
      "team": {

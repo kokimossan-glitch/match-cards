@@ -4,12 +4,26 @@
    "group": "Matchday",
    "rows": [
     {
+     "draw": 3,
+     "gd": 10,
+     "lost": 1,
+     "played": 12,
+     "points": 27,
+     "rank": 1,
+     "team": {
+      "id": 4,
+      "name": "Borussia Dortmund",
+      "shortName": "Dortmund"
+     },
+     "won": 8
+    },
+    {
      "draw": 5,
      "gd": 21,
      "lost": 0,
      "played": 12,
      "points": 26,
-     "rank": 1,
+     "rank": 2,
      "team": {
       "id": 5,
       "name": "FC Bayern München",
@@ -23,7 +37,7 @@
      "lost": 3,
      "played": 12,
      "points": 25,
-     "rank": 2,
+     "rank": 3,
      "team": {
       "id": 3,
       "name": "Bayer 04 Leverkusen",
@@ -37,25 +51,11 @@
      "lost": 2,
      "played": 12,
      "points": 24,
-     "rank": 3,
+     "rank": 4,
      "team": {
       "id": 17,
       "name": "SC Freiburg",
       "shortName": "Freiburg"
-     },
-     "won": 7
-    },
-    {
-     "draw": 3,
-     "gd": 9,
-     "lost": 1,
-     "played": 11,
-     "points": 24,
-     "rank": 4,
-     "team": {
-      "id": 4,
-      "name": "Borussia Dortmund",
-      "shortName": "Dortmund"
      },
      "won": 7
     },
@@ -131,11 +131,25 @@
     },
     {
      "draw": 1,
-     "gd": -13,
+     "gd": -4,
      "lost": 6,
      "played": 12,
      "points": 16,
      "rank": 10,
+     "team": {
+      "id": 719,
+      "name": "SV 07 Elversberg",
+      "shortName": "Elversberg"
+     },
+     "won": 5
+    },
+    {
+     "draw": 1,
+     "gd": -13,
+     "lost": 6,
+     "played": 12,
+     "points": 16,
+     "rank": 11,
      "team": {
       "id": 7,
       "name": "Hamburger SV",
@@ -145,11 +159,11 @@
     },
     {
      "draw": 2,
-     "gd": 0,
-     "lost": 5,
-     "played": 11,
+     "gd": -3,
+     "lost": 6,
+     "played": 12,
      "points": 14,
-     "rank": 11,
+     "rank": 12,
      "team": {
       "id": 10,
       "name": "VfB Stuttgart",
@@ -163,7 +177,7 @@
      "lost": 5,
      "played": 12,
      "points": 13,
-     "rank": 12,
+     "rank": 13,
      "team": {
       "id": 1,
       "name": "1. FC Köln",
@@ -177,7 +191,7 @@
      "lost": 5,
      "played": 12,
      "points": 13,
-     "rank": 12,
+     "rank": 13,
      "team": {
       "id": 29,
       "name": "SC Paderborn 07",
@@ -191,7 +205,7 @@
      "lost": 7,
      "played": 12,
      "points": 13,
-     "rank": 14,
+     "rank": 15,
      "team": {
       "id": 2,
       "name": "TSG 1899 Hoffenheim",
@@ -200,24 +214,10 @@
      "won": 4
     },
     {
-     "draw": 1,
-     "gd": -7,
-     "lost": 6,
-     "played": 11,
-     "points": 13,
-     "rank": 15,
-     "team": {
-      "id": 719,
-      "name": "SV 07 Elversberg",
-      "shortName": "Elversberg"
-     },
-     "won": 4
-    },
-    {
      "draw": 4,
-     "gd": -13,
-     "lost": 6,
-     "played": 11,
+     "gd": -14,
+     "lost": 7,
+     "played": 12,
      "points": 7,
      "rank": 16,
      "team": {
