@@ -2897,6 +2897,48 @@
    "stage": "REGULAR_SEASON",
    "status": "FINISHED",
    "utcDate": "2026-12-06T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 471,
+    "name": "US Sassuolo Calcio",
+    "shortName": "Sassuolo"
+   },
+   "home": {
+    "id": 454,
+    "name": "Venezia FC",
+    "shortName": "Venezia FC"
+   },
+   "id": 558506,
+   "matchday": 14,
+   "score": {
+    "away": 1,
+    "home": 2
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-12-07T17:30:00Z"
+  },
+  {
+   "away": {
+    "id": 104,
+    "name": "Cagliari Calcio",
+    "shortName": "Cagliari"
+   },
+   "home": {
+    "id": 99,
+    "name": "ACF Fiorentina",
+    "shortName": "Fiorentina"
+   },
+   "id": 558503,
+   "matchday": 14,
+   "score": {
+    "away": 1,
+    "home": 3
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-12-07T19:45:00Z"
   }
  ]
 }

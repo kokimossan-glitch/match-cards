@@ -1658,10 +1658,31 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-06T20:15:00Z"
+  },
+  {
+   "away": {
+    "id": 67,
+    "name": "Newcastle United FC",
+    "shortName": "Newcastle"
+   },
+   "home": {
+    "id": 66,
+    "name": "Manchester United FC",
+    "shortName": "Man United"
+   },
+   "id": 560734,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-07T20:00:00Z"
   }
  ],
  "window": {
-  "from": "2026-11-30",
-  "to": "2027-01-06"
+  "from": "2026-12-01",
+  "to": "2027-01-07"
  }
 }

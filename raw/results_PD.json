@@ -3149,6 +3149,27 @@
    "stage": "REGULAR_SEASON",
    "status": "FINISHED",
    "utcDate": "2026-12-06T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 84,
+    "name": "Málaga CF",
+    "shortName": "Málaga"
+   },
+   "home": {
+    "id": 559,
+    "name": "Sevilla FC",
+    "shortName": "Sevilla FC"
+   },
+   "id": 564769,
+   "matchday": 15,
+   "score": {
+    "away": 1,
+    "home": 6
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-12-07T20:00:00Z"
   }
  ]
 }

@@ -61,17 +61,17 @@
     },
     {
      "draw": 4,
-     "gd": 0,
+     "gd": 5,
      "lost": 4,
-     "played": 14,
-     "points": 22,
+     "played": 15,
+     "points": 25,
      "rank": 5,
      "team": {
       "id": 559,
       "name": "Sevilla FC",
       "shortName": "Sevilla FC"
      },
-     "won": 6
+     "won": 7
     },
     {
      "draw": 1,
@@ -271,9 +271,9 @@
     },
     {
      "draw": 5,
-     "gd": -16,
-     "lost": 9,
-     "played": 14,
+     "gd": -21,
+     "lost": 10,
+     "played": 15,
      "points": 5,
      "rank": 20,
      "team": {
