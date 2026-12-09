@@ -566,10 +566,31 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2026-12-20T18:30:00Z"
+  },
+  {
+   "away": {
+    "id": 15,
+    "name": "1. FSV Mainz 05",
+    "shortName": "Mainz"
+   },
+   "home": {
+    "id": 4,
+    "name": "Borussia Dortmund",
+    "shortName": "Dortmund"
+   },
+   "id": 565908,
+   "matchday": 15,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-08T19:30:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-01",
-  "to": "2027-01-07"
+  "from": "2026-12-02",
+  "to": "2027-01-08"
  }
 }

@@ -1889,6 +1889,195 @@
    "stage": "LEAGUE_STAGE",
    "status": "FINISHED",
    "utcDate": "2026-11-25T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 10233,
+    "name": "Sabah FK",
+    "shortName": "Sabah FK"
+   },
+   "home": {
+    "id": 94,
+    "name": "Villarreal CF",
+    "shortName": "Villarreal"
+   },
+   "id": 575413,
+   "matchday": 6,
+   "score": {
+    "away": 2,
+    "home": 4
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-08T17:45:00Z"
+  },
+  {
+   "away": {
+    "id": 675,
+    "name": "Feyenoord Rotterdam",
+    "shortName": "Feyenoord"
+   },
+   "home": {
+    "id": 5720,
+    "name": "Viking FK",
+    "shortName": "Viking"
+   },
+   "id": 575414,
+   "matchday": 6,
+   "score": {
+    "away": 2,
+    "home": 3
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-08T17:45:00Z"
+  },
+  {
+   "away": {
+    "id": 65,
+    "name": "Manchester City FC",
+    "shortName": "Man City"
+   },
+   "home": {
+    "id": 81,
+    "name": "FC Barcelona",
+    "shortName": "Barça"
+   },
+   "id": 575415,
+   "matchday": 6,
+   "score": {
+    "away": 1,
+    "home": 2
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-08T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 524,
+    "name": "Paris Saint-Germain FC",
+    "shortName": "PSG"
+   },
+   "home": {
+    "id": 58,
+    "name": "Aston Villa FC",
+    "shortName": "Aston Villa"
+   },
+   "id": 575416,
+   "matchday": 6,
+   "score": {
+    "away": 1,
+    "home": 1
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-08T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 930,
+    "name": "SK Slavia Praha",
+    "shortName": "Slavia Praha"
+   },
+   "home": {
+    "id": 5,
+    "name": "FC Bayern München",
+    "shortName": "Bayern"
+   },
+   "id": 575417,
+   "matchday": 6,
+   "score": {
+    "away": 5,
+    "home": 3
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-08T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 851,
+    "name": "Club Brugge KV",
+    "shortName": "Club Brugge"
+   },
+   "home": {
+    "id": 113,
+    "name": "SSC Napoli",
+    "shortName": "Napoli"
+   },
+   "id": 575418,
+   "matchday": 6,
+   "score": {
+    "away": 1,
+    "home": 2
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-08T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 498,
+    "name": "Sporting Clube de Portugal",
+    "shortName": "Sporting CP"
+   },
+   "home": {
+    "id": 100,
+    "name": "AS Roma",
+    "shortName": "Roma"
+   },
+   "id": 575419,
+   "matchday": 6,
+   "score": {
+    "away": 0,
+    "home": 0
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-08T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "shortName": "RB Leipzig"
+   },
+   "home": {
+    "id": 66,
+    "name": "Manchester United FC",
+    "shortName": "Man United"
+   },
+   "id": 575420,
+   "matchday": 6,
+   "score": {
+    "away": 1,
+    "home": 1
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-08T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 610,
+    "name": "Galatasaray SK",
+    "shortName": "Galatasaray"
+   },
+   "home": {
+    "id": 1899,
+    "name": "PAE AEK",
+    "shortName": "PAE AEK"
+   },
+   "id": 575421,
+   "matchday": 6,
+   "score": {
+    "away": 3,
+    "home": 3
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-08T20:00:00Z"
   }
  ]
 }

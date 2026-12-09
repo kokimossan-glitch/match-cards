@@ -5,11 +5,25 @@
    "rows": [
     {
      "draw": 0,
+     "gd": 12,
+     "lost": 1,
+     "played": 6,
+     "points": 15,
+     "rank": 1,
+     "team": {
+      "id": 81,
+      "name": "FC Barcelona",
+      "shortName": "Barça"
+     },
+     "won": 5
+    },
+    {
+     "draw": 0,
      "gd": 10,
      "lost": 0,
      "played": 5,
      "points": 15,
-     "rank": 1,
+     "rank": 2,
      "team": {
       "id": 86,
       "name": "Real Madrid CF",
@@ -18,12 +32,12 @@
      "won": 5
     },
     {
-     "draw": 1,
+     "draw": 2,
      "gd": 15,
      "lost": 0,
-     "played": 5,
-     "points": 13,
-     "rank": 2,
+     "played": 6,
+     "points": 14,
+     "rank": 3,
      "team": {
       "id": 524,
       "name": "Paris Saint-Germain FC",
@@ -37,25 +51,11 @@
      "lost": 1,
      "played": 5,
      "points": 12,
-     "rank": 3,
+     "rank": 4,
      "team": {
       "id": 7397,
       "name": "Como 1907",
       "shortName": "Como 1907"
-     },
-     "won": 4
-    },
-    {
-     "draw": 0,
-     "gd": 11,
-     "lost": 1,
-     "played": 5,
-     "points": 12,
-     "rank": 4,
-     "team": {
-      "id": 81,
-      "name": "FC Barcelona",
-      "shortName": "Barça"
      },
      "won": 4
     },
@@ -102,26 +102,12 @@
      "won": 3
     },
     {
-     "draw": 1,
-     "gd": 5,
-     "lost": 1,
-     "played": 5,
-     "points": 10,
-     "rank": 8,
-     "team": {
-      "id": 65,
-      "name": "Manchester City FC",
-      "shortName": "Man City"
-     },
-     "won": 3
-    },
-    {
-     "draw": 1,
+     "draw": 2,
      "gd": 4,
      "lost": 1,
-     "played": 5,
-     "points": 10,
-     "rank": 9,
+     "played": 6,
+     "points": 11,
+     "rank": 8,
      "team": {
       "id": 498,
       "name": "Sporting Clube de Portugal",
@@ -131,11 +117,39 @@
     },
     {
      "draw": 1,
+     "gd": 5,
+     "lost": 2,
+     "played": 6,
+     "points": 10,
+     "rank": 9,
+     "team": {
+      "id": 58,
+      "name": "Aston Villa FC",
+      "shortName": "Aston Villa"
+     },
+     "won": 3
+    },
+    {
+     "draw": 1,
+     "gd": 4,
+     "lost": 2,
+     "played": 6,
+     "points": 10,
+     "rank": 10,
+     "team": {
+      "id": 65,
+      "name": "Manchester City FC",
+      "shortName": "Man City"
+     },
+     "won": 3
+    },
+    {
+     "draw": 1,
      "gd": 2,
      "lost": 1,
      "played": 5,
      "points": 10,
-     "rank": 10,
+     "rank": 11,
      "team": {
       "id": 4,
       "name": "Borussia Dortmund",
@@ -144,16 +158,16 @@
      "won": 3
     },
     {
-     "draw": 0,
-     "gd": 5,
+     "draw": 1,
+     "gd": 0,
      "lost": 2,
-     "played": 5,
-     "points": 9,
-     "rank": 11,
+     "played": 6,
+     "points": 10,
+     "rank": 12,
      "team": {
-      "id": 58,
-      "name": "Aston Villa FC",
-      "shortName": "Aston Villa"
+      "id": 610,
+      "name": "Galatasaray SK",
+      "shortName": "Galatasaray"
      },
      "won": 3
     },
@@ -163,7 +177,7 @@
      "lost": 2,
      "played": 5,
      "points": 9,
-     "rank": 12,
+     "rank": 13,
      "team": {
       "id": 108,
       "name": "FC Internazionale Milano",
@@ -173,11 +187,11 @@
     },
     {
      "draw": 0,
-     "gd": 1,
-     "lost": 2,
-     "played": 5,
+     "gd": 0,
+     "lost": 3,
+     "played": 6,
      "points": 9,
-     "rank": 13,
+     "rank": 14,
      "team": {
       "id": 851,
       "name": "Club Brugge KV",
@@ -187,25 +201,25 @@
     },
     {
      "draw": 0,
-     "gd": 0,
-     "lost": 2,
-     "played": 5,
+     "gd": -3,
+     "lost": 3,
+     "played": 6,
      "points": 9,
-     "rank": 14,
+     "rank": 15,
      "team": {
-      "id": 610,
-      "name": "Galatasaray SK",
-      "shortName": "Galatasaray"
+      "id": 94,
+      "name": "Villarreal CF",
+      "shortName": "Villarreal"
      },
      "won": 3
     },
     {
      "draw": 2,
-     "gd": 6,
-     "lost": 1,
-     "played": 5,
+     "gd": 4,
+     "lost": 2,
+     "played": 6,
      "points": 8,
-     "rank": 15,
+     "rank": 16,
      "team": {
       "id": 5,
       "name": "FC Bayern München",
@@ -215,11 +229,25 @@
     },
     {
      "draw": 2,
+     "gd": 0,
+     "lost": 2,
+     "played": 6,
+     "points": 8,
+     "rank": 17,
+     "team": {
+      "id": 66,
+      "name": "Manchester United FC",
+      "shortName": "Man United"
+     },
+     "won": 2
+    },
+    {
+     "draw": 2,
      "gd": -4,
      "lost": 1,
      "played": 5,
      "points": 8,
-     "rank": 16,
+     "rank": 18,
      "team": {
       "id": 613,
       "name": "Fenerbahçe SK",
@@ -233,7 +261,7 @@
      "lost": 2,
      "played": 5,
      "points": 7,
-     "rank": 17,
+     "rank": 19,
      "team": {
       "id": 10,
       "name": "VfB Stuttgart",
@@ -247,7 +275,7 @@
      "lost": 2,
      "played": 5,
      "points": 7,
-     "rank": 18,
+     "rank": 20,
      "team": {
       "id": 78,
       "name": "Club Atlético de Madrid",
@@ -257,15 +285,43 @@
     },
     {
      "draw": 1,
-     "gd": 0,
-     "lost": 2,
-     "played": 5,
+     "gd": -2,
+     "lost": 3,
+     "played": 6,
      "points": 7,
-     "rank": 19,
+     "rank": 21,
      "team": {
-      "id": 66,
-      "name": "Manchester United FC",
-      "shortName": "Man United"
+      "id": 5720,
+      "name": "Viking FK",
+      "shortName": "Viking"
+     },
+     "won": 2
+    },
+    {
+     "draw": 1,
+     "gd": -4,
+     "lost": 3,
+     "played": 6,
+     "points": 7,
+     "rank": 22,
+     "team": {
+      "id": 113,
+      "name": "SSC Napoli",
+      "shortName": "Napoli"
+     },
+     "won": 2
+    },
+    {
+     "draw": 1,
+     "gd": -4,
+     "lost": 3,
+     "played": 6,
+     "points": 7,
+     "rank": 23,
+     "team": {
+      "id": 721,
+      "name": "RB Leipzig",
+      "shortName": "RB Leipzig"
      },
      "won": 2
     },
@@ -275,7 +331,7 @@
      "lost": 2,
      "played": 5,
      "points": 7,
-     "rank": 20,
+     "rank": 24,
      "team": {
       "id": 5721,
       "name": "FK Bodø/Glimt",
@@ -284,12 +340,26 @@
      "won": 2
     },
     {
+     "draw": 3,
+     "gd": 2,
+     "lost": 2,
+     "played": 6,
+     "points": 6,
+     "rank": 25,
+     "team": {
+      "id": 100,
+      "name": "AS Roma",
+      "shortName": "Roma"
+     },
+     "won": 1
+    },
+    {
      "draw": 0,
      "gd": 0,
      "lost": 3,
      "played": 5,
      "points": 6,
-     "rank": 21,
+     "rank": 26,
      "team": {
       "id": 2016,
       "name": "LASK Linz",
@@ -303,7 +373,7 @@
      "lost": 3,
      "played": 5,
      "points": 6,
-     "rank": 22,
+     "rank": 27,
      "team": {
       "id": 503,
       "name": "FC Porto",
@@ -312,54 +382,12 @@
      "won": 2
     },
     {
-     "draw": 0,
-     "gd": -4,
-     "lost": 3,
-     "played": 5,
-     "points": 6,
-     "rank": 23,
-     "team": {
-      "id": 721,
-      "name": "RB Leipzig",
-      "shortName": "RB Leipzig"
-     },
-     "won": 2
-    },
-    {
-     "draw": 0,
-     "gd": -5,
-     "lost": 3,
-     "played": 5,
-     "points": 6,
-     "rank": 24,
-     "team": {
-      "id": 94,
-      "name": "Villarreal CF",
-      "shortName": "Villarreal"
-     },
-     "won": 2
-    },
-    {
-     "draw": 2,
-     "gd": 2,
-     "lost": 2,
-     "played": 5,
-     "points": 5,
-     "rank": 25,
-     "team": {
-      "id": 100,
-      "name": "AS Roma",
-      "shortName": "Roma"
-     },
-     "won": 1
-    },
-    {
      "draw": 1,
      "gd": -1,
      "lost": 3,
      "played": 5,
      "points": 4,
-     "rank": 26,
+     "rank": 28,
      "team": {
       "id": 1887,
       "name": "FK Shakhtar Donetsk",
@@ -370,38 +398,24 @@
     {
      "draw": 1,
      "gd": -3,
-     "lost": 3,
-     "played": 5,
-     "points": 4,
-     "rank": 27,
-     "team": {
-      "id": 5720,
-      "name": "Viking FK",
-      "shortName": "Viking"
-     },
-     "won": 1
-    },
-    {
-     "draw": 1,
-     "gd": -5,
-     "lost": 3,
-     "played": 5,
-     "points": 4,
-     "rank": 28,
-     "team": {
-      "id": 113,
-      "name": "SSC Napoli",
-      "shortName": "Napoli"
-     },
-     "won": 1
-    },
-    {
-     "draw": 1,
-     "gd": -5,
-     "lost": 3,
-     "played": 5,
+     "lost": 4,
+     "played": 6,
      "points": 4,
      "rank": 29,
+     "team": {
+      "id": 930,
+      "name": "SK Slavia Praha",
+      "shortName": "Slavia Praha"
+     },
+     "won": 1
+    },
+    {
+     "draw": 1,
+     "gd": -5,
+     "lost": 3,
+     "played": 5,
+     "points": 4,
+     "rank": 30,
      "team": {
       "id": 521,
       "name": "Lille OSC",
@@ -415,7 +429,7 @@
      "lost": 3,
      "played": 5,
      "points": 4,
-     "rank": 30,
+     "rank": 31,
      "team": {
       "id": 674,
       "name": "PSV",
@@ -424,12 +438,12 @@
      "won": 1
     },
     {
-     "draw": 0,
+     "draw": 1,
      "gd": -7,
      "lost": 4,
-     "played": 5,
-     "points": 3,
-     "rank": 31,
+     "played": 6,
+     "points": 4,
+     "rank": 32,
      "team": {
       "id": 1899,
       "name": "PAE AEK",
@@ -439,11 +453,11 @@
     },
     {
      "draw": 0,
-     "gd": -8,
-     "lost": 4,
-     "played": 5,
+     "gd": -9,
+     "lost": 5,
+     "played": 6,
      "points": 3,
-     "rank": 32,
+     "rank": 33,
      "team": {
       "id": 675,
       "name": "Feyenoord Rotterdam",
@@ -453,11 +467,11 @@
     },
     {
      "draw": 0,
-     "gd": -9,
-     "lost": 4,
-     "played": 5,
+     "gd": -11,
+     "lost": 5,
+     "played": 6,
      "points": 3,
-     "rank": 33,
+     "rank": 34,
      "team": {
       "id": 10233,
       "name": "Sabah FK",
@@ -471,27 +485,13 @@
      "lost": 4,
      "played": 5,
      "points": 3,
-     "rank": 34,
+     "rank": 35,
      "team": {
       "id": 546,
       "name": "Racing Club de Lens",
       "shortName": "RC Lens"
      },
      "won": 1
-    },
-    {
-     "draw": 1,
-     "gd": -5,
-     "lost": 4,
-     "played": 5,
-     "points": 1,
-     "rank": 35,
-     "team": {
-      "id": 930,
-      "name": "SK Slavia Praha",
-      "shortName": "Slavia Praha"
-     },
-     "won": 0
     },
     {
      "draw": 0,
