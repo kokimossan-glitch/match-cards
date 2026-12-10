@@ -1049,10 +1049,73 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-07T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 470,
+    "name": "Frosinone Calcio",
+    "shortName": "Frosinone"
+   },
+   "home": {
+    "id": 5911,
+    "name": "AC Monza",
+    "shortName": "Monza"
+   },
+   "id": 558452,
+   "matchday": 19,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-09T14:00:00Z"
+  },
+  {
+   "away": {
+    "id": 98,
+    "name": "AC Milan",
+    "shortName": "Milan"
+   },
+   "home": {
+    "id": 100,
+    "name": "AS Roma",
+    "shortName": "Roma"
+   },
+   "id": 558458,
+   "matchday": 19,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-09T17:00:00Z"
+  },
+  {
+   "away": {
+    "id": 107,
+    "name": "Genoa CFC",
+    "shortName": "Genoa"
+   },
+   "home": {
+    "id": 103,
+    "name": "Bologna FC 1909",
+    "shortName": "Bologna"
+   },
+   "id": 558455,
+   "matchday": 19,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-09T19:45:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-02",
-  "to": "2027-01-08"
+  "from": "2026-12-03",
+  "to": "2027-01-09"
  }
 }

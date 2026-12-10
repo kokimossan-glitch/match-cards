@@ -2078,6 +2078,195 @@
    "stage": "LEAGUE_STAGE",
    "status": "FINISHED",
    "utcDate": "2026-12-08T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 7397,
+    "name": "Como 1907",
+    "shortName": "Como 1907"
+   },
+   "home": {
+    "id": 90,
+    "name": "Real Betis Balompié",
+    "shortName": "Real Betis"
+   },
+   "id": 575422,
+   "matchday": 6,
+   "score": {
+    "away": 0,
+    "home": 0
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-09T17:45:00Z"
+  },
+  {
+   "away": {
+    "id": 1887,
+    "name": "FK Shakhtar Donetsk",
+    "shortName": "Shaktar"
+   },
+   "home": {
+    "id": 7509,
+    "name": "ŠK Slovan Bratislava",
+    "shortName": "Sl. Bratislava"
+   },
+   "id": 575423,
+   "matchday": 6,
+   "score": {
+    "away": 3,
+    "home": 0
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-09T17:45:00Z"
+  },
+  {
+   "away": {
+    "id": 86,
+    "name": "Real Madrid CF",
+    "shortName": "Real Madrid"
+   },
+   "home": {
+    "id": 57,
+    "name": "Arsenal FC",
+    "shortName": "Arsenal"
+   },
+   "id": 575280,
+   "matchday": 6,
+   "score": {
+    "away": 4,
+    "home": 2
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-09T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 108,
+    "name": "FC Internazionale Milano",
+    "shortName": "Inter"
+   },
+   "home": {
+    "id": 4,
+    "name": "Borussia Dortmund",
+    "shortName": "Dortmund"
+   },
+   "id": 575286,
+   "matchday": 6,
+   "score": {
+    "away": 1,
+    "home": 2
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-09T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 78,
+    "name": "Club Atlético de Madrid",
+    "shortName": "Atleti"
+   },
+   "home": {
+    "id": 674,
+    "name": "PSV",
+    "shortName": "PSV"
+   },
+   "id": 575290,
+   "matchday": 6,
+   "score": {
+    "away": 1,
+    "home": 1
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-09T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 503,
+    "name": "FC Porto",
+    "shortName": "Porto"
+   },
+   "home": {
+    "id": 64,
+    "name": "Liverpool FC",
+    "shortName": "Liverpool"
+   },
+   "id": 575295,
+   "matchday": 6,
+   "score": {
+    "away": 2,
+    "home": 1
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-09T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 5721,
+    "name": "FK Bodø/Glimt",
+    "shortName": "Bodø/Glimt"
+   },
+   "home": {
+    "id": 546,
+    "name": "Racing Club de Lens",
+    "shortName": "RC Lens"
+   },
+   "id": 575315,
+   "matchday": 6,
+   "score": {
+    "away": 0,
+    "home": 4
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-09T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 613,
+    "name": "Fenerbahçe SK",
+    "shortName": "Fenerbahçe"
+   },
+   "home": {
+    "id": 2016,
+    "name": "LASK Linz",
+    "shortName": "LASK"
+   },
+   "id": 575317,
+   "matchday": 6,
+   "score": {
+    "away": 2,
+    "home": 2
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-09T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 521,
+    "name": "Lille OSC",
+    "shortName": "Lille"
+   },
+   "home": {
+    "id": 10,
+    "name": "VfB Stuttgart",
+    "shortName": "Stuttgart"
+   },
+   "id": 575322,
+   "matchday": 6,
+   "score": {
+    "away": 1,
+    "home": 0
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "FINISHED",
+   "utcDate": "2026-12-09T20:00:00Z"
   }
  ]
 }

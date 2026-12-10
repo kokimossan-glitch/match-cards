@@ -203,11 +203,11 @@
    "id": 575422,
    "matchday": 6,
    "score": {
-    "away": null,
-    "home": null
+    "away": 0,
+    "home": 0
    },
    "stage": "LEAGUE_STAGE",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-09T17:45:00Z"
   },
   {
@@ -224,11 +224,11 @@
    "id": 575423,
    "matchday": 6,
    "score": {
-    "away": null,
-    "home": null
+    "away": 3,
+    "home": 0
    },
    "stage": "LEAGUE_STAGE",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-09T17:45:00Z"
   },
   {
@@ -245,11 +245,11 @@
    "id": 575280,
    "matchday": 6,
    "score": {
-    "away": null,
-    "home": null
+    "away": 4,
+    "home": 2
    },
    "stage": "LEAGUE_STAGE",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-09T20:00:00Z"
   },
   {
@@ -266,11 +266,11 @@
    "id": 575286,
    "matchday": 6,
    "score": {
-    "away": null,
-    "home": null
+    "away": 1,
+    "home": 2
    },
    "stage": "LEAGUE_STAGE",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-09T20:00:00Z"
   },
   {
@@ -287,11 +287,11 @@
    "id": 575290,
    "matchday": 6,
    "score": {
-    "away": null,
-    "home": null
+    "away": 1,
+    "home": 1
    },
    "stage": "LEAGUE_STAGE",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-09T20:00:00Z"
   },
   {
@@ -308,11 +308,11 @@
    "id": 575295,
    "matchday": 6,
    "score": {
-    "away": null,
-    "home": null
+    "away": 2,
+    "home": 1
    },
    "stage": "LEAGUE_STAGE",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-09T20:00:00Z"
   },
   {
@@ -329,11 +329,11 @@
    "id": 575315,
    "matchday": 6,
    "score": {
-    "away": null,
-    "home": null
+    "away": 0,
+    "home": 4
    },
    "stage": "LEAGUE_STAGE",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-09T20:00:00Z"
   },
   {
@@ -350,11 +350,11 @@
    "id": 575317,
    "matchday": 6,
    "score": {
-    "away": null,
-    "home": null
+    "away": 2,
+    "home": 2
    },
    "stage": "LEAGUE_STAGE",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-09T20:00:00Z"
   },
   {
@@ -371,16 +371,16 @@
    "id": 575322,
    "matchday": 6,
    "score": {
-    "away": null,
-    "home": null
+    "away": 1,
+    "home": 0
    },
    "stage": "LEAGUE_STAGE",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-09T20:00:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-02",
-  "to": "2027-01-08"
+  "from": "2026-12-03",
+  "to": "2027-01-09"
  }
 }
