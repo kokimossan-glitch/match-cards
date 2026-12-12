@@ -144,32 +144,32 @@
      "won": 5
     },
     {
-     "draw": 2,
-     "gd": 4,
-     "lost": 6,
-     "played": 13,
-     "points": 17,
-     "rank": 11,
-     "team": {
-      "id": 546,
-      "name": "Racing Club de Lens",
-      "shortName": "RC Lens"
-     },
-     "won": 5
-    },
-    {
-     "draw": 5,
+     "draw": 6,
      "gd": 0,
      "lost": 4,
-     "played": 13,
-     "points": 17,
-     "rank": 12,
+     "played": 14,
+     "points": 18,
+     "rank": 11,
      "team": {
       "id": 511,
       "name": "Toulouse FC",
       "shortName": "Toulouse"
      },
      "won": 4
+    },
+    {
+     "draw": 2,
+     "gd": 4,
+     "lost": 6,
+     "played": 13,
+     "points": 17,
+     "rank": 12,
+     "team": {
+      "id": 546,
+      "name": "Racing Club de Lens",
+      "shortName": "RC Lens"
+     },
+     "won": 5
     },
     {
      "draw": 6,
@@ -200,11 +200,11 @@
      "won": 4
     },
     {
-     "draw": 3,
+     "draw": 4,
      "gd": -13,
      "lost": 7,
-     "played": 13,
-     "points": 12,
+     "played": 14,
+     "points": 13,
      "rank": 15,
      "team": {
       "id": 519,

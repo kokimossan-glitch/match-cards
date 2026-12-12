@@ -145,9 +145,9 @@
     },
     {
      "draw": 1,
-     "gd": -13,
-     "lost": 6,
-     "played": 12,
+     "gd": -15,
+     "lost": 7,
+     "played": 13,
      "points": 16,
      "rank": 11,
      "team": {
@@ -215,17 +215,17 @@
     },
     {
      "draw": 4,
-     "gd": -14,
+     "gd": -12,
      "lost": 7,
-     "played": 12,
-     "points": 7,
+     "played": 13,
+     "points": 10,
      "rank": 16,
      "team": {
       "id": 6,
       "name": "FC Schalke 04",
       "shortName": "Schalke"
      },
-     "won": 1
+     "won": 2
     },
     {
      "draw": 4,

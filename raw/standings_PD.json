@@ -60,11 +60,11 @@
      "won": 9
     },
     {
-     "draw": 4,
+     "draw": 5,
      "gd": 5,
      "lost": 4,
-     "played": 15,
-     "points": 25,
+     "played": 16,
+     "points": 26,
      "rank": 5,
      "team": {
       "id": 559,
@@ -256,11 +256,11 @@
      "won": 2
     },
     {
-     "draw": 5,
+     "draw": 6,
      "gd": -9,
      "lost": 8,
-     "played": 15,
-     "points": 11,
+     "played": 16,
+     "points": 12,
      "rank": 19,
      "team": {
       "id": 285,

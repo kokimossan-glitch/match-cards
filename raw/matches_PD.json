@@ -2,27 +2,6 @@
  "matches": [
   {
    "away": {
-    "id": 80,
-    "name": "RCD Espanyol de Barcelona",
-    "shortName": "Espanyol"
-   },
-   "home": {
-    "id": 263,
-    "name": "Deportivo Alavés",
-    "shortName": "Alavés"
-   },
-   "id": 564770,
-   "matchday": 15,
-   "score": {
-    "away": 2,
-    "home": 2
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-04T20:00:00Z"
-  },
-  {
-   "away": {
     "id": 560,
     "name": "RC Deportivo La Coruña",
     "shortName": "Deportivo"
@@ -1073,7 +1052,7 @@
   }
  ],
  "window": {
-  "from": "2026-12-04",
-  "to": "2027-01-10"
+  "from": "2026-12-05",
+  "to": "2027-01-11"
  }
 }
