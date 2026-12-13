@@ -5,17 +5,17 @@
    "rows": [
     {
      "draw": 0,
-     "gd": 44,
+     "gd": 50,
      "lost": 1,
-     "played": 16,
-     "points": 45,
+     "played": 17,
+     "points": 48,
      "rank": 1,
      "team": {
       "id": 81,
       "name": "FC Barcelona",
       "shortName": "Barça"
      },
-     "won": 15
+     "won": 16
     },
     {
      "draw": 1,
@@ -46,11 +46,11 @@
      "won": 11
     },
     {
-     "draw": 3,
+     "draw": 4,
      "gd": 5,
      "lost": 3,
-     "played": 15,
-     "points": 30,
+     "played": 16,
+     "points": 31,
      "rank": 4,
      "team": {
       "id": 90,
@@ -74,12 +74,26 @@
      "won": 7
     },
     {
+     "draw": 3,
+     "gd": 6,
+     "lost": 6,
+     "played": 16,
+     "points": 24,
+     "rank": 6,
+     "team": {
+      "id": 94,
+      "name": "Villarreal CF",
+      "shortName": "Villarreal"
+     },
+     "won": 7
+    },
+    {
      "draw": 5,
      "gd": 9,
      "lost": 4,
      "played": 15,
      "points": 23,
-     "rank": 6,
+     "rank": 7,
      "team": {
       "id": 77,
       "name": "Athletic Club",
@@ -93,7 +107,7 @@
      "lost": 8,
      "played": 16,
      "points": 22,
-     "rank": 7,
+     "rank": 8,
      "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
@@ -102,25 +116,11 @@
      "won": 7
     },
     {
-     "draw": 3,
-     "gd": 4,
-     "lost": 6,
-     "played": 15,
-     "points": 21,
-     "rank": 8,
-     "team": {
-      "id": 94,
-      "name": "Villarreal CF",
-      "shortName": "Villarreal"
-     },
-     "won": 6
-    },
-    {
-     "draw": 5,
+     "draw": 6,
      "gd": 1,
      "lost": 5,
-     "played": 15,
-     "points": 20,
+     "played": 16,
+     "points": 21,
      "rank": 9,
      "team": {
       "id": 263,
@@ -130,11 +130,11 @@
      "won": 5
     },
     {
-     "draw": 2,
+     "draw": 3,
      "gd": -11,
      "lost": 7,
-     "played": 15,
-     "points": 20,
+     "played": 16,
+     "points": 21,
      "rank": 10,
      "team": {
       "id": 5335,
@@ -173,9 +173,9 @@
     },
     {
      "draw": 3,
-     "gd": -10,
-     "lost": 7,
-     "played": 15,
+     "gd": -12,
+     "lost": 8,
+     "played": 16,
      "points": 18,
      "rank": 13,
      "team": {
@@ -228,32 +228,32 @@
      "won": 2
     },
     {
-     "draw": 4,
-     "gd": -16,
-     "lost": 8,
-     "played": 15,
-     "points": 13,
-     "rank": 17,
-     "team": {
-      "id": 82,
-      "name": "Getafe CF",
-      "shortName": "Getafe"
-     },
-     "won": 3
-    },
-    {
-     "draw": 6,
+     "draw": 7,
      "gd": -8,
      "lost": 7,
-     "played": 15,
-     "points": 12,
-     "rank": 18,
+     "played": 16,
+     "points": 13,
+     "rank": 17,
      "team": {
       "id": 88,
       "name": "Levante UD",
       "shortName": "Levante"
      },
      "won": 2
+    },
+    {
+     "draw": 4,
+     "gd": -16,
+     "lost": 8,
+     "played": 15,
+     "points": 13,
+     "rank": 18,
+     "team": {
+      "id": 82,
+      "name": "Getafe CF",
+      "shortName": "Getafe"
+     },
+     "won": 3
     },
     {
      "draw": 6,
@@ -271,9 +271,9 @@
     },
     {
      "draw": 5,
-     "gd": -21,
-     "lost": 10,
-     "played": 15,
+     "gd": -27,
+     "lost": 11,
+     "played": 16,
      "points": 5,
      "rank": 20,
      "team": {

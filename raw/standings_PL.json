@@ -18,11 +18,11 @@
      "won": 9
     },
     {
-     "draw": 3,
+     "draw": 4,
      "gd": 10,
      "lost": 3,
-     "played": 14,
-     "points": 27,
+     "played": 15,
+     "points": 28,
      "rank": 2,
      "team": {
       "id": 65,
@@ -32,11 +32,11 @@
      "won": 8
     },
     {
-     "draw": 4,
+     "draw": 5,
      "gd": 6,
      "lost": 3,
-     "played": 14,
-     "points": 25,
+     "played": 15,
+     "points": 26,
      "rank": 3,
      "team": {
       "id": 64,
@@ -46,12 +46,26 @@
      "won": 7
     },
     {
+     "draw": 7,
+     "gd": 15,
+     "lost": 2,
+     "played": 15,
+     "points": 25,
+     "rank": 4,
+     "team": {
+      "id": 402,
+      "name": "Brentford FC",
+      "shortName": "Brentford"
+     },
+     "won": 6
+    },
+    {
      "draw": 3,
      "gd": 16,
      "lost": 4,
      "played": 14,
      "points": 24,
-     "rank": 4,
+     "rank": 5,
      "team": {
       "id": 397,
       "name": "Brighton & Hove Albion FC",
@@ -60,12 +74,12 @@
      "won": 7
     },
     {
-     "draw": 5,
+     "draw": 6,
      "gd": 7,
      "lost": 3,
-     "played": 14,
-     "points": 23,
-     "rank": 5,
+     "played": 15,
+     "points": 24,
+     "rank": 6,
      "team": {
       "id": 341,
       "name": "Leeds United FC",
@@ -74,25 +88,11 @@
      "won": 6
     },
     {
-     "draw": 7,
-     "gd": 13,
-     "lost": 2,
-     "played": 14,
-     "points": 22,
-     "rank": 6,
-     "team": {
-      "id": 402,
-      "name": "Brentford FC",
-      "shortName": "Brentford"
-     },
-     "won": 5
-    },
-    {
-     "draw": 1,
+     "draw": 2,
      "gd": 3,
      "lost": 6,
-     "played": 14,
-     "points": 22,
+     "played": 15,
+     "points": 23,
      "rank": 7,
      "team": {
       "id": 61,
@@ -116,12 +116,26 @@
      "won": 6
     },
     {
+     "draw": 4,
+     "gd": 1,
+     "lost": 5,
+     "played": 15,
+     "points": 22,
+     "rank": 9,
+     "team": {
+      "id": 67,
+      "name": "Newcastle United FC",
+      "shortName": "Newcastle"
+     },
+     "won": 6
+    },
+    {
      "draw": 6,
      "gd": 5,
      "lost": 3,
      "played": 14,
      "points": 21,
-     "rank": 9,
+     "rank": 10,
      "team": {
       "id": 322,
       "name": "Hull City AFC",
@@ -135,7 +149,7 @@
      "lost": 4,
      "played": 14,
      "points": 20,
-     "rank": 10,
+     "rank": 11,
      "team": {
       "id": 73,
       "name": "Tottenham Hotspur FC",
@@ -149,27 +163,13 @@
      "lost": 3,
      "played": 14,
      "points": 19,
-     "rank": 11,
+     "rank": 12,
      "team": {
       "id": 58,
       "name": "Aston Villa FC",
       "shortName": "Aston Villa"
      },
      "won": 4
-    },
-    {
-     "draw": 4,
-     "gd": -2,
-     "lost": 5,
-     "played": 14,
-     "points": 19,
-     "rank": 12,
-     "team": {
-      "id": 67,
-      "name": "Newcastle United FC",
-      "shortName": "Newcastle"
-     },
-     "won": 5
     },
     {
      "draw": 6,
@@ -215,9 +215,9 @@
     },
     {
      "draw": 7,
-     "gd": -3,
-     "lost": 5,
-     "played": 14,
+     "gd": -5,
+     "lost": 6,
+     "played": 15,
      "points": 13,
      "rank": 16,
      "team": {
@@ -229,29 +229,29 @@
     },
     {
      "draw": 3,
-     "gd": -10,
+     "gd": -11,
      "lost": 8,
      "played": 14,
      "points": 12,
      "rank": 17,
      "team": {
-      "id": 349,
-      "name": "Ipswich Town FC",
-      "shortName": "Ipswich Town"
+      "id": 71,
+      "name": "Sunderland AFC",
+      "shortName": "Sunderland"
      },
      "won": 3
     },
     {
      "draw": 3,
-     "gd": -11,
-     "lost": 8,
-     "played": 14,
+     "gd": -13,
+     "lost": 9,
+     "played": 15,
      "points": 12,
      "rank": 18,
      "team": {
-      "id": 71,
-      "name": "Sunderland AFC",
-      "shortName": "Sunderland"
+      "id": 349,
+      "name": "Ipswich Town FC",
+      "shortName": "Ipswich Town"
      },
      "won": 3
     },

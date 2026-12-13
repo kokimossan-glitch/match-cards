@@ -61,17 +61,17 @@
     },
     {
      "draw": 2,
-     "gd": 11,
+     "gd": 12,
      "lost": 3,
-     "played": 14,
-     "points": 29,
+     "played": 15,
+     "points": 32,
      "rank": 5,
      "team": {
       "id": 7397,
       "name": "Como 1907",
       "shortName": "Como 1907"
      },
-     "won": 9
+     "won": 10
     },
     {
      "draw": 3,
@@ -103,9 +103,9 @@
     },
     {
      "draw": 4,
-     "gd": 3,
-     "lost": 4,
-     "played": 14,
+     "gd": 2,
+     "lost": 5,
+     "played": 15,
      "points": 22,
      "rank": 8,
      "team": {
@@ -158,11 +158,11 @@
      "won": 5
     },
     {
-     "draw": 1,
+     "draw": 2,
      "gd": -10,
      "lost": 8,
-     "played": 14,
-     "points": 16,
+     "played": 15,
+     "points": 17,
      "rank": 12,
      "team": {
       "id": 104,
@@ -201,9 +201,9 @@
     },
     {
      "draw": 1,
-     "gd": -13,
-     "lost": 9,
-     "played": 14,
+     "gd": -14,
+     "lost": 10,
+     "played": 15,
      "points": 13,
      "rank": 15,
      "team": {
@@ -228,32 +228,32 @@
      "won": 3
     },
     {
-     "draw": 1,
+     "draw": 3,
+     "gd": -15,
+     "lost": 9,
+     "played": 15,
+     "points": 12,
+     "rank": 17,
+     "team": {
+      "id": 471,
+      "name": "US Sassuolo Calcio",
+      "shortName": "Sassuolo"
+     },
+     "won": 3
+    },
+    {
+     "draw": 2,
      "gd": -16,
      "lost": 10,
-     "played": 14,
-     "points": 10,
-     "rank": 17,
+     "played": 15,
+     "points": 11,
+     "rank": 18,
      "team": {
       "id": 454,
       "name": "Venezia FC",
       "shortName": "Venezia FC"
      },
      "won": 3
-    },
-    {
-     "draw": 3,
-     "gd": -16,
-     "lost": 9,
-     "played": 14,
-     "points": 9,
-     "rank": 18,
-     "team": {
-      "id": 471,
-      "name": "US Sassuolo Calcio",
-      "shortName": "Sassuolo"
-     },
-     "won": 2
     },
     {
      "draw": 3,

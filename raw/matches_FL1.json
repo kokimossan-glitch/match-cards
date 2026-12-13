@@ -2,111 +2,6 @@
  "matches": [
   {
    "away": {
-    "id": 519,
-    "name": "AJ Auxerre",
-    "shortName": "Auxerre"
-   },
-   "home": {
-    "id": 521,
-    "name": "Lille OSC",
-    "shortName": "Lille"
-   },
-   "id": 559606,
-   "matchday": 13,
-   "score": {
-    "away": 1,
-    "home": 1
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-05T16:15:00Z"
-  },
-  {
-   "away": {
-    "id": 532,
-    "name": "Angers SCO",
-    "shortName": "Angers SCO"
-   },
-   "home": {
-    "id": 548,
-    "name": "AS Monaco FC",
-    "shortName": "Monaco"
-   },
-   "id": 559604,
-   "matchday": 13,
-   "score": {
-    "away": 1,
-    "home": 2
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-05T19:45:00Z"
-  },
-  {
-   "away": {
-    "id": 533,
-    "name": "Le Havre AC",
-    "shortName": "Le Havre"
-   },
-   "home": {
-    "id": 546,
-    "name": "Racing Club de Lens",
-    "shortName": "RC Lens"
-   },
-   "id": 559605,
-   "matchday": 13,
-   "score": {
-    "away": 1,
-    "home": 0
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-05T19:45:00Z"
-  },
-  {
-   "away": {
-    "id": 525,
-    "name": "FC Lorient",
-    "shortName": "Lorient"
-   },
-   "home": {
-    "id": 576,
-    "name": "RC Strasbourg Alsace",
-    "shortName": "Strasbourg"
-   },
-   "id": 559610,
-   "matchday": 13,
-   "score": {
-    "away": 2,
-    "home": 0
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-05T19:45:00Z"
-  },
-  {
-   "away": {
-    "id": 535,
-    "name": "Le Mans FC",
-    "shortName": "Le Mans"
-   },
-   "home": {
-    "id": 1045,
-    "name": "Paris FC",
-    "shortName": "Paris FC"
-   },
-   "id": 559611,
-   "matchday": 13,
-   "score": {
-    "away": 0,
-    "home": 0
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-05T19:45:00Z"
-  },
-  {
-   "away": {
     "id": 523,
     "name": "Olympique Lyonnais",
     "shortName": "Olympique Lyon"
@@ -182,11 +77,11 @@
    "id": 559602,
    "matchday": 14,
    "score": {
-    "away": null,
-    "home": null
+    "away": 1,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-11T19:45:00Z"
   },
   {
@@ -203,11 +98,11 @@
    "id": 559596,
    "matchday": 14,
    "score": {
-    "away": null,
-    "home": null
+    "away": 0,
+    "home": 2
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-12T16:15:00Z"
   },
   {
@@ -224,11 +119,11 @@
    "id": 559595,
    "matchday": 14,
    "score": {
-    "away": null,
-    "home": null
+    "away": 2,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-12T19:45:00Z"
   },
   {
@@ -245,11 +140,11 @@
    "id": 559597,
    "matchday": 14,
    "score": {
-    "away": null,
-    "home": null
+    "away": 0,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-12T19:45:00Z"
   },
   {
@@ -266,11 +161,11 @@
    "id": 559598,
    "matchday": 14,
    "score": {
-    "away": null,
-    "home": null
+    "away": 1,
+    "home": 0
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-12T19:45:00Z"
   },
   {
@@ -287,11 +182,11 @@
    "id": 559599,
    "matchday": 14,
    "score": {
-    "away": null,
-    "home": null
+    "away": 0,
+    "home": 2
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-12T19:45:00Z"
   },
   {
@@ -548,7 +443,7 @@
   }
  ],
  "window": {
-  "from": "2026-12-05",
-  "to": "2027-01-11"
+  "from": "2026-12-06",
+  "to": "2027-01-12"
  }
 }
