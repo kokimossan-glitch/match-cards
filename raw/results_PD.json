@@ -3296,6 +3296,90 @@
    "stage": "REGULAR_SEASON",
    "status": "FINISHED",
    "utcDate": "2026-12-12T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 95,
+    "name": "Valencia CF",
+    "shortName": "Valencia"
+   },
+   "home": {
+    "id": 78,
+    "name": "Club Atlético de Madrid",
+    "shortName": "Atleti"
+   },
+   "id": 564787,
+   "matchday": 16,
+   "score": {
+    "away": 2,
+    "home": 2
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-12-13T13:00:00Z"
+  },
+  {
+   "away": {
+    "id": 77,
+    "name": "Athletic Club",
+    "shortName": "Athletic"
+   },
+   "home": {
+    "id": 560,
+    "name": "RC Deportivo La Coruña",
+    "shortName": "Deportivo"
+   },
+   "id": 564781,
+   "matchday": 16,
+   "score": {
+    "away": 1,
+    "home": 1
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-12-13T15:15:00Z"
+  },
+  {
+   "away": {
+    "id": 82,
+    "name": "Getafe CF",
+    "shortName": "Getafe"
+   },
+   "home": {
+    "id": 92,
+    "name": "Real Sociedad de Fútbol",
+    "shortName": "Real Sociedad"
+   },
+   "id": 564786,
+   "matchday": 16,
+   "score": {
+    "away": 0,
+    "home": 2
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-12-13T17:30:00Z"
+  },
+  {
+   "away": {
+    "id": 79,
+    "name": "CA Osasuna",
+    "shortName": "Osasuna"
+   },
+   "home": {
+    "id": 86,
+    "name": "Real Madrid CF",
+    "shortName": "Real Madrid"
+   },
+   "id": 564780,
+   "matchday": 16,
+   "score": {
+    "away": 0,
+    "home": 5
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2026-12-13T20:00:00Z"
   }
  ]
 }

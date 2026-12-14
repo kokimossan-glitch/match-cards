@@ -5,39 +5,25 @@
    "rows": [
     {
      "draw": 3,
-     "gd": 20,
+     "gd": 21,
      "lost": 0,
-     "played": 14,
-     "points": 36,
+     "played": 15,
+     "points": 39,
      "rank": 1,
      "team": {
       "id": 110,
       "name": "SS Lazio",
       "shortName": "Lazio"
      },
-     "won": 11
+     "won": 12
     },
     {
-     "draw": 3,
-     "gd": 28,
-     "lost": 1,
-     "played": 14,
-     "points": 33,
-     "rank": 2,
-     "team": {
-      "id": 100,
-      "name": "AS Roma",
-      "shortName": "Roma"
-     },
-     "won": 10
-    },
-    {
-     "draw": 3,
+     "draw": 4,
      "gd": 19,
      "lost": 1,
-     "played": 14,
-     "points": 33,
-     "rank": 3,
+     "played": 15,
+     "points": 34,
+     "rank": 2,
      "team": {
       "id": 108,
       "name": "FC Internazionale Milano",
@@ -46,16 +32,30 @@
      "won": 10
     },
     {
-     "draw": 3,
+     "draw": 4,
      "gd": 16,
      "lost": 1,
-     "played": 14,
-     "points": 33,
-     "rank": 4,
+     "played": 15,
+     "points": 34,
+     "rank": 3,
      "team": {
       "id": 98,
       "name": "AC Milan",
       "shortName": "Milan"
+     },
+     "won": 10
+    },
+    {
+     "draw": 3,
+     "gd": 27,
+     "lost": 2,
+     "played": 15,
+     "points": 33,
+     "rank": 4,
+     "team": {
+      "id": 100,
+      "name": "AS Roma",
+      "shortName": "Roma"
      },
      "won": 10
     },
@@ -116,11 +116,11 @@
      "won": 6
     },
     {
-     "draw": 4,
+     "draw": 5,
      "gd": 4,
      "lost": 5,
-     "played": 14,
-     "points": 19,
+     "played": 15,
+     "points": 20,
      "rank": 9,
      "team": {
       "id": 113,
@@ -172,11 +172,11 @@
      "won": 5
     },
     {
-     "draw": 3,
+     "draw": 4,
      "gd": -4,
      "lost": 7,
-     "played": 14,
-     "points": 15,
+     "played": 15,
+     "points": 16,
      "rank": 13,
      "team": {
       "id": 586,
@@ -215,9 +215,9 @@
     },
     {
      "draw": 3,
-     "gd": -10,
-     "lost": 8,
-     "played": 14,
+     "gd": -11,
+     "lost": 9,
+     "played": 15,
      "points": 12,
      "rank": 16,
      "team": {
@@ -243,11 +243,25 @@
     },
     {
      "draw": 2,
-     "gd": -16,
+     "gd": -15,
      "lost": 10,
      "played": 15,
      "points": 11,
      "rank": 18,
+     "team": {
+      "id": 112,
+      "name": "Parma Calcio 1913",
+      "shortName": "Parma"
+     },
+     "won": 3
+    },
+    {
+     "draw": 2,
+     "gd": -16,
+     "lost": 10,
+     "played": 15,
+     "points": 11,
+     "rank": 19,
      "team": {
       "id": 454,
       "name": "Venezia FC",
@@ -261,25 +275,11 @@
      "lost": 10,
      "played": 15,
      "points": 9,
-     "rank": 19,
+     "rank": 20,
      "team": {
       "id": 115,
       "name": "Udinese Calcio",
       "shortName": "Udinese"
-     },
-     "won": 2
-    },
-    {
-     "draw": 2,
-     "gd": -16,
-     "lost": 10,
-     "played": 14,
-     "points": 8,
-     "rank": 20,
-     "team": {
-      "id": 112,
-      "name": "Parma Calcio 1913",
-      "shortName": "Parma"
      },
      "won": 2
     }

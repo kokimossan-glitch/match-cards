@@ -18,44 +18,44 @@
      "won": 9
     },
     {
-     "draw": 5,
-     "gd": 21,
-     "lost": 0,
-     "played": 12,
-     "points": 26,
-     "rank": 2,
-     "team": {
-      "id": 5,
-      "name": "FC Bayern München",
-      "shortName": "Bayern"
-     },
-     "won": 7
-    },
-    {
      "draw": 1,
-     "gd": 10,
+     "gd": 13,
      "lost": 3,
-     "played": 12,
-     "points": 25,
-     "rank": 3,
+     "played": 13,
+     "points": 28,
+     "rank": 2,
      "team": {
       "id": 3,
       "name": "Bayer 04 Leverkusen",
       "shortName": "Leverkusen"
      },
-     "won": 8
+     "won": 9
     },
     {
      "draw": 3,
-     "gd": 11,
+     "gd": 14,
      "lost": 2,
-     "played": 12,
-     "points": 24,
-     "rank": 4,
+     "played": 13,
+     "points": 27,
+     "rank": 3,
      "team": {
       "id": 17,
       "name": "SC Freiburg",
       "shortName": "Freiburg"
+     },
+     "won": 8
+    },
+    {
+     "draw": 5,
+     "gd": 19,
+     "lost": 1,
+     "played": 13,
+     "points": 26,
+     "rank": 4,
+     "team": {
+      "id": 5,
+      "name": "FC Bayern München",
+      "shortName": "Bayern"
      },
      "won": 7
     },
@@ -89,9 +89,9 @@
     },
     {
      "draw": 4,
-     "gd": 5,
-     "lost": 3,
-     "played": 12,
+     "gd": 2,
+     "lost": 4,
+     "played": 13,
      "points": 19,
      "rank": 7,
      "team": {
@@ -159,9 +159,9 @@
     },
     {
      "draw": 1,
-     "gd": 0,
-     "lost": 6,
-     "played": 12,
+     "gd": -3,
+     "lost": 7,
+     "played": 13,
      "points": 16,
      "rank": 12,
      "team": {
@@ -173,11 +173,25 @@
     },
     {
      "draw": 1,
-     "gd": -15,
+     "gd": -4,
      "lost": 7,
      "played": 13,
      "points": 16,
      "rank": 13,
+     "team": {
+      "id": 2,
+      "name": "TSG 1899 Hoffenheim",
+      "shortName": "Hoffenheim"
+     },
+     "won": 5
+    },
+    {
+     "draw": 1,
+     "gd": -15,
+     "lost": 7,
+     "played": 13,
+     "points": 16,
+     "rank": 14,
      "team": {
       "id": 7,
       "name": "Hamburger SV",
@@ -191,27 +205,13 @@
      "lost": 6,
      "played": 13,
      "points": 13,
-     "rank": 14,
+     "rank": 15,
      "team": {
       "id": 29,
       "name": "SC Paderborn 07",
       "shortName": "SC Paderborn"
      },
      "won": 3
-    },
-    {
-     "draw": 1,
-     "gd": -6,
-     "lost": 7,
-     "played": 12,
-     "points": 13,
-     "rank": 15,
-     "team": {
-      "id": 2,
-      "name": "TSG 1899 Hoffenheim",
-      "shortName": "Hoffenheim"
-     },
-     "won": 4
     },
     {
      "draw": 4,

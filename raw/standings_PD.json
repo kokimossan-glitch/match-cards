@@ -19,24 +19,24 @@
     },
     {
      "draw": 1,
-     "gd": 25,
+     "gd": 30,
      "lost": 3,
-     "played": 16,
-     "points": 37,
+     "played": 17,
+     "points": 40,
      "rank": 2,
      "team": {
       "id": 86,
       "name": "Real Madrid CF",
       "shortName": "Real Madrid"
      },
-     "won": 12
+     "won": 13
     },
     {
-     "draw": 1,
+     "draw": 2,
      "gd": 15,
      "lost": 4,
-     "played": 16,
-     "points": 34,
+     "played": 17,
+     "points": 35,
      "rank": 3,
      "team": {
       "id": 78,
@@ -74,25 +74,25 @@
      "won": 7
     },
     {
-     "draw": 3,
-     "gd": 6,
-     "lost": 6,
-     "played": 16,
-     "points": 24,
+     "draw": 1,
+     "gd": -6,
+     "lost": 8,
+     "played": 17,
+     "points": 25,
      "rank": 6,
      "team": {
-      "id": 94,
-      "name": "Villarreal CF",
-      "shortName": "Villarreal"
+      "id": 92,
+      "name": "Real Sociedad de Fútbol",
+      "shortName": "Real Sociedad"
      },
-     "won": 7
+     "won": 8
     },
     {
-     "draw": 5,
+     "draw": 6,
      "gd": 9,
      "lost": 4,
-     "played": 15,
-     "points": 23,
+     "played": 16,
+     "points": 24,
      "rank": 7,
      "team": {
       "id": 77,
@@ -102,16 +102,16 @@
      "won": 6
     },
     {
-     "draw": 1,
-     "gd": -8,
-     "lost": 8,
+     "draw": 3,
+     "gd": 6,
+     "lost": 6,
      "played": 16,
-     "points": 22,
+     "points": 24,
      "rank": 8,
      "team": {
-      "id": 92,
-      "name": "Real Sociedad de Fútbol",
-      "shortName": "Real Sociedad"
+      "id": 94,
+      "name": "Villarreal CF",
+      "shortName": "Villarreal"
      },
      "won": 7
     },
@@ -144,32 +144,32 @@
      "won": 6
     },
     {
-     "draw": 4,
-     "gd": -8,
-     "lost": 6,
-     "played": 15,
-     "points": 19,
-     "rank": 11,
-     "team": {
-      "id": 79,
-      "name": "CA Osasuna",
-      "shortName": "Osasuna"
-     },
-     "won": 5
-    },
-    {
-     "draw": 6,
+     "draw": 7,
      "gd": -4,
      "lost": 5,
-     "played": 15,
-     "points": 18,
-     "rank": 12,
+     "played": 16,
+     "points": 19,
+     "rank": 11,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
       "shortName": "Deportivo"
      },
      "won": 4
+    },
+    {
+     "draw": 4,
+     "gd": -13,
+     "lost": 7,
+     "played": 16,
+     "points": 19,
+     "rank": 12,
+     "team": {
+      "id": 79,
+      "name": "CA Osasuna",
+      "shortName": "Osasuna"
+     },
+     "won": 5
     },
     {
      "draw": 3,
@@ -200,11 +200,11 @@
      "won": 4
     },
     {
-     "draw": 4,
+     "draw": 5,
      "gd": -8,
      "lost": 7,
-     "played": 15,
-     "points": 16,
+     "played": 16,
+     "points": 17,
      "rank": 15,
      "team": {
       "id": 95,
@@ -243,9 +243,9 @@
     },
     {
      "draw": 4,
-     "gd": -16,
-     "lost": 8,
-     "played": 15,
+     "gd": -18,
+     "lost": 9,
+     "played": 16,
      "points": 13,
      "rank": 18,
      "team": {

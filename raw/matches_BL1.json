@@ -2,48 +2,6 @@
  "matches": [
   {
    "away": {
-    "id": 4,
-    "name": "Borussia Dortmund",
-    "shortName": "Dortmund"
-   },
-   "home": {
-    "id": 6,
-    "name": "FC Schalke 04",
-    "shortName": "Schalke"
-   },
-   "id": 565876,
-   "matchday": 12,
-   "score": {
-    "away": 1,
-    "home": 0
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-06T14:30:00Z"
-  },
-  {
-   "away": {
-    "id": 10,
-    "name": "VfB Stuttgart",
-    "shortName": "Stuttgart"
-   },
-   "home": {
-    "id": 719,
-    "name": "SV 07 Elversberg",
-    "shortName": "Elversberg"
-   },
-   "id": 565880,
-   "matchday": 12,
-   "score": {
-    "away": 2,
-    "home": 5
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-06T16:30:00Z"
-  },
-  {
-   "away": {
     "id": 6,
     "name": "FC Schalke 04",
     "shortName": "Schalke"
@@ -182,11 +140,11 @@
    "id": 565889,
    "matchday": 13,
    "score": {
-    "away": null,
-    "home": null
+    "away": 4,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-13T14:30:00Z"
   },
   {
@@ -203,11 +161,11 @@
    "id": 565891,
    "matchday": 13,
    "score": {
-    "away": null,
-    "home": null
+    "away": 1,
+    "home": 3
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-13T16:30:00Z"
   },
   {
@@ -224,11 +182,11 @@
    "id": 565885,
    "matchday": 13,
    "score": {
-    "away": null,
-    "home": null
+    "away": 3,
+    "home": 0
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-13T18:30:00Z"
   },
   {
@@ -692,10 +650,94 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-12T19:30:00Z"
+  },
+  {
+   "away": {
+    "id": 19,
+    "name": "Eintracht Frankfurt",
+    "shortName": "Frankfurt"
+   },
+   "home": {
+    "id": 719,
+    "name": "SV 07 Elversberg",
+    "shortName": "Elversberg"
+   },
+   "id": 565918,
+   "matchday": 16,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-13T17:30:00Z"
+  },
+  {
+   "away": {
+    "id": 7,
+    "name": "Hamburger SV",
+    "shortName": "HSV"
+   },
+   "home": {
+    "id": 17,
+    "name": "SC Freiburg",
+    "shortName": "Freiburg"
+   },
+   "id": 565912,
+   "matchday": 16,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-13T19:30:00Z"
+  },
+  {
+   "away": {
+    "id": 29,
+    "name": "SC Paderborn 07",
+    "shortName": "SC Paderborn"
+   },
+   "home": {
+    "id": 28,
+    "name": "1. FC Union Berlin",
+    "shortName": "Union Berlin"
+   },
+   "id": 565915,
+   "matchday": 16,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-13T19:30:00Z"
+  },
+  {
+   "away": {
+    "id": 3,
+    "name": "Bayer 04 Leverkusen",
+    "shortName": "Leverkusen"
+   },
+   "home": {
+    "id": 5,
+    "name": "FC Bayern München",
+    "shortName": "Bayern"
+   },
+   "id": 565916,
+   "matchday": 16,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-13T19:30:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-06",
-  "to": "2027-01-12"
+  "from": "2026-12-07",
+  "to": "2027-01-13"
  }
 }
