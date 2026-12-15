@@ -734,10 +734,31 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-13T19:30:00Z"
+  },
+  {
+   "away": {
+    "id": 12,
+    "name": "SV Werder Bremen",
+    "shortName": "Bremen"
+   },
+   "home": {
+    "id": 6,
+    "name": "FC Schalke 04",
+    "shortName": "Schalke"
+   },
+   "id": 565913,
+   "matchday": 16,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-14T19:30:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-07",
-  "to": "2027-01-13"
+  "from": "2026-12-08",
+  "to": "2027-01-14"
  }
 }

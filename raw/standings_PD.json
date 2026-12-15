@@ -172,32 +172,32 @@
      "won": 5
     },
     {
-     "draw": 3,
-     "gd": -12,
-     "lost": 8,
+     "draw": 6,
+     "gd": 0,
+     "lost": 6,
      "played": 16,
      "points": 18,
      "rank": 13,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano"
-     },
-     "won": 5
-    },
-    {
-     "draw": 5,
-     "gd": 0,
-     "lost": 6,
-     "played": 15,
-     "points": 17,
-     "rank": 14,
      "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
       "shortName": "Espanyol"
      },
      "won": 4
+    },
+    {
+     "draw": 3,
+     "gd": -12,
+     "lost": 8,
+     "played": 16,
+     "points": 18,
+     "rank": 14,
+     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano"
+     },
+     "won": 5
     },
     {
      "draw": 5,
@@ -214,11 +214,11 @@
      "won": 4
     },
     {
-     "draw": 7,
+     "draw": 8,
      "gd": -5,
      "lost": 6,
-     "played": 15,
-     "points": 13,
+     "played": 16,
+     "points": 14,
      "rank": 16,
      "team": {
       "id": 558,

@@ -89,9 +89,9 @@
     },
     {
      "draw": 3,
-     "gd": 8,
-     "lost": 4,
-     "played": 14,
+     "gd": 7,
+     "lost": 5,
+     "played": 15,
      "points": 24,
      "rank": 7,
      "team": {
@@ -116,12 +116,26 @@
      "won": 6
     },
     {
+     "draw": 4,
+     "gd": 1,
+     "lost": 5,
+     "played": 15,
+     "points": 22,
+     "rank": 9,
+     "team": {
+      "id": 102,
+      "name": "Atalanta BC",
+      "shortName": "Atalanta"
+     },
+     "won": 6
+    },
+    {
      "draw": 5,
      "gd": 4,
      "lost": 5,
      "played": 15,
      "points": 20,
-     "rank": 9,
+     "rank": 10,
      "team": {
       "id": 113,
       "name": "SSC Napoli",
@@ -130,24 +144,10 @@
      "won": 5
     },
     {
-     "draw": 4,
-     "gd": -2,
-     "lost": 5,
-     "played": 14,
-     "points": 19,
-     "rank": 10,
-     "team": {
-      "id": 102,
-      "name": "Atalanta BC",
-      "shortName": "Atalanta"
-     },
-     "won": 5
-    },
-    {
      "draw": 2,
-     "gd": -7,
-     "lost": 7,
-     "played": 14,
+     "gd": -10,
+     "lost": 8,
+     "played": 15,
      "points": 17,
      "rank": 11,
      "team": {
@@ -187,17 +187,17 @@
     },
     {
      "draw": 1,
-     "gd": -7,
+     "gd": -6,
      "lost": 9,
-     "played": 14,
-     "points": 13,
+     "played": 15,
+     "points": 16,
      "rank": 14,
      "team": {
       "id": 5911,
       "name": "AC Monza",
       "shortName": "Monza"
      },
-     "won": 4
+     "won": 5
     },
     {
      "draw": 1,
