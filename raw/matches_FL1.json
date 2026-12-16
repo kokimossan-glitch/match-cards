@@ -377,10 +377,31 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-03T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 521,
+    "name": "Lille OSC",
+    "shortName": "Lille"
+   },
+   "home": {
+    "id": 516,
+    "name": "Olympique de Marseille",
+    "shortName": "Marseille"
+   },
+   "id": 559576,
+   "matchday": 16,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-15T19:45:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-08",
-  "to": "2027-01-14"
+  "from": "2026-12-09",
+  "to": "2027-01-15"
  }
 }

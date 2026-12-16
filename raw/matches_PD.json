@@ -224,11 +224,11 @@
    "id": 564778,
    "matchday": 16,
    "score": {
-    "away": null,
-    "home": null
+    "away": 1,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-14T20:00:00Z"
   },
   {
@@ -863,7 +863,7 @@
   }
  ],
  "window": {
-  "from": "2026-12-08",
-  "to": "2027-01-14"
+  "from": "2026-12-09",
+  "to": "2027-01-15"
  }
 }

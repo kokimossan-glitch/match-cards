@@ -755,10 +755,31 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-14T19:30:00Z"
+  },
+  {
+   "away": {
+    "id": 15,
+    "name": "1. FSV Mainz 05",
+    "shortName": "Mainz"
+   },
+   "home": {
+    "id": 10,
+    "name": "VfB Stuttgart",
+    "shortName": "Stuttgart"
+   },
+   "id": 565925,
+   "matchday": 17,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-15T19:30:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-08",
-  "to": "2027-01-14"
+  "from": "2026-12-09",
+  "to": "2027-01-15"
  }
 }
