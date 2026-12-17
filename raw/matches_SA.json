@@ -1049,10 +1049,115 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-11T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 108,
+    "name": "FC Internazionale Milano",
+    "shortName": "Inter"
+   },
+   "home": {
+    "id": 112,
+    "name": "Parma Calcio 1913",
+    "shortName": "Parma"
+   },
+   "id": 558440,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-15T17:30:00Z"
+  },
+  {
+   "away": {
+    "id": 100,
+    "name": "AS Roma",
+    "shortName": "Roma"
+   },
+   "home": {
+    "id": 102,
+    "name": "Atalanta BC",
+    "shortName": "Atalanta"
+   },
+   "id": 558448,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-15T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 7397,
+    "name": "Como 1907",
+    "shortName": "Como 1907"
+   },
+   "home": {
+    "id": 104,
+    "name": "Cagliari Calcio",
+    "shortName": "Cagliari"
+   },
+   "id": 558443,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-16T14:00:00Z"
+  },
+  {
+   "away": {
+    "id": 103,
+    "name": "Bologna FC 1909",
+    "shortName": "Bologna"
+   },
+   "home": {
+    "id": 110,
+    "name": "SS Lazio",
+    "shortName": "Lazio"
+   },
+   "id": 558446,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-16T17:00:00Z"
+  },
+  {
+   "away": {
+    "id": 99,
+    "name": "ACF Fiorentina",
+    "shortName": "Fiorentina"
+   },
+   "home": {
+    "id": 113,
+    "name": "SSC Napoli",
+    "shortName": "Napoli"
+   },
+   "id": 558445,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-16T19:45:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-09",
-  "to": "2027-01-15"
+  "from": "2026-12-10",
+  "to": "2027-01-16"
  }
 }

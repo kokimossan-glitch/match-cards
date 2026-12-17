@@ -1259,10 +1259,157 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-07T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 62,
+    "name": "Everton FC",
+    "shortName": "Everton"
+   },
+   "home": {
+    "id": 1076,
+    "name": "Coventry City FC",
+    "shortName": "Coventry City"
+   },
+   "id": 560748,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-16T12:30:00Z"
+  },
+  {
+   "away": {
+    "id": 351,
+    "name": "Nottingham Forest FC",
+    "shortName": "Nottingham"
+   },
+   "home": {
+    "id": 65,
+    "name": "Manchester City FC",
+    "shortName": "Man City"
+   },
+   "id": 560743,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-16T15:00:00Z"
+  },
+  {
+   "away": {
+    "id": 71,
+    "name": "Sunderland AFC",
+    "shortName": "Sunderland"
+   },
+   "home": {
+    "id": 61,
+    "name": "Chelsea FC",
+    "shortName": "Chelsea"
+   },
+   "id": 560744,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-16T15:00:00Z"
+  },
+  {
+   "away": {
+    "id": 354,
+    "name": "Crystal Palace FC",
+    "shortName": "Crystal Palace"
+   },
+   "home": {
+    "id": 64,
+    "name": "Liverpool FC",
+    "shortName": "Liverpool"
+   },
+   "id": 560749,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-16T15:00:00Z"
+  },
+  {
+   "away": {
+    "id": 57,
+    "name": "Arsenal FC",
+    "shortName": "Arsenal"
+   },
+   "home": {
+    "id": 322,
+    "name": "Hull City AFC",
+    "shortName": "Hull City"
+   },
+   "id": 560750,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-16T15:00:00Z"
+  },
+  {
+   "away": {
+    "id": 63,
+    "name": "Fulham FC",
+    "shortName": "Fulham"
+   },
+   "home": {
+    "id": 67,
+    "name": "Newcastle United FC",
+    "shortName": "Newcastle"
+   },
+   "id": 560751,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-16T15:00:00Z"
+  },
+  {
+   "away": {
+    "id": 66,
+    "name": "Manchester United FC",
+    "shortName": "Man United"
+   },
+   "home": {
+    "id": 58,
+    "name": "Aston Villa FC",
+    "shortName": "Aston Villa"
+   },
+   "id": 560746,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-16T17:30:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-09",
-  "to": "2027-01-15"
+  "from": "2026-12-10",
+  "to": "2027-01-16"
  }
 }
