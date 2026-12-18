@@ -1406,10 +1406,52 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-16T17:30:00Z"
+  },
+  {
+   "away": {
+    "id": 349,
+    "name": "Ipswich Town FC",
+    "shortName": "Ipswich Town"
+   },
+   "home": {
+    "id": 1044,
+    "name": "AFC Bournemouth",
+    "shortName": "Bournemouth"
+   },
+   "id": 560742,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-17T14:00:00Z"
+  },
+  {
+   "away": {
+    "id": 341,
+    "name": "Leeds United FC",
+    "shortName": "Leeds United"
+   },
+   "home": {
+    "id": 73,
+    "name": "Tottenham Hotspur FC",
+    "shortName": "Tottenham"
+   },
+   "id": 560747,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-17T16:30:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-10",
-  "to": "2027-01-16"
+  "from": "2026-12-11",
+  "to": "2027-01-17"
  }
 }

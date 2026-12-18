@@ -1154,10 +1154,94 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-16T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 115,
+    "name": "Udinese Calcio",
+    "shortName": "Udinese"
+   },
+   "home": {
+    "id": 5890,
+    "name": "US Lecce",
+    "shortName": "Lecce"
+   },
+   "id": 558442,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-17T11:30:00Z"
+  },
+  {
+   "away": {
+    "id": 5911,
+    "name": "AC Monza",
+    "shortName": "Monza"
+   },
+   "home": {
+    "id": 471,
+    "name": "US Sassuolo Calcio",
+    "shortName": "Sassuolo"
+   },
+   "id": 558444,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-17T14:00:00Z"
+  },
+  {
+   "away": {
+    "id": 586,
+    "name": "Torino FC",
+    "shortName": "Torino"
+   },
+   "home": {
+    "id": 98,
+    "name": "AC Milan",
+    "shortName": "Milan"
+   },
+   "id": 558439,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-17T17:00:00Z"
+  },
+  {
+   "away": {
+    "id": 107,
+    "name": "Genoa CFC",
+    "shortName": "Genoa"
+   },
+   "home": {
+    "id": 109,
+    "name": "Juventus FC",
+    "shortName": "Juventus"
+   },
+   "id": 558441,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-17T19:45:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-10",
-  "to": "2027-01-16"
+  "from": "2026-12-11",
+  "to": "2027-01-17"
  }
 }

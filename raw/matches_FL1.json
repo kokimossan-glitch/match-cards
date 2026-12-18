@@ -503,10 +503,73 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-16T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 511,
+    "name": "Toulouse FC",
+    "shortName": "Toulouse"
+   },
+   "home": {
+    "id": 1045,
+    "name": "Paris FC",
+    "shortName": "Paris FC"
+   },
+   "id": 559578,
+   "matchday": 16,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-17T14:00:00Z"
+  },
+  {
+   "away": {
+    "id": 512,
+    "name": "Stade Brestois 29",
+    "shortName": "Brest"
+   },
+   "home": {
+    "id": 548,
+    "name": "AS Monaco FC",
+    "shortName": "Monaco"
+   },
+   "id": 559583,
+   "matchday": 16,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-17T16:15:00Z"
+  },
+  {
+   "away": {
+    "id": 525,
+    "name": "FC Lorient",
+    "shortName": "Lorient"
+   },
+   "home": {
+    "id": 523,
+    "name": "Olympique Lyonnais",
+    "shortName": "Olympique Lyon"
+   },
+   "id": 559577,
+   "matchday": 16,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-17T19:45:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-10",
-  "to": "2027-01-16"
+  "from": "2026-12-11",
+  "to": "2027-01-17"
  }
 }
