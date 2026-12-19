@@ -5,31 +5,31 @@
    "rows": [
     {
      "draw": 3,
-     "gd": 21,
+     "gd": 25,
      "lost": 0,
-     "played": 15,
-     "points": 39,
+     "played": 16,
+     "points": 42,
      "rank": 1,
      "team": {
       "id": 110,
       "name": "SS Lazio",
       "shortName": "Lazio"
      },
-     "won": 12
+     "won": 13
     },
     {
      "draw": 4,
-     "gd": 19,
+     "gd": 23,
      "lost": 1,
-     "played": 15,
-     "points": 34,
+     "played": 16,
+     "points": 37,
      "rank": 2,
      "team": {
       "id": 108,
       "name": "FC Internazionale Milano",
       "shortName": "Inter"
      },
-     "won": 10
+     "won": 11
     },
     {
      "draw": 4,
@@ -75,9 +75,9 @@
     },
     {
      "draw": 3,
-     "gd": 9,
-     "lost": 4,
-     "played": 15,
+     "gd": 5,
+     "lost": 5,
+     "played": 16,
      "points": 27,
      "rank": 6,
      "team": {
@@ -201,9 +201,9 @@
     },
     {
      "draw": 1,
-     "gd": -14,
-     "lost": 10,
-     "played": 15,
+     "gd": -18,
+     "lost": 11,
+     "played": 16,
      "points": 13,
      "rank": 15,
      "team": {

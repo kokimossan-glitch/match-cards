@@ -18,12 +18,26 @@
      "won": 9
     },
     {
+     "draw": 5,
+     "gd": 21,
+     "lost": 1,
+     "played": 14,
+     "points": 29,
+     "rank": 2,
+     "team": {
+      "id": 5,
+      "name": "FC Bayern München",
+      "shortName": "Bayern"
+     },
+     "won": 8
+    },
+    {
      "draw": 1,
      "gd": 13,
      "lost": 3,
      "played": 13,
      "points": 28,
-     "rank": 2,
+     "rank": 3,
      "team": {
       "id": 3,
       "name": "Bayer 04 Leverkusen",
@@ -37,27 +51,13 @@
      "lost": 2,
      "played": 13,
      "points": 27,
-     "rank": 3,
+     "rank": 4,
      "team": {
       "id": 17,
       "name": "SC Freiburg",
       "shortName": "Freiburg"
      },
      "won": 8
-    },
-    {
-     "draw": 5,
-     "gd": 19,
-     "lost": 1,
-     "played": 13,
-     "points": 26,
-     "rank": 4,
-     "team": {
-      "id": 5,
-      "name": "FC Bayern München",
-      "shortName": "Bayern"
-     },
-     "won": 7
     },
     {
      "draw": 1,
@@ -89,9 +89,9 @@
     },
     {
      "draw": 4,
-     "gd": 2,
-     "lost": 4,
-     "played": 13,
+     "gd": 0,
+     "lost": 5,
+     "played": 14,
      "points": 19,
      "rank": 7,
      "team": {

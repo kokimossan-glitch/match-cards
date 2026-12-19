@@ -2,27 +2,6 @@
  "matches": [
   {
    "away": {
-    "id": 470,
-    "name": "Frosinone Calcio",
-    "shortName": "Frosinone"
-   },
-   "home": {
-    "id": 115,
-    "name": "Udinese Calcio",
-    "shortName": "Udinese"
-   },
-   "id": 558491,
-   "matchday": 15,
-   "score": {
-    "away": 3,
-    "home": 2
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-11T19:45:00Z"
-  },
-  {
-   "away": {
     "id": 454,
     "name": "Venezia FC",
     "shortName": "Venezia FC"
@@ -224,11 +203,11 @@
    "id": 558482,
    "matchday": 16,
    "score": {
-    "away": null,
-    "home": null
+    "away": 6,
+    "home": 2
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-18T17:30:00Z"
   },
   {
@@ -245,11 +224,11 @@
    "id": 558486,
    "matchday": 16,
    "score": {
-    "away": null,
-    "home": null
+    "away": 5,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-18T19:45:00Z"
   },
   {
@@ -1238,10 +1217,31 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-17T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 470,
+    "name": "Frosinone Calcio",
+    "shortName": "Frosinone"
+   },
+   "home": {
+    "id": 454,
+    "name": "Venezia FC",
+    "shortName": "Venezia FC"
+   },
+   "id": 558447,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-18T19:45:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-11",
-  "to": "2027-01-17"
+  "from": "2026-12-12",
+  "to": "2027-01-18"
  }
 }

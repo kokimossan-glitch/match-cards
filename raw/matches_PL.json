@@ -1448,10 +1448,31 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-17T16:30:00Z"
+  },
+  {
+   "away": {
+    "id": 397,
+    "name": "Brighton & Hove Albion FC",
+    "shortName": "Brighton Hove"
+   },
+   "home": {
+    "id": 402,
+    "name": "Brentford FC",
+    "shortName": "Brentford"
+   },
+   "id": 560745,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-18T20:00:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-11",
-  "to": "2027-01-17"
+  "from": "2026-12-12",
+  "to": "2027-01-18"
  }
 }

@@ -2,27 +2,6 @@
  "matches": [
   {
    "away": {
-    "id": 511,
-    "name": "Toulouse FC",
-    "shortName": "Toulouse"
-   },
-   "home": {
-    "id": 519,
-    "name": "AJ Auxerre",
-    "shortName": "Auxerre"
-   },
-   "id": 559602,
-   "matchday": 14,
-   "score": {
-    "away": 1,
-    "home": 1
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-11T19:45:00Z"
-  },
-  {
-   "away": {
     "id": 1045,
     "name": "Paris FC",
     "shortName": "Paris FC"
@@ -569,7 +548,7 @@
   }
  ],
  "window": {
-  "from": "2026-12-11",
-  "to": "2027-01-17"
+  "from": "2026-12-12",
+  "to": "2027-01-18"
  }
 }
