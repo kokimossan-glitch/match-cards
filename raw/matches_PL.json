@@ -224,11 +224,11 @@
    "id": 560695,
    "matchday": 16,
    "score": {
-    "away": null,
-    "home": null
+    "away": 4,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-19T12:30:00Z"
   },
   {
@@ -245,11 +245,11 @@
    "id": 560692,
    "matchday": 16,
    "score": {
-    "away": null,
-    "home": null
+    "away": 0,
+    "home": 3
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-19T15:00:00Z"
   },
   {
@@ -266,11 +266,11 @@
    "id": 560696,
    "matchday": 16,
    "score": {
-    "away": null,
-    "home": null
+    "away": 1,
+    "home": 2
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-19T15:00:00Z"
   },
   {
@@ -287,11 +287,11 @@
    "id": 560698,
    "matchday": 16,
    "score": {
-    "away": null,
-    "home": null
+    "away": 1,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-19T15:00:00Z"
   },
   {
@@ -308,11 +308,11 @@
    "id": 560700,
    "matchday": 16,
    "score": {
-    "away": null,
-    "home": null
+    "away": 1,
+    "home": 2
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-19T17:30:00Z"
   },
   {

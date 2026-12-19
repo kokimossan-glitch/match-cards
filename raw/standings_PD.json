@@ -5,17 +5,17 @@
    "rows": [
     {
      "draw": 0,
-     "gd": 50,
+     "gd": 53,
      "lost": 1,
-     "played": 17,
-     "points": 48,
+     "played": 18,
+     "points": 51,
      "rank": 1,
      "team": {
       "id": 81,
       "name": "FC Barcelona",
       "shortName": "Barça"
      },
-     "won": 16
+     "won": 17
     },
     {
      "draw": 1,
@@ -61,25 +61,39 @@
     },
     {
      "draw": 5,
-     "gd": 5,
+     "gd": 9,
      "lost": 4,
-     "played": 16,
-     "points": 26,
+     "played": 17,
+     "points": 29,
      "rank": 5,
      "team": {
       "id": 559,
       "name": "Sevilla FC",
       "shortName": "Sevilla FC"
      },
-     "won": 7
+     "won": 8
+    },
+    {
+     "draw": 3,
+     "gd": 8,
+     "lost": 6,
+     "played": 17,
+     "points": 27,
+     "rank": 6,
+     "team": {
+      "id": 94,
+      "name": "Villarreal CF",
+      "shortName": "Villarreal"
+     },
+     "won": 8
     },
     {
      "draw": 1,
-     "gd": -6,
-     "lost": 8,
-     "played": 17,
+     "gd": -9,
+     "lost": 9,
+     "played": 18,
      "points": 25,
-     "rank": 6,
+     "rank": 7,
      "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
@@ -93,7 +107,7 @@
      "lost": 4,
      "played": 16,
      "points": 24,
-     "rank": 7,
+     "rank": 8,
      "team": {
       "id": 77,
       "name": "Athletic Club",
@@ -102,18 +116,18 @@
      "won": 6
     },
     {
-     "draw": 3,
-     "gd": 6,
+     "draw": 6,
+     "gd": 2,
      "lost": 6,
-     "played": 16,
-     "points": 24,
-     "rank": 8,
+     "played": 17,
+     "points": 21,
+     "rank": 9,
      "team": {
-      "id": 94,
-      "name": "Villarreal CF",
-      "shortName": "Villarreal"
+      "id": 80,
+      "name": "RCD Espanyol de Barcelona",
+      "shortName": "Espanyol"
      },
-     "won": 7
+     "won": 5
     },
     {
      "draw": 6,
@@ -121,7 +135,7 @@
      "lost": 5,
      "played": 16,
      "points": 21,
-     "rank": 9,
+     "rank": 10,
      "team": {
       "id": 263,
       "name": "Deportivo Alavés",
@@ -131,11 +145,11 @@
     },
     {
      "draw": 3,
-     "gd": -11,
-     "lost": 7,
-     "played": 16,
+     "gd": -15,
+     "lost": 8,
+     "played": 17,
      "points": 21,
-     "rank": 10,
+     "rank": 11,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -149,7 +163,7 @@
      "lost": 5,
      "played": 16,
      "points": 19,
-     "rank": 11,
+     "rank": 12,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
@@ -159,31 +173,17 @@
     },
     {
      "draw": 4,
-     "gd": -13,
-     "lost": 7,
-     "played": 16,
+     "gd": -15,
+     "lost": 8,
+     "played": 17,
      "points": 19,
-     "rank": 12,
+     "rank": 13,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
       "shortName": "Osasuna"
      },
      "won": 5
-    },
-    {
-     "draw": 6,
-     "gd": 0,
-     "lost": 6,
-     "played": 16,
-     "points": 18,
-     "rank": 13,
-     "team": {
-      "id": 80,
-      "name": "RCD Espanyol de Barcelona",
-      "shortName": "Espanyol"
-     },
-     "won": 4
     },
     {
      "draw": 3,
@@ -201,9 +201,9 @@
     },
     {
      "draw": 5,
-     "gd": -8,
-     "lost": 7,
-     "played": 16,
+     "gd": -10,
+     "lost": 8,
+     "played": 17,
      "points": 17,
      "rank": 15,
      "team": {
