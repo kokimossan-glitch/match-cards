@@ -1,7 +1,386 @@
 {
- "matches": [],
+ "matches": [
+  {
+   "away": {
+    "id": 78,
+    "name": "Club Atlético de Madrid",
+    "shortName": "Atleti"
+   },
+   "home": {
+    "id": 5721,
+    "name": "FK Bodø/Glimt",
+    "shortName": "Bodø/Glimt"
+   },
+   "id": 575292,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-19T17:45:00Z"
+  },
+  {
+   "away": {
+    "id": 675,
+    "name": "Feyenoord Rotterdam",
+    "shortName": "Feyenoord"
+   },
+   "home": {
+    "id": 610,
+    "name": "Galatasaray SK",
+    "shortName": "Galatasaray"
+   },
+   "id": 575318,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-19T17:45:00Z"
+  },
+  {
+   "away": {
+    "id": 2016,
+    "name": "LASK Linz",
+    "shortName": "LASK"
+   },
+   "home": {
+    "id": 86,
+    "name": "Real Madrid CF",
+    "shortName": "Real Madrid"
+   },
+   "id": 575282,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-19T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 64,
+    "name": "Liverpool FC",
+    "shortName": "Liverpool"
+   },
+   "home": {
+    "id": 108,
+    "name": "FC Internazionale Milano",
+    "shortName": "Inter"
+   },
+   "id": 575285,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-19T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 851,
+    "name": "Club Brugge KV",
+    "shortName": "Club Brugge"
+   },
+   "home": {
+    "id": 10,
+    "name": "VfB Stuttgart",
+    "shortName": "Stuttgart"
+   },
+   "id": 575302,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-19T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 4,
+    "name": "Borussia Dortmund",
+    "shortName": "Dortmund"
+   },
+   "home": {
+    "id": 58,
+    "name": "Aston Villa FC",
+    "shortName": "Aston Villa"
+   },
+   "id": 575303,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-19T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 100,
+    "name": "AS Roma",
+    "shortName": "Roma"
+   },
+   "home": {
+    "id": 1899,
+    "name": "PAE AEK",
+    "shortName": "PAE AEK"
+   },
+   "id": 575307,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-19T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 930,
+    "name": "SK Slavia Praha",
+    "shortName": "Slavia Praha"
+   },
+   "home": {
+    "id": 503,
+    "name": "FC Porto",
+    "shortName": "Porto"
+   },
+   "id": 575308,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-19T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 7509,
+    "name": "ŠK Slovan Bratislava",
+    "shortName": "Sl. Bratislava"
+   },
+   "home": {
+    "id": 521,
+    "name": "Lille OSC",
+    "shortName": "Lille"
+   },
+   "id": 575321,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-19T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 94,
+    "name": "Villarreal CF",
+    "shortName": "Villarreal"
+   },
+   "home": {
+    "id": 613,
+    "name": "Fenerbahçe SK",
+    "shortName": "Fenerbahçe"
+   },
+   "id": 575314,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-20T17:45:00Z"
+  },
+  {
+   "away": {
+    "id": 113,
+    "name": "SSC Napoli",
+    "shortName": "Napoli"
+   },
+   "home": {
+    "id": 10233,
+    "name": "Sabah FK",
+    "shortName": "Sabah FK"
+   },
+   "id": 575320,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-20T17:45:00Z"
+  },
+  {
+   "away": {
+    "id": 65,
+    "name": "Manchester City FC",
+    "shortName": "Man City"
+   },
+   "home": {
+    "id": 546,
+    "name": "Racing Club de Lens",
+    "shortName": "RC Lens"
+   },
+   "id": 575284,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-20T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 81,
+    "name": "FC Barcelona",
+    "shortName": "Barça"
+   },
+   "home": {
+    "id": 498,
+    "name": "Sporting Clube de Portugal",
+    "shortName": "Sporting CP"
+   },
+   "id": 575288,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-20T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 524,
+    "name": "Paris Saint-Germain FC",
+    "shortName": "PSG"
+   },
+   "home": {
+    "id": 7397,
+    "name": "Como 1907",
+    "shortName": "Como 1907"
+   },
+   "id": 575294,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-20T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 57,
+    "name": "Arsenal FC",
+    "shortName": "Arsenal"
+   },
+   "home": {
+    "id": 90,
+    "name": "Real Betis Balompié",
+    "shortName": "Real Betis"
+   },
+   "id": 575297,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-20T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 5,
+    "name": "FC Bayern München",
+    "shortName": "Bayern"
+   },
+   "home": {
+    "id": 66,
+    "name": "Manchester United FC",
+    "shortName": "Man United"
+   },
+   "id": 575300,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-20T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 674,
+    "name": "PSV",
+    "shortName": "PSV"
+   },
+   "home": {
+    "id": 5720,
+    "name": "Viking FK",
+    "shortName": "Viking"
+   },
+   "id": 575312,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-20T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 1887,
+    "name": "FK Shakhtar Donetsk",
+    "shortName": "Shaktar"
+   },
+   "home": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "shortName": "RB Leipzig"
+   },
+   "id": 575313,
+   "matchday": 7,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "LEAGUE_STAGE",
+   "status": "TIMED",
+   "utcDate": "2027-01-20T20:00:00Z"
+  }
+ ],
  "window": {
-  "from": "2026-12-12",
-  "to": "2027-01-18"
+  "from": "2026-12-14",
+  "to": "2027-01-20"
  }
 }

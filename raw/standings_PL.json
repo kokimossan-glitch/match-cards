@@ -5,17 +5,17 @@
    "rows": [
     {
      "draw": 4,
-     "gd": 13,
+     "gd": 14,
      "lost": 1,
-     "played": 15,
-     "points": 34,
+     "played": 16,
+     "points": 37,
      "rank": 1,
      "team": {
       "id": 57,
       "name": "Arsenal FC",
       "shortName": "Arsenal"
      },
-     "won": 10
+     "won": 11
     },
     {
      "draw": 4,
@@ -32,30 +32,30 @@
      "won": 9
     },
     {
+     "draw": 3,
+     "gd": 21,
+     "lost": 4,
+     "played": 16,
+     "points": 30,
+     "rank": 3,
+     "team": {
+      "id": 397,
+      "name": "Brighton & Hove Albion FC",
+      "shortName": "Brighton Hove"
+     },
+     "won": 9
+    },
+    {
      "draw": 5,
      "gd": 7,
      "lost": 3,
      "played": 16,
      "points": 29,
-     "rank": 3,
+     "rank": 4,
      "team": {
       "id": 64,
       "name": "Liverpool FC",
       "shortName": "Liverpool"
-     },
-     "won": 8
-    },
-    {
-     "draw": 3,
-     "gd": 17,
-     "lost": 4,
-     "played": 15,
-     "points": 27,
-     "rank": 4,
-     "team": {
-      "id": 397,
-      "name": "Brighton & Hove Albion FC",
-      "shortName": "Brighton Hove"
      },
      "won": 8
     },
@@ -174,10 +174,24 @@
     {
      "draw": 6,
      "gd": -4,
-     "lost": 5,
-     "played": 15,
+     "lost": 6,
+     "played": 16,
      "points": 18,
      "rank": 13,
+     "team": {
+      "id": 351,
+      "name": "Nottingham Forest FC",
+      "shortName": "Nottingham"
+     },
+     "won": 4
+    },
+    {
+     "draw": 6,
+     "gd": -5,
+     "lost": 6,
+     "played": 16,
+     "points": 18,
+     "rank": 14,
      "team": {
       "id": 62,
       "name": "Everton FC",
@@ -191,7 +205,7 @@
      "lost": 10,
      "played": 16,
      "points": 16,
-     "rank": 14,
+     "rank": 15,
      "team": {
       "id": 1076,
       "name": "Coventry City FC",
@@ -200,16 +214,16 @@
      "won": 5
     },
     {
-     "draw": 6,
-     "gd": -5,
-     "lost": 6,
-     "played": 15,
-     "points": 15,
-     "rank": 15,
+     "draw": 5,
+     "gd": -11,
+     "lost": 8,
+     "played": 16,
+     "points": 14,
+     "rank": 16,
      "team": {
-      "id": 351,
-      "name": "Nottingham Forest FC",
-      "shortName": "Nottingham"
+      "id": 71,
+      "name": "Sunderland AFC",
+      "shortName": "Sunderland"
      },
      "won": 3
     },
@@ -219,7 +233,7 @@
      "lost": 7,
      "played": 16,
      "points": 13,
-     "rank": 16,
+     "rank": 17,
      "team": {
       "id": 63,
       "name": "Fulham FC",
@@ -228,26 +242,26 @@
      "won": 2
     },
     {
-     "draw": 4,
-     "gd": -11,
-     "lost": 8,
-     "played": 15,
-     "points": 13,
-     "rank": 17,
+     "draw": 3,
+     "gd": -16,
+     "lost": 10,
+     "played": 16,
+     "points": 12,
+     "rank": 18,
      "team": {
-      "id": 71,
-      "name": "Sunderland AFC",
-      "shortName": "Sunderland"
+      "id": 354,
+      "name": "Crystal Palace FC",
+      "shortName": "Crystal Palace"
      },
      "won": 3
     },
     {
      "draw": 3,
-     "gd": -13,
-     "lost": 9,
-     "played": 15,
+     "gd": -17,
+     "lost": 10,
+     "played": 16,
      "points": 12,
-     "rank": 18,
+     "rank": 19,
      "team": {
       "id": 349,
       "name": "Ipswich Town FC",
@@ -257,31 +271,17 @@
     },
     {
      "draw": 5,
-     "gd": -13,
-     "lost": 8,
-     "played": 15,
+     "gd": -14,
+     "lost": 9,
+     "played": 16,
      "points": 11,
-     "rank": 19,
+     "rank": 20,
      "team": {
       "id": 66,
       "name": "Manchester United FC",
       "shortName": "Man United"
      },
      "won": 2
-    },
-    {
-     "draw": 2,
-     "gd": -16,
-     "lost": 10,
-     "played": 15,
-     "points": 11,
-     "rank": 20,
-     "team": {
-      "id": 354,
-      "name": "Crystal Palace FC",
-      "shortName": "Crystal Palace"
-     },
-     "won": 3
     }
    ]
   }

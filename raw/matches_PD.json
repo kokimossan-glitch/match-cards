@@ -2,174 +2,6 @@
  "matches": [
   {
    "away": {
-    "id": 263,
-    "name": "Deportivo Alavés",
-    "shortName": "Alavés"
-   },
-   "home": {
-    "id": 88,
-    "name": "Levante UD",
-    "shortName": "Levante"
-   },
-   "id": 564782,
-   "matchday": 16,
-   "score": {
-    "away": 3,
-    "home": 3
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-12T13:00:00Z"
-  },
-  {
-   "away": {
-    "id": 87,
-    "name": "Rayo Vallecano de Madrid",
-    "shortName": "Rayo Vallecano"
-   },
-   "home": {
-    "id": 94,
-    "name": "Villarreal CF",
-    "shortName": "Villarreal"
-   },
-   "id": 564784,
-   "matchday": 16,
-   "score": {
-    "away": 0,
-    "home": 2
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-12T15:15:00Z"
-  },
-  {
-   "away": {
-    "id": 81,
-    "name": "FC Barcelona",
-    "shortName": "Barça"
-   },
-   "home": {
-    "id": 84,
-    "name": "Málaga CF",
-    "shortName": "Málaga"
-   },
-   "id": 564779,
-   "matchday": 16,
-   "score": {
-    "away": 6,
-    "home": 0
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-12T17:30:00Z"
-  },
-  {
-   "away": {
-    "id": 5335,
-    "name": "Real Racing Club de Santander",
-    "shortName": "Santander"
-   },
-   "home": {
-    "id": 90,
-    "name": "Real Betis Balompié",
-    "shortName": "Real Betis"
-   },
-   "id": 564785,
-   "matchday": 16,
-   "score": {
-    "away": 1,
-    "home": 1
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-12T20:00:00Z"
-  },
-  {
-   "away": {
-    "id": 95,
-    "name": "Valencia CF",
-    "shortName": "Valencia"
-   },
-   "home": {
-    "id": 78,
-    "name": "Club Atlético de Madrid",
-    "shortName": "Atleti"
-   },
-   "id": 564787,
-   "matchday": 16,
-   "score": {
-    "away": 2,
-    "home": 2
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-13T13:00:00Z"
-  },
-  {
-   "away": {
-    "id": 77,
-    "name": "Athletic Club",
-    "shortName": "Athletic"
-   },
-   "home": {
-    "id": 560,
-    "name": "RC Deportivo La Coruña",
-    "shortName": "Deportivo"
-   },
-   "id": 564781,
-   "matchday": 16,
-   "score": {
-    "away": 1,
-    "home": 1
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-13T15:15:00Z"
-  },
-  {
-   "away": {
-    "id": 82,
-    "name": "Getafe CF",
-    "shortName": "Getafe"
-   },
-   "home": {
-    "id": 92,
-    "name": "Real Sociedad de Fútbol",
-    "shortName": "Real Sociedad"
-   },
-   "id": 564786,
-   "matchday": 16,
-   "score": {
-    "away": 0,
-    "home": 2
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-13T17:30:00Z"
-  },
-  {
-   "away": {
-    "id": 79,
-    "name": "CA Osasuna",
-    "shortName": "Osasuna"
-   },
-   "home": {
-    "id": 86,
-    "name": "Real Madrid CF",
-    "shortName": "Real Madrid"
-   },
-   "id": 564780,
-   "matchday": 16,
-   "score": {
-    "away": 0,
-    "home": 5
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-13T20:00:00Z"
-  },
-  {
-   "away": {
     "id": 558,
     "name": "RC Celta de Vigo",
     "shortName": "Celta"
@@ -203,11 +35,11 @@
    "id": 564797,
    "matchday": 17,
    "score": {
-    "away": null,
-    "home": null
+    "away": 0,
+    "home": 4
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-19T13:00:00Z"
   },
   {
@@ -224,11 +56,11 @@
    "id": 564791,
    "matchday": 17,
    "score": {
-    "away": null,
-    "home": null
+    "away": 2,
+    "home": 0
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-19T15:15:00Z"
   },
   {
@@ -245,11 +77,11 @@
    "id": 564792,
    "matchday": 17,
    "score": {
-    "away": null,
-    "home": null
+    "away": 3,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-19T17:30:00Z"
   },
   {
@@ -266,11 +98,11 @@
    "id": 564793,
    "matchday": 17,
    "score": {
-    "away": null,
-    "home": null
+    "away": 0,
+    "home": 3
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-19T20:00:00Z"
   },
   {
@@ -287,11 +119,11 @@
    "id": 564795,
    "matchday": 17,
    "score": {
-    "away": null,
-    "home": null
+    "away": 2,
+    "home": 3
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-20T13:00:00Z"
   },
   {
@@ -308,11 +140,11 @@
    "id": 564794,
    "matchday": 17,
    "score": {
-    "away": null,
-    "home": null
+    "away": 2,
+    "home": 0
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-20T15:15:00Z"
   },
   {
@@ -329,11 +161,11 @@
    "id": 564789,
    "matchday": 17,
    "score": {
-    "away": null,
-    "home": null
+    "away": 0,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-20T17:30:00Z"
   },
   {
@@ -350,11 +182,11 @@
    "id": 564790,
    "matchday": 17,
    "score": {
-    "away": null,
-    "home": null
+    "away": 0,
+    "home": 2
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-20T17:30:00Z"
   },
   {
@@ -371,11 +203,11 @@
    "id": 564796,
    "matchday": 17,
    "score": {
-    "away": null,
-    "home": null
+    "away": 3,
+    "home": 0
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-20T20:00:00Z"
   },
   {
@@ -1031,7 +863,7 @@
   }
  ],
  "window": {
-  "from": "2026-12-12",
-  "to": "2027-01-18"
+  "from": "2026-12-14",
+  "to": "2027-01-20"
  }
 }

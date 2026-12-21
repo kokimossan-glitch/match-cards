@@ -2,174 +2,6 @@
  "matches": [
   {
    "away": {
-    "id": 719,
-    "name": "SV 07 Elversberg",
-    "shortName": "Elversberg"
-   },
-   "home": {
-    "id": 29,
-    "name": "SC Paderborn 07",
-    "shortName": "SC Paderborn"
-   },
-   "id": 565884,
-   "matchday": 13,
-   "score": {
-    "away": 4,
-    "home": 1
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-12T14:30:00Z"
-  },
-  {
-   "away": {
-    "id": 28,
-    "name": "1. FC Union Berlin",
-    "shortName": "Union Berlin"
-   },
-   "home": {
-    "id": 10,
-    "name": "VfB Stuttgart",
-    "shortName": "Stuttgart"
-   },
-   "id": 565886,
-   "matchday": 13,
-   "score": {
-    "away": 1,
-    "home": 2
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-12T14:30:00Z"
-  },
-  {
-   "away": {
-    "id": 16,
-    "name": "FC Augsburg",
-    "shortName": "Augsburg"
-   },
-   "home": {
-    "id": 4,
-    "name": "Borussia Dortmund",
-    "shortName": "Dortmund"
-   },
-   "id": 565887,
-   "matchday": 13,
-   "score": {
-    "away": 2,
-    "home": 4
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-12T14:30:00Z"
-  },
-  {
-   "away": {
-    "id": 721,
-    "name": "RB Leipzig",
-    "shortName": "RB Leipzig"
-   },
-   "home": {
-    "id": 1,
-    "name": "1. FC Köln",
-    "shortName": "1. FC Köln"
-   },
-   "id": 565890,
-   "matchday": 13,
-   "score": {
-    "away": 1,
-    "home": 4
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-12T14:30:00Z"
-  },
-  {
-   "away": {
-    "id": 19,
-    "name": "Eintracht Frankfurt",
-    "shortName": "Frankfurt"
-   },
-   "home": {
-    "id": 18,
-    "name": "Borussia Mönchengladbach",
-    "shortName": "M'gladbach"
-   },
-   "id": 565892,
-   "matchday": 13,
-   "score": {
-    "away": 2,
-    "home": 2
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-12T17:30:00Z"
-  },
-  {
-   "away": {
-    "id": 17,
-    "name": "SC Freiburg",
-    "shortName": "Freiburg"
-   },
-   "home": {
-    "id": 15,
-    "name": "1. FSV Mainz 05",
-    "shortName": "Mainz"
-   },
-   "id": 565889,
-   "matchday": 13,
-   "score": {
-    "away": 4,
-    "home": 1
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-13T14:30:00Z"
-  },
-  {
-   "away": {
-    "id": 5,
-    "name": "FC Bayern München",
-    "shortName": "Bayern"
-   },
-   "home": {
-    "id": 2,
-    "name": "TSG 1899 Hoffenheim",
-    "shortName": "Hoffenheim"
-   },
-   "id": 565891,
-   "matchday": 13,
-   "score": {
-    "away": 1,
-    "home": 3
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-13T16:30:00Z"
-  },
-  {
-   "away": {
-    "id": 3,
-    "name": "Bayer 04 Leverkusen",
-    "shortName": "Leverkusen"
-   },
-   "home": {
-    "id": 12,
-    "name": "SV Werder Bremen",
-    "shortName": "Bremen"
-   },
-   "id": 565885,
-   "matchday": 13,
-   "score": {
-    "away": 3,
-    "home": 0
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-13T18:30:00Z"
-  },
-  {
-   "away": {
     "id": 12,
     "name": "SV Werder Bremen",
     "shortName": "Bremen"
@@ -308,11 +140,11 @@
    "id": 565897,
    "matchday": 14,
    "score": {
-    "away": null,
-    "home": null
+    "away": 1,
+    "home": 2
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-20T14:30:00Z"
   },
   {
@@ -329,11 +161,11 @@
    "id": 565900,
    "matchday": 14,
    "score": {
-    "away": null,
-    "home": null
+    "away": 5,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-20T16:30:00Z"
   },
   {
@@ -350,11 +182,11 @@
    "id": 565893,
    "matchday": 14,
    "score": {
-    "away": null,
-    "home": null
+    "away": 1,
+    "home": 2
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-20T18:30:00Z"
   },
   {
@@ -926,7 +758,7 @@
   }
  ],
  "window": {
-  "from": "2026-12-12",
-  "to": "2027-01-18"
+  "from": "2026-12-14",
+  "to": "2027-01-20"
  }
 }

@@ -103,24 +103,24 @@
     },
     {
      "draw": 4,
-     "gd": 2,
+     "gd": 4,
      "lost": 5,
-     "played": 15,
-     "points": 22,
+     "played": 16,
+     "points": 25,
      "rank": 8,
      "team": {
       "id": 103,
       "name": "Bologna FC 1909",
       "shortName": "Bologna"
      },
-     "won": 6
+     "won": 7
     },
     {
-     "draw": 4,
+     "draw": 5,
      "gd": 1,
      "lost": 5,
-     "played": 15,
-     "points": 22,
+     "played": 16,
+     "points": 23,
      "rank": 9,
      "team": {
       "id": 102,
@@ -130,11 +130,11 @@
      "won": 6
     },
     {
-     "draw": 5,
+     "draw": 6,
      "gd": 4,
      "lost": 5,
-     "played": 15,
-     "points": 20,
+     "played": 16,
+     "points": 21,
      "rank": 10,
      "team": {
       "id": 113,
@@ -144,26 +144,40 @@
      "won": 5
     },
     {
-     "draw": 2,
-     "gd": -10,
-     "lost": 8,
-     "played": 15,
-     "points": 17,
+     "draw": 4,
+     "gd": -3,
+     "lost": 7,
+     "played": 16,
+     "points": 19,
      "rank": 11,
      "team": {
-      "id": 107,
-      "name": "Genoa CFC",
-      "shortName": "Genoa"
+      "id": 586,
+      "name": "Torino FC",
+      "shortName": "Torino"
      },
      "won": 5
     },
     {
-     "draw": 2,
-     "gd": -10,
-     "lost": 8,
-     "played": 15,
-     "points": 17,
+     "draw": 1,
+     "gd": -5,
+     "lost": 9,
+     "played": 16,
+     "points": 19,
      "rank": 12,
+     "team": {
+      "id": 5911,
+      "name": "AC Monza",
+      "shortName": "Monza"
+     },
+     "won": 6
+    },
+    {
+     "draw": 2,
+     "gd": -11,
+     "lost": 9,
+     "played": 16,
+     "points": 17,
+     "rank": 13,
      "team": {
       "id": 104,
       "name": "Cagliari Calcio",
@@ -172,30 +186,16 @@
      "won": 5
     },
     {
-     "draw": 4,
-     "gd": -4,
-     "lost": 7,
-     "played": 15,
-     "points": 16,
-     "rank": 13,
-     "team": {
-      "id": 586,
-      "name": "Torino FC",
-      "shortName": "Torino"
-     },
-     "won": 4
-    },
-    {
-     "draw": 1,
-     "gd": -6,
+     "draw": 2,
+     "gd": -12,
      "lost": 9,
-     "played": 15,
-     "points": 16,
+     "played": 16,
+     "points": 17,
      "rank": 14,
      "team": {
-      "id": 5911,
-      "name": "AC Monza",
-      "shortName": "Monza"
+      "id": 107,
+      "name": "Genoa CFC",
+      "shortName": "Genoa"
      },
      "won": 5
     },
@@ -229,9 +229,9 @@
     },
     {
      "draw": 3,
-     "gd": -11,
-     "lost": 9,
-     "played": 15,
+     "gd": -13,
+     "lost": 10,
+     "played": 16,
      "points": 12,
      "rank": 17,
      "team": {
@@ -242,12 +242,26 @@
      "won": 3
     },
     {
-     "draw": 2,
-     "gd": -16,
+     "draw": 3,
+     "gd": -15,
      "lost": 10,
-     "played": 15,
-     "points": 11,
+     "played": 16,
+     "points": 12,
      "rank": 18,
+     "team": {
+      "id": 115,
+      "name": "Udinese Calcio",
+      "shortName": "Udinese"
+     },
+     "won": 3
+    },
+    {
+     "draw": 2,
+     "gd": -17,
+     "lost": 11,
+     "played": 16,
+     "points": 11,
+     "rank": 19,
      "team": {
       "id": 454,
       "name": "Venezia FC",
@@ -261,27 +275,13 @@
      "lost": 11,
      "played": 16,
      "points": 11,
-     "rank": 19,
+     "rank": 20,
      "team": {
       "id": 112,
       "name": "Parma Calcio 1913",
       "shortName": "Parma"
      },
      "won": 3
-    },
-    {
-     "draw": 3,
-     "gd": -17,
-     "lost": 10,
-     "played": 15,
-     "points": 9,
-     "rank": 20,
-     "team": {
-      "id": 115,
-      "name": "Udinese Calcio",
-      "shortName": "Udinese"
-     },
-     "won": 2
     }
    ]
   }

@@ -19,31 +19,31 @@
     },
     {
      "draw": 1,
-     "gd": 30,
+     "gd": 33,
      "lost": 3,
-     "played": 17,
-     "points": 40,
+     "played": 18,
+     "points": 43,
      "rank": 2,
      "team": {
       "id": 86,
       "name": "Real Madrid CF",
       "shortName": "Real Madrid"
      },
-     "won": 13
+     "won": 14
     },
     {
      "draw": 2,
-     "gd": 15,
+     "gd": 17,
      "lost": 4,
-     "played": 17,
-     "points": 35,
+     "played": 18,
+     "points": 38,
      "rank": 3,
      "team": {
       "id": 78,
       "name": "Club Atlético de Madrid",
       "shortName": "Atleti"
      },
-     "won": 11
+     "won": 12
     },
     {
      "draw": 4,
@@ -117,11 +117,25 @@
     },
     {
      "draw": 6,
+     "gd": 3,
+     "lost": 5,
+     "played": 17,
+     "points": 24,
+     "rank": 9,
+     "team": {
+      "id": 263,
+      "name": "Deportivo Alavés",
+      "shortName": "Alavés"
+     },
+     "won": 6
+    },
+    {
+     "draw": 6,
      "gd": 2,
      "lost": 6,
      "played": 17,
      "points": 21,
-     "rank": 9,
+     "rank": 10,
      "team": {
       "id": 80,
       "name": "RCD Espanyol de Barcelona",
@@ -130,18 +144,18 @@
      "won": 5
     },
     {
-     "draw": 6,
-     "gd": 1,
-     "lost": 5,
-     "played": 16,
+     "draw": 3,
+     "gd": -11,
+     "lost": 8,
+     "played": 17,
      "points": 21,
-     "rank": 10,
+     "rank": 11,
      "team": {
-      "id": 263,
-      "name": "Deportivo Alavés",
-      "shortName": "Alavés"
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "shortName": "Rayo Vallecano"
      },
-     "won": 5
+     "won": 6
     },
     {
      "draw": 3,
@@ -149,7 +163,7 @@
      "lost": 8,
      "played": 17,
      "points": 21,
-     "rank": 11,
+     "rank": 12,
      "team": {
       "id": 5335,
       "name": "Real Racing Club de Santander",
@@ -159,11 +173,11 @@
     },
     {
      "draw": 7,
-     "gd": -4,
-     "lost": 5,
-     "played": 16,
+     "gd": -7,
+     "lost": 6,
+     "played": 17,
      "points": 19,
-     "rank": 12,
+     "rank": 13,
      "team": {
       "id": 560,
       "name": "RC Deportivo La Coruña",
@@ -177,25 +191,11 @@
      "lost": 8,
      "played": 17,
      "points": 19,
-     "rank": 13,
+     "rank": 14,
      "team": {
       "id": 79,
       "name": "CA Osasuna",
       "shortName": "Osasuna"
-     },
-     "won": 5
-    },
-    {
-     "draw": 3,
-     "gd": -12,
-     "lost": 8,
-     "played": 16,
-     "points": 18,
-     "rank": 14,
-     "team": {
-      "id": 87,
-      "name": "Rayo Vallecano de Madrid",
-      "shortName": "Rayo Vallecano"
      },
      "won": 5
     },
@@ -214,12 +214,26 @@
      "won": 4
     },
     {
-     "draw": 8,
-     "gd": -5,
-     "lost": 6,
-     "played": 16,
-     "points": 14,
+     "draw": 4,
+     "gd": -17,
+     "lost": 9,
+     "played": 17,
+     "points": 16,
      "rank": 16,
+     "team": {
+      "id": 82,
+      "name": "Getafe CF",
+      "shortName": "Getafe"
+     },
+     "won": 4
+    },
+    {
+     "draw": 8,
+     "gd": -7,
+     "lost": 7,
+     "played": 17,
+     "points": 14,
+     "rank": 17,
      "team": {
       "id": 558,
       "name": "RC Celta de Vigo",
@@ -229,11 +243,11 @@
     },
     {
      "draw": 7,
-     "gd": -8,
-     "lost": 7,
-     "played": 16,
+     "gd": -9,
+     "lost": 8,
+     "played": 17,
      "points": 13,
-     "rank": 17,
+     "rank": 18,
      "team": {
       "id": 88,
       "name": "Levante UD",
@@ -242,24 +256,10 @@
      "won": 2
     },
     {
-     "draw": 4,
-     "gd": -18,
-     "lost": 9,
-     "played": 16,
-     "points": 13,
-     "rank": 18,
-     "team": {
-      "id": 82,
-      "name": "Getafe CF",
-      "shortName": "Getafe"
-     },
-     "won": 3
-    },
-    {
      "draw": 6,
-     "gd": -9,
-     "lost": 8,
-     "played": 16,
+     "gd": -11,
+     "lost": 9,
+     "played": 17,
      "points": 12,
      "rank": 19,
      "team": {
@@ -271,9 +271,9 @@
     },
     {
      "draw": 5,
-     "gd": -27,
-     "lost": 11,
-     "played": 16,
+     "gd": -28,
+     "lost": 12,
+     "played": 17,
      "points": 5,
      "rank": 20,
      "team": {
