@@ -207,6 +207,10 @@ h2.day .cnt{margin-left:auto;font-size:.75rem;font-weight:500;color:var(--muted)
 .flap b::after{z-index:-1;content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.35)}
 .flap i{font-style:normal;font-family:var(--f-mono);font-weight:600;color:#fff;font-size:1.3rem;opacity:.85;width:12px;text-align:center}
 .flap{gap:6px}
+/* 点数を大きく表示 */
+.flap b{width:clamp(44px,13vw,52px);height:clamp(60px,17.5vw,70px);border-radius:8px;font-size:clamp(2.1rem,9.6vw,2.8rem)}
+.flap i{font-size:1.9rem;width:16px}
+.flap{gap:8px}
 .foot{position:absolute;left:16px;right:16px;bottom:12px;display:flex;align-items:flex-end;justify-content:space-between;gap:8px;font-size:.7rem;color:#fff}
 /* 視聴サービスのリンク：カード中央の下部 */
 .mcard .svc{position:absolute;left:50%;bottom:5px;transform:translateX(-50%);z-index:3;display:inline-flex;align-items:center;justify-content:center;min-width:92px;height:31px;
