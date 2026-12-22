@@ -47,9 +47,9 @@
     },
     {
      "draw": 4,
-     "gd": 5,
-     "lost": 3,
-     "played": 16,
+     "gd": 4,
+     "lost": 4,
+     "played": 17,
      "points": 31,
      "rank": 4,
      "team": {
@@ -74,12 +74,26 @@
      "won": 8
     },
     {
+     "draw": 6,
+     "gd": 10,
+     "lost": 4,
+     "played": 17,
+     "points": 27,
+     "rank": 6,
+     "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic"
+     },
+     "won": 7
+    },
+    {
      "draw": 3,
      "gd": 8,
      "lost": 6,
      "played": 17,
      "points": 27,
-     "rank": 6,
+     "rank": 7,
      "team": {
       "id": 94,
       "name": "Villarreal CF",
@@ -93,27 +107,13 @@
      "lost": 9,
      "played": 18,
      "points": 25,
-     "rank": 7,
+     "rank": 8,
      "team": {
       "id": 92,
       "name": "Real Sociedad de Fútbol",
       "shortName": "Real Sociedad"
      },
      "won": 8
-    },
-    {
-     "draw": 6,
-     "gd": 9,
-     "lost": 4,
-     "played": 16,
-     "points": 24,
-     "rank": 8,
-     "team": {
-      "id": 77,
-      "name": "Athletic Club",
-      "shortName": "Athletic"
-     },
-     "won": 6
     },
     {
      "draw": 6,

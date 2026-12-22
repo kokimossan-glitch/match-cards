@@ -2,48 +2,6 @@
  "matches": [
   {
    "away": {
-    "id": 107,
-    "name": "Genoa CFC",
-    "shortName": "Genoa"
-   },
-   "home": {
-    "id": 102,
-    "name": "Atalanta BC",
-    "shortName": "Atalanta"
-   },
-   "id": 558497,
-   "matchday": 15,
-   "score": {
-    "away": 0,
-    "home": 3
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-14T17:30:00Z"
-  },
-  {
-   "away": {
-    "id": 5911,
-    "name": "AC Monza",
-    "shortName": "Monza"
-   },
-   "home": {
-    "id": 109,
-    "name": "Juventus FC",
-    "shortName": "Juventus"
-   },
-   "id": 558496,
-   "matchday": 15,
-   "score": {
-    "away": 2,
-    "home": 1
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-14T19:45:00Z"
-  },
-  {
-   "away": {
     "id": 110,
     "name": "SS Lazio",
     "shortName": "Lazio"
@@ -161,11 +119,11 @@
    "id": 558484,
    "matchday": 16,
    "score": {
-    "away": null,
-    "home": null
+    "away": 3,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-20T11:30:00Z"
   },
   {
@@ -182,11 +140,11 @@
    "id": 558487,
    "matchday": 16,
    "score": {
-    "away": null,
-    "home": null
+    "away": 0,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-20T14:00:00Z"
   },
   {
@@ -203,11 +161,11 @@
    "id": 558488,
    "matchday": 16,
    "score": {
-    "away": null,
-    "home": null
+    "away": 2,
+    "home": 1
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-20T14:00:00Z"
   },
   {
@@ -224,11 +182,11 @@
    "id": 558485,
    "matchday": 16,
    "score": {
-    "away": null,
-    "home": null
+    "away": 2,
+    "home": 0
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-20T17:00:00Z"
   },
   {
@@ -245,11 +203,11 @@
    "id": 558483,
    "matchday": 16,
    "score": {
-    "away": null,
-    "home": null
+    "away": 2,
+    "home": 2
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2026-12-20T19:45:00Z"
   },
   {
@@ -1094,7 +1052,7 @@
   }
  ],
  "window": {
-  "from": "2026-12-14",
-  "to": "2027-01-20"
+  "from": "2026-12-15",
+  "to": "2027-01-21"
  }
 }
