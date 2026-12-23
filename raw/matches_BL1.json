@@ -755,10 +755,31 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-17T16:30:00Z"
+  },
+  {
+   "away": {
+    "id": 17,
+    "name": "SC Freiburg",
+    "shortName": "Freiburg"
+   },
+   "home": {
+    "id": 12,
+    "name": "SV Werder Bremen",
+    "shortName": "Bremen"
+   },
+   "id": 565929,
+   "matchday": 18,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-22T19:30:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-15",
-  "to": "2027-01-21"
+  "from": "2026-12-16",
+  "to": "2027-01-22"
  }
 }

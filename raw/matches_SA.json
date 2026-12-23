@@ -1049,10 +1049,31 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-18T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 102,
+    "name": "Atalanta BC",
+    "shortName": "Atalanta"
+   },
+   "home": {
+    "id": 103,
+    "name": "Bologna FC 1909",
+    "shortName": "Bologna"
+   },
+   "id": 558435,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-22T19:45:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-15",
-  "to": "2027-01-21"
+  "from": "2026-12-16",
+  "to": "2027-01-22"
  }
 }

@@ -485,27 +485,6 @@
   },
   {
    "away": {
-    "id": 84,
-    "name": "Málaga CF",
-    "shortName": "Málaga"
-   },
-   "home": {
-    "id": 95,
-    "name": "Valencia CF",
-    "shortName": "Valencia"
-   },
-   "id": 564817,
-   "matchday": 19,
-   "score": {
-    "away": null,
-    "home": null
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "TIMED",
-   "utcDate": "2027-01-09T17:30:00Z"
-  },
-  {
-   "away": {
     "id": 88,
     "name": "Levante UD",
     "shortName": "Levante"
@@ -558,6 +537,27 @@
     "shortName": "Espanyol"
    },
    "id": 564816,
+   "matchday": 19,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-10T15:15:00Z"
+  },
+  {
+   "away": {
+    "id": 84,
+    "name": "Málaga CF",
+    "shortName": "Málaga"
+   },
+   "home": {
+    "id": 95,
+    "name": "Valencia CF",
+    "shortName": "Valencia"
+   },
+   "id": 564817,
    "matchday": 19,
    "score": {
     "away": null,
@@ -842,7 +842,7 @@
   }
  ],
  "window": {
-  "from": "2026-12-15",
-  "to": "2027-01-21"
+  "from": "2026-12-16",
+  "to": "2027-01-22"
  }
 }
