@@ -839,10 +839,220 @@
    "stage": "REGULAR_SEASON",
    "status": "SCHEDULED",
    "utcDate": "2027-01-17T00:00:00Z"
+  },
+  {
+   "away": {
+    "id": 90,
+    "name": "Real Betis Balompié",
+    "shortName": "Real Betis"
+   },
+   "home": {
+    "id": 86,
+    "name": "Real Madrid CF",
+    "shortName": "Real Madrid"
+   },
+   "id": 564828,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T00:00:00Z"
+  },
+  {
+   "away": {
+    "id": 79,
+    "name": "CA Osasuna",
+    "shortName": "Osasuna"
+   },
+   "home": {
+    "id": 82,
+    "name": "Getafe CF",
+    "shortName": "Getafe"
+   },
+   "id": 564829,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T00:00:00Z"
+  },
+  {
+   "away": {
+    "id": 559,
+    "name": "Sevilla FC",
+    "shortName": "Sevilla FC"
+   },
+   "home": {
+    "id": 95,
+    "name": "Valencia CF",
+    "shortName": "Valencia"
+   },
+   "id": 564830,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T00:00:00Z"
+  },
+  {
+   "away": {
+    "id": 87,
+    "name": "Rayo Vallecano de Madrid",
+    "shortName": "Rayo Vallecano"
+   },
+   "home": {
+    "id": 285,
+    "name": "Elche CF",
+    "shortName": "Elche"
+   },
+   "id": 564831,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T00:00:00Z"
+  },
+  {
+   "away": {
+    "id": 81,
+    "name": "FC Barcelona",
+    "shortName": "Barça"
+   },
+   "home": {
+    "id": 263,
+    "name": "Deportivo Alavés",
+    "shortName": "Alavés"
+   },
+   "id": 564832,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T00:00:00Z"
+  },
+  {
+   "away": {
+    "id": 84,
+    "name": "Málaga CF",
+    "shortName": "Málaga"
+   },
+   "home": {
+    "id": 92,
+    "name": "Real Sociedad de Fútbol",
+    "shortName": "Real Sociedad"
+   },
+   "id": 564833,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T00:00:00Z"
+  },
+  {
+   "away": {
+    "id": 558,
+    "name": "RC Celta de Vigo",
+    "shortName": "Celta"
+   },
+   "home": {
+    "id": 5335,
+    "name": "Real Racing Club de Santander",
+    "shortName": "Santander"
+   },
+   "id": 564834,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T00:00:00Z"
+  },
+  {
+   "away": {
+    "id": 88,
+    "name": "Levante UD",
+    "shortName": "Levante"
+   },
+   "home": {
+    "id": 77,
+    "name": "Athletic Club",
+    "shortName": "Athletic"
+   },
+   "id": 564835,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T00:00:00Z"
+  },
+  {
+   "away": {
+    "id": 94,
+    "name": "Villarreal CF",
+    "shortName": "Villarreal"
+   },
+   "home": {
+    "id": 80,
+    "name": "RCD Espanyol de Barcelona",
+    "shortName": "Espanyol"
+   },
+   "id": 564836,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T00:00:00Z"
+  },
+  {
+   "away": {
+    "id": 78,
+    "name": "Club Atlético de Madrid",
+    "shortName": "Atleti"
+   },
+   "home": {
+    "id": 560,
+    "name": "RC Deportivo La Coruña",
+    "shortName": "Deportivo"
+   },
+   "id": 564837,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T00:00:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-16",
-  "to": "2027-01-22"
+  "from": "2026-12-17",
+  "to": "2027-01-23"
  }
 }

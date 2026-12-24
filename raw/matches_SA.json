@@ -1070,10 +1070,94 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-22T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 586,
+    "name": "Torino FC",
+    "shortName": "Torino"
+   },
+   "home": {
+    "id": 5890,
+    "name": "US Lecce",
+    "shortName": "Lecce"
+   },
+   "id": 558429,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-23T14:00:00Z"
+  },
+  {
+   "away": {
+    "id": 471,
+    "name": "US Sassuolo Calcio",
+    "shortName": "Sassuolo"
+   },
+   "home": {
+    "id": 99,
+    "name": "ACF Fiorentina",
+    "shortName": "Fiorentina"
+   },
+   "id": 558432,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-23T14:00:00Z"
+  },
+  {
+   "away": {
+    "id": 454,
+    "name": "Venezia FC",
+    "shortName": "Venezia FC"
+   },
+   "home": {
+    "id": 108,
+    "name": "FC Internazionale Milano",
+    "shortName": "Inter"
+   },
+   "id": 558431,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-23T17:00:00Z"
+  },
+  {
+   "away": {
+    "id": 115,
+    "name": "Udinese Calcio",
+    "shortName": "Udinese"
+   },
+   "home": {
+    "id": 100,
+    "name": "AS Roma",
+    "shortName": "Roma"
+   },
+   "id": 558434,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-23T19:45:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-16",
-  "to": "2027-01-22"
+  "from": "2026-12-17",
+  "to": "2027-01-23"
  }
 }
