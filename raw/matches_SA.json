@@ -1154,10 +1154,94 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-23T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 112,
+    "name": "Parma Calcio 1913",
+    "shortName": "Parma"
+   },
+   "home": {
+    "id": 107,
+    "name": "Genoa CFC",
+    "shortName": "Genoa"
+   },
+   "id": 558436,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-24T11:30:00Z"
+  },
+  {
+   "away": {
+    "id": 113,
+    "name": "SSC Napoli",
+    "shortName": "Napoli"
+   },
+   "home": {
+    "id": 7397,
+    "name": "Como 1907",
+    "shortName": "Como 1907"
+   },
+   "id": 558437,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-24T14:00:00Z"
+  },
+  {
+   "away": {
+    "id": 98,
+    "name": "AC Milan",
+    "shortName": "Milan"
+   },
+   "home": {
+    "id": 470,
+    "name": "Frosinone Calcio",
+    "shortName": "Frosinone"
+   },
+   "id": 558433,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-24T17:00:00Z"
+  },
+  {
+   "away": {
+    "id": 104,
+    "name": "Cagliari Calcio",
+    "shortName": "Cagliari"
+   },
+   "home": {
+    "id": 109,
+    "name": "Juventus FC",
+    "shortName": "Juventus"
+   },
+   "id": 558430,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-24T19:45:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-17",
-  "to": "2027-01-23"
+  "from": "2026-12-18",
+  "to": "2027-01-24"
  }
 }
