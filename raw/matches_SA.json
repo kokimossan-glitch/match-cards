@@ -2,48 +2,6 @@
  "matches": [
   {
    "away": {
-    "id": 110,
-    "name": "SS Lazio",
-    "shortName": "Lazio"
-   },
-   "home": {
-    "id": 470,
-    "name": "Frosinone Calcio",
-    "shortName": "Frosinone"
-   },
-   "id": 558482,
-   "matchday": 16,
-   "score": {
-    "away": 6,
-    "home": 2
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-18T17:30:00Z"
-  },
-  {
-   "away": {
-    "id": 108,
-    "name": "FC Internazionale Milano",
-    "shortName": "Inter"
-   },
-   "home": {
-    "id": 5890,
-    "name": "US Lecce",
-    "shortName": "Lecce"
-   },
-   "id": 558486,
-   "matchday": 16,
-   "score": {
-    "away": 5,
-    "home": 1
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "FINISHED",
-   "utcDate": "2026-12-18T19:45:00Z"
-  },
-  {
-   "away": {
     "id": 112,
     "name": "Parma Calcio 1913",
     "shortName": "Parma"
@@ -1238,10 +1196,31 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-24T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 110,
+    "name": "SS Lazio",
+    "shortName": "Lazio"
+   },
+   "home": {
+    "id": 5911,
+    "name": "AC Monza",
+    "shortName": "Monza"
+   },
+   "id": 558438,
+   "matchday": 21,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-25T19:45:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-18",
-  "to": "2027-01-24"
+  "from": "2026-12-19",
+  "to": "2027-01-25"
  }
 }
