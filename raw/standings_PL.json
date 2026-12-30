@@ -18,11 +18,11 @@
      "won": 11
     },
     {
-     "draw": 4,
+     "draw": 5,
      "gd": 12,
      "lost": 3,
-     "played": 17,
-     "points": 34,
+     "played": 18,
+     "points": 35,
      "rank": 2,
      "team": {
       "id": 65,
@@ -32,11 +32,11 @@
      "won": 10
     },
     {
-     "draw": 3,
+     "draw": 4,
      "gd": 25,
      "lost": 4,
-     "played": 17,
-     "points": 33,
+     "played": 18,
+     "points": 34,
      "rank": 3,
      "team": {
       "id": 397,
@@ -47,11 +47,25 @@
     },
     {
      "draw": 6,
+     "gd": 13,
+     "lost": 4,
+     "played": 18,
+     "points": 30,
+     "rank": 4,
+     "team": {
+      "id": 341,
+      "name": "Leeds United FC",
+      "shortName": "Leeds United"
+     },
+     "won": 8
+    },
+    {
+     "draw": 6,
      "gd": 7,
      "lost": 3,
      "played": 17,
      "points": 30,
-     "rank": 4,
+     "rank": 5,
      "team": {
       "id": 64,
       "name": "Liverpool FC",
@@ -65,25 +79,11 @@
      "lost": 3,
      "played": 17,
      "points": 28,
-     "rank": 5,
+     "rank": 6,
      "team": {
       "id": 58,
       "name": "Aston Villa FC",
       "shortName": "Aston Villa"
-     },
-     "won": 7
-    },
-    {
-     "draw": 6,
-     "gd": 8,
-     "lost": 4,
-     "played": 17,
-     "points": 27,
-     "rank": 6,
-     "team": {
-      "id": 341,
-      "name": "Leeds United FC",
-      "shortName": "Leeds United"
      },
      "won": 7
     },
@@ -116,26 +116,12 @@
      "won": 8
     },
     {
-     "draw": 7,
-     "gd": 6,
-     "lost": 4,
-     "played": 17,
-     "points": 25,
-     "rank": 9,
-     "team": {
-      "id": 322,
-      "name": "Hull City AFC",
-      "shortName": "Hull City"
-     },
-     "won": 6
-    },
-    {
      "draw": 4,
      "gd": 3,
      "lost": 6,
      "played": 17,
      "points": 25,
-     "rank": 10,
+     "rank": 9,
      "team": {
       "id": 67,
       "name": "Newcastle United FC",
@@ -144,11 +130,25 @@
      "won": 7
     },
     {
-     "draw": 5,
+     "draw": 7,
+     "gd": 1,
+     "lost": 5,
+     "played": 18,
+     "points": 25,
+     "rank": 10,
+     "team": {
+      "id": 322,
+      "name": "Hull City AFC",
+      "shortName": "Hull City"
+     },
+     "won": 6
+    },
+    {
+     "draw": 6,
      "gd": 1,
      "lost": 6,
-     "played": 17,
-     "points": 23,
+     "played": 18,
+     "points": 24,
      "rank": 11,
      "team": {
       "id": 73,
@@ -172,30 +172,30 @@
      "won": 6
     },
     {
-     "draw": 6,
-     "gd": -6,
+     "draw": 7,
+     "gd": -7,
      "lost": 7,
-     "played": 17,
-     "points": 18,
+     "played": 18,
+     "points": 19,
      "rank": 13,
      "team": {
-      "id": 351,
-      "name": "Nottingham Forest FC",
-      "shortName": "Nottingham"
+      "id": 62,
+      "name": "Everton FC",
+      "shortName": "Everton"
      },
      "won": 4
     },
     {
      "draw": 6,
-     "gd": -7,
+     "gd": -6,
      "lost": 7,
      "played": 17,
      "points": 18,
      "rank": 14,
      "team": {
-      "id": 62,
-      "name": "Everton FC",
-      "shortName": "Everton"
+      "id": 351,
+      "name": "Nottingham Forest FC",
+      "shortName": "Nottingham"
      },
      "won": 4
     },

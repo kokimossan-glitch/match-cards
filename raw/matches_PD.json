@@ -422,45 +422,24 @@
   },
   {
    "away": {
-    "id": 86,
-    "name": "Real Madrid CF",
-    "shortName": "Real Madrid"
+    "id": 80,
+    "name": "RCD Espanyol de Barcelona",
+    "shortName": "Espanyol"
    },
    "home": {
-    "id": 84,
-    "name": "Málaga CF",
-    "shortName": "Málaga"
+    "id": 88,
+    "name": "Levante UD",
+    "shortName": "Levante"
    },
-   "id": 564818,
+   "id": 564822,
    "matchday": 20,
    "score": {
     "away": null,
     "home": null
    },
    "stage": "REGULAR_SEASON",
-   "status": "SCHEDULED",
-   "utcDate": "2027-01-17T00:00:00Z"
-  },
-  {
-   "away": {
-    "id": 285,
-    "name": "Elche CF",
-    "shortName": "Elche"
-   },
-   "home": {
-    "id": 81,
-    "name": "FC Barcelona",
-    "shortName": "Barça"
-   },
-   "id": 564819,
-   "matchday": 20,
-   "score": {
-    "away": null,
-    "home": null
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "SCHEDULED",
-   "utcDate": "2027-01-17T00:00:00Z"
+   "status": "TIMED",
+   "utcDate": "2027-01-15T20:00:00Z"
   },
   {
    "away": {
@@ -480,134 +459,8 @@
     "home": null
    },
    "stage": "REGULAR_SEASON",
-   "status": "SCHEDULED",
-   "utcDate": "2027-01-17T00:00:00Z"
-  },
-  {
-   "away": {
-    "id": 79,
-    "name": "CA Osasuna",
-    "shortName": "Osasuna"
-   },
-   "home": {
-    "id": 5335,
-    "name": "Real Racing Club de Santander",
-    "shortName": "Santander"
-   },
-   "id": 564821,
-   "matchday": 20,
-   "score": {
-    "away": null,
-    "home": null
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "SCHEDULED",
-   "utcDate": "2027-01-17T00:00:00Z"
-  },
-  {
-   "away": {
-    "id": 80,
-    "name": "RCD Espanyol de Barcelona",
-    "shortName": "Espanyol"
-   },
-   "home": {
-    "id": 88,
-    "name": "Levante UD",
-    "shortName": "Levante"
-   },
-   "id": 564822,
-   "matchday": 20,
-   "score": {
-    "away": null,
-    "home": null
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "SCHEDULED",
-   "utcDate": "2027-01-17T00:00:00Z"
-  },
-  {
-   "away": {
-    "id": 95,
-    "name": "Valencia CF",
-    "shortName": "Valencia"
-   },
-   "home": {
-    "id": 558,
-    "name": "RC Celta de Vigo",
-    "shortName": "Celta"
-   },
-   "id": 564823,
-   "matchday": 20,
-   "score": {
-    "away": null,
-    "home": null
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "SCHEDULED",
-   "utcDate": "2027-01-17T00:00:00Z"
-  },
-  {
-   "away": {
-    "id": 77,
-    "name": "Athletic Club",
-    "shortName": "Athletic"
-   },
-   "home": {
-    "id": 82,
-    "name": "Getafe CF",
-    "shortName": "Getafe"
-   },
-   "id": 564824,
-   "matchday": 20,
-   "score": {
-    "away": null,
-    "home": null
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "SCHEDULED",
-   "utcDate": "2027-01-17T00:00:00Z"
-  },
-  {
-   "away": {
-    "id": 559,
-    "name": "Sevilla FC",
-    "shortName": "Sevilla FC"
-   },
-   "home": {
-    "id": 87,
-    "name": "Rayo Vallecano de Madrid",
-    "shortName": "Rayo Vallecano"
-   },
-   "id": 564825,
-   "matchday": 20,
-   "score": {
-    "away": null,
-    "home": null
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "SCHEDULED",
-   "utcDate": "2027-01-17T00:00:00Z"
-  },
-  {
-   "away": {
-    "id": 560,
-    "name": "RC Deportivo La Coruña",
-    "shortName": "Deportivo"
-   },
-   "home": {
-    "id": 90,
-    "name": "Real Betis Balompié",
-    "shortName": "Real Betis"
-   },
-   "id": 564826,
-   "matchday": 20,
-   "score": {
-    "away": null,
-    "home": null
-   },
-   "stage": "REGULAR_SEASON",
-   "status": "SCHEDULED",
-   "utcDate": "2027-01-17T00:00:00Z"
+   "status": "TIMED",
+   "utcDate": "2027-01-16T13:00:00Z"
   },
   {
    "away": {
@@ -627,8 +480,155 @@
     "home": null
    },
    "stage": "REGULAR_SEASON",
-   "status": "SCHEDULED",
-   "utcDate": "2027-01-17T00:00:00Z"
+   "status": "TIMED",
+   "utcDate": "2027-01-16T15:15:00Z"
+  },
+  {
+   "away": {
+    "id": 560,
+    "name": "RC Deportivo La Coruña",
+    "shortName": "Deportivo"
+   },
+   "home": {
+    "id": 90,
+    "name": "Real Betis Balompié",
+    "shortName": "Real Betis"
+   },
+   "id": 564826,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-16T17:30:00Z"
+  },
+  {
+   "away": {
+    "id": 86,
+    "name": "Real Madrid CF",
+    "shortName": "Real Madrid"
+   },
+   "home": {
+    "id": 84,
+    "name": "Málaga CF",
+    "shortName": "Málaga"
+   },
+   "id": 564818,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-16T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 77,
+    "name": "Athletic Club",
+    "shortName": "Athletic"
+   },
+   "home": {
+    "id": 82,
+    "name": "Getafe CF",
+    "shortName": "Getafe"
+   },
+   "id": 564824,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-17T13:00:00Z"
+  },
+  {
+   "away": {
+    "id": 285,
+    "name": "Elche CF",
+    "shortName": "Elche"
+   },
+   "home": {
+    "id": 81,
+    "name": "FC Barcelona",
+    "shortName": "Barça"
+   },
+   "id": 564819,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-17T15:15:00Z"
+  },
+  {
+   "away": {
+    "id": 559,
+    "name": "Sevilla FC",
+    "shortName": "Sevilla FC"
+   },
+   "home": {
+    "id": 87,
+    "name": "Rayo Vallecano de Madrid",
+    "shortName": "Rayo Vallecano"
+   },
+   "id": 564825,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-17T17:30:00Z"
+  },
+  {
+   "away": {
+    "id": 95,
+    "name": "Valencia CF",
+    "shortName": "Valencia"
+   },
+   "home": {
+    "id": 558,
+    "name": "RC Celta de Vigo",
+    "shortName": "Celta"
+   },
+   "id": 564823,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-17T20:00:00Z"
+  },
+  {
+   "away": {
+    "id": 79,
+    "name": "CA Osasuna",
+    "shortName": "Osasuna"
+   },
+   "home": {
+    "id": 5335,
+    "name": "Real Racing Club de Santander",
+    "shortName": "Santander"
+   },
+   "id": 564821,
+   "matchday": 20,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-18T20:00:00Z"
   },
   {
    "away": {
@@ -842,7 +842,7 @@
   }
  ],
  "window": {
-  "from": "2026-12-22",
-  "to": "2027-01-28"
+  "from": "2026-12-23",
+  "to": "2027-01-29"
  }
 }

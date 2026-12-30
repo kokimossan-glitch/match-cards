@@ -566,10 +566,31 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-24T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 576,
+    "name": "RC Strasbourg Alsace",
+    "shortName": "Strasbourg"
+   },
+   "home": {
+    "id": 512,
+    "name": "Stade Brestois 29",
+    "shortName": "Brest"
+   },
+   "id": 559564,
+   "matchday": 18,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-29T19:45:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-22",
-  "to": "2027-01-28"
+  "from": "2026-12-23",
+  "to": "2027-01-29"
  }
 }

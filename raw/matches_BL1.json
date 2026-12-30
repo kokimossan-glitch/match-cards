@@ -755,10 +755,31 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-24T18:30:00Z"
+  },
+  {
+   "away": {
+    "id": 19,
+    "name": "Eintracht Frankfurt",
+    "shortName": "Frankfurt"
+   },
+   "home": {
+    "id": 16,
+    "name": "FC Augsburg",
+    "shortName": "Augsburg"
+   },
+   "id": 565939,
+   "matchday": 19,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-29T19:30:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-22",
-  "to": "2027-01-28"
+  "from": "2026-12-23",
+  "to": "2027-01-29"
  }
 }
