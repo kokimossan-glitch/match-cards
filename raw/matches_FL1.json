@@ -587,10 +587,115 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-29T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 524,
+    "name": "Paris Saint-Germain FC",
+    "shortName": "PSG"
+   },
+   "home": {
+    "id": 548,
+    "name": "AS Monaco FC",
+    "shortName": "Monaco"
+   },
+   "id": 559565,
+   "matchday": 18,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-30T16:15:00Z"
+  },
+  {
+   "away": {
+    "id": 519,
+    "name": "AJ Auxerre",
+    "shortName": "Auxerre"
+   },
+   "home": {
+    "id": 1045,
+    "name": "Paris FC",
+    "shortName": "Paris FC"
+   },
+   "id": 559558,
+   "matchday": 18,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-30T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 522,
+    "name": "OGC Nice",
+    "shortName": "Nice"
+   },
+   "home": {
+    "id": 535,
+    "name": "Le Mans FC",
+    "shortName": "Le Mans"
+   },
+   "id": 559561,
+   "matchday": 18,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-30T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 533,
+    "name": "Le Havre AC",
+    "shortName": "Le Havre"
+   },
+   "home": {
+    "id": 532,
+    "name": "Angers SCO",
+    "shortName": "Angers SCO"
+   },
+   "id": 559563,
+   "matchday": 18,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-30T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 546,
+    "name": "Racing Club de Lens",
+    "shortName": "RC Lens"
+   },
+   "home": {
+    "id": 511,
+    "name": "Toulouse FC",
+    "shortName": "Toulouse"
+   },
+   "id": 559566,
+   "matchday": 18,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-30T19:45:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-23",
-  "to": "2027-01-29"
+  "from": "2026-12-24",
+  "to": "2027-01-30"
  }
 }

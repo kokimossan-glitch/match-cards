@@ -5,17 +5,17 @@
    "rows": [
     {
      "draw": 5,
-     "gd": 14,
+     "gd": 15,
      "lost": 1,
-     "played": 17,
-     "points": 38,
+     "played": 18,
+     "points": 41,
      "rank": 1,
      "team": {
       "id": 57,
       "name": "Arsenal FC",
       "shortName": "Arsenal"
      },
-     "won": 11
+     "won": 12
     },
     {
      "draw": 5,
@@ -47,11 +47,25 @@
     },
     {
      "draw": 6,
+     "gd": 10,
+     "lost": 3,
+     "played": 18,
+     "points": 33,
+     "rank": 4,
+     "team": {
+      "id": 64,
+      "name": "Liverpool FC",
+      "shortName": "Liverpool"
+     },
+     "won": 9
+    },
+    {
+     "draw": 6,
      "gd": 13,
      "lost": 4,
      "played": 18,
      "points": 30,
-     "rank": 4,
+     "rank": 5,
      "team": {
       "id": 341,
       "name": "Leeds United FC",
@@ -60,26 +74,40 @@
      "won": 8
     },
     {
-     "draw": 6,
-     "gd": 7,
+     "draw": 8,
+     "gd": 14,
      "lost": 3,
-     "played": 17,
-     "points": 30,
-     "rank": 5,
+     "played": 18,
+     "points": 29,
+     "rank": 6,
      "team": {
-      "id": 64,
-      "name": "Liverpool FC",
-      "shortName": "Liverpool"
+      "id": 402,
+      "name": "Brentford FC",
+      "shortName": "Brentford"
      },
-     "won": 8
+     "won": 7
+    },
+    {
+     "draw": 2,
+     "gd": 7,
+     "lost": 7,
+     "played": 18,
+     "points": 29,
+     "rank": 7,
+     "team": {
+      "id": 61,
+      "name": "Chelsea FC",
+      "shortName": "Chelsea"
+     },
+     "won": 9
     },
     {
      "draw": 7,
-     "gd": 8,
-     "lost": 3,
-     "played": 17,
+     "gd": 5,
+     "lost": 4,
+     "played": 18,
      "points": 28,
-     "rank": 6,
+     "rank": 8,
      "team": {
       "id": 58,
       "name": "Aston Villa FC",
@@ -88,39 +116,11 @@
      "won": 7
     },
     {
-     "draw": 8,
-     "gd": 12,
-     "lost": 3,
-     "played": 17,
-     "points": 26,
-     "rank": 7,
-     "team": {
-      "id": 402,
-      "name": "Brentford FC",
-      "shortName": "Brentford"
-     },
-     "won": 6
-    },
-    {
-     "draw": 2,
-     "gd": 3,
-     "lost": 7,
-     "played": 17,
-     "points": 26,
-     "rank": 8,
-     "team": {
-      "id": 61,
-      "name": "Chelsea FC",
-      "shortName": "Chelsea"
-     },
-     "won": 8
-    },
-    {
-     "draw": 4,
+     "draw": 5,
      "gd": 3,
      "lost": 6,
-     "played": 17,
-     "points": 25,
+     "played": 18,
+     "points": 26,
      "rank": 9,
      "team": {
       "id": 67,
@@ -130,12 +130,26 @@
      "won": 7
     },
     {
+     "draw": 5,
+     "gd": 1,
+     "lost": 6,
+     "played": 18,
+     "points": 26,
+     "rank": 10,
+     "team": {
+      "id": 1044,
+      "name": "AFC Bournemouth",
+      "shortName": "Bournemouth"
+     },
+     "won": 7
+    },
+    {
      "draw": 7,
      "gd": 1,
      "lost": 5,
      "played": 18,
      "points": 25,
-     "rank": 10,
+     "rank": 11,
      "team": {
       "id": 322,
       "name": "Hull City AFC",
@@ -149,7 +163,7 @@
      "lost": 6,
      "played": 18,
      "points": 24,
-     "rank": 11,
+     "rank": 12,
      "team": {
       "id": 73,
       "name": "Tottenham Hotspur FC",
@@ -158,40 +172,12 @@
      "won": 6
     },
     {
-     "draw": 5,
-     "gd": -1,
-     "lost": 6,
-     "played": 17,
-     "points": 23,
-     "rank": 12,
-     "team": {
-      "id": 1044,
-      "name": "AFC Bournemouth",
-      "shortName": "Bournemouth"
-     },
-     "won": 6
-    },
-    {
      "draw": 7,
-     "gd": -7,
+     "gd": -6,
      "lost": 7,
      "played": 18,
      "points": 19,
      "rank": 13,
-     "team": {
-      "id": 62,
-      "name": "Everton FC",
-      "shortName": "Everton"
-     },
-     "won": 4
-    },
-    {
-     "draw": 6,
-     "gd": -6,
-     "lost": 7,
-     "played": 17,
-     "points": 18,
-     "rank": 14,
      "team": {
       "id": 351,
       "name": "Nottingham Forest FC",
@@ -200,12 +186,40 @@
      "won": 4
     },
     {
+     "draw": 7,
+     "gd": -7,
+     "lost": 7,
+     "played": 18,
+     "points": 19,
+     "rank": 14,
+     "team": {
+      "id": 62,
+      "name": "Everton FC",
+      "shortName": "Everton"
+     },
+     "won": 4
+    },
+    {
      "draw": 5,
-     "gd": -9,
-     "lost": 8,
-     "played": 17,
+     "gd": -10,
+     "lost": 9,
+     "played": 18,
      "points": 17,
      "rank": 15,
+     "team": {
+      "id": 66,
+      "name": "Manchester United FC",
+      "shortName": "Man United"
+     },
+     "won": 4
+    },
+    {
+     "draw": 5,
+     "gd": -11,
+     "lost": 9,
+     "played": 18,
+     "points": 17,
+     "rank": 16,
      "team": {
       "id": 71,
       "name": "Sunderland AFC",
@@ -215,11 +229,11 @@
     },
     {
      "draw": 1,
-     "gd": -19,
-     "lost": 11,
-     "played": 17,
+     "gd": -21,
+     "lost": 12,
+     "played": 18,
      "points": 16,
-     "rank": 16,
+     "rank": 17,
      "team": {
       "id": 1076,
       "name": "Coventry City FC",
@@ -228,24 +242,10 @@
      "won": 5
     },
     {
-     "draw": 5,
-     "gd": -12,
-     "lost": 9,
-     "played": 17,
-     "points": 14,
-     "rank": 17,
-     "team": {
-      "id": 66,
-      "name": "Manchester United FC",
-      "shortName": "Man United"
-     },
-     "won": 3
-    },
-    {
      "draw": 7,
-     "gd": -12,
-     "lost": 8,
-     "played": 17,
+     "gd": -13,
+     "lost": 9,
+     "played": 18,
      "points": 13,
      "rank": 18,
      "team": {
@@ -257,9 +257,9 @@
     },
     {
      "draw": 4,
-     "gd": -16,
-     "lost": 10,
-     "played": 17,
+     "gd": -18,
+     "lost": 11,
+     "played": 18,
      "points": 13,
      "rank": 19,
      "team": {
@@ -271,9 +271,9 @@
     },
     {
      "draw": 4,
-     "gd": -17,
-     "lost": 10,
-     "played": 17,
+     "gd": -21,
+     "lost": 11,
+     "played": 18,
      "points": 13,
      "rank": 20,
      "team": {
