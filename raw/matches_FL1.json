@@ -692,10 +692,73 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-30T19:45:00Z"
+  },
+  {
+   "away": {
+    "id": 525,
+    "name": "FC Lorient",
+    "shortName": "Lorient"
+   },
+   "home": {
+    "id": 529,
+    "name": "Stade Rennais FC 1901",
+    "shortName": "Stade Rennais"
+   },
+   "id": 559560,
+   "matchday": 18,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-31T14:00:00Z"
+  },
+  {
+   "away": {
+    "id": 531,
+    "name": "ES Troyes AC",
+    "shortName": "Troyes"
+   },
+   "home": {
+    "id": 516,
+    "name": "Olympique de Marseille",
+    "shortName": "Marseille"
+   },
+   "id": 559562,
+   "matchday": 18,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-31T16:15:00Z"
+  },
+  {
+   "away": {
+    "id": 521,
+    "name": "Lille OSC",
+    "shortName": "Lille"
+   },
+   "home": {
+    "id": 523,
+    "name": "Olympique Lyonnais",
+    "shortName": "Olympique Lyon"
+   },
+   "id": 559559,
+   "matchday": 18,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-01-31T19:45:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-24",
-  "to": "2027-01-30"
+  "from": "2026-12-25",
+  "to": "2027-01-31"
  }
 }
