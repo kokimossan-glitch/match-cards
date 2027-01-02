@@ -434,11 +434,11 @@
    "id": 560724,
    "matchday": 19,
    "score": {
-    "away": null,
-    "home": null
+    "away": 1,
+    "home": 3
    },
    "stage": "REGULAR_SEASON",
-   "status": "TIMED",
+   "status": "FINISHED",
    "utcDate": "2027-01-01T20:00:00Z"
   },
   {
@@ -1448,10 +1448,31 @@
    "stage": "REGULAR_SEASON",
    "status": "TIMED",
    "utcDate": "2027-01-31T16:30:00Z"
+  },
+  {
+   "away": {
+    "id": 66,
+    "name": "Manchester United FC",
+    "shortName": "Man United"
+   },
+   "home": {
+    "id": 402,
+    "name": "Brentford FC",
+    "shortName": "Brentford"
+   },
+   "id": 560763,
+   "matchday": 23,
+   "score": {
+    "away": null,
+    "home": null
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "TIMED",
+   "utcDate": "2027-02-01T20:00:00Z"
   }
  ],
  "window": {
-  "from": "2026-12-25",
-  "to": "2027-01-31"
+  "from": "2026-12-26",
+  "to": "2027-02-01"
  }
 }

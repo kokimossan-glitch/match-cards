@@ -3779,6 +3779,27 @@
    "stage": "REGULAR_SEASON",
    "status": "FINISHED",
    "utcDate": "2026-12-30T20:15:00Z"
+  },
+  {
+   "away": {
+    "id": 62,
+    "name": "Everton FC",
+    "shortName": "Everton"
+   },
+   "home": {
+    "id": 341,
+    "name": "Leeds United FC",
+    "shortName": "Leeds United"
+   },
+   "id": 560724,
+   "matchday": 19,
+   "score": {
+    "away": 1,
+    "home": 3
+   },
+   "stage": "REGULAR_SEASON",
+   "status": "FINISHED",
+   "utcDate": "2027-01-01T20:00:00Z"
   }
  ]
 }

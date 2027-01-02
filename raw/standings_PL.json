@@ -47,31 +47,31 @@
     },
     {
      "draw": 6,
+     "gd": 15,
+     "lost": 4,
+     "played": 19,
+     "points": 33,
+     "rank": 4,
+     "team": {
+      "id": 341,
+      "name": "Leeds United FC",
+      "shortName": "Leeds United"
+     },
+     "won": 9
+    },
+    {
+     "draw": 6,
      "gd": 10,
      "lost": 3,
      "played": 18,
      "points": 33,
-     "rank": 4,
+     "rank": 5,
      "team": {
       "id": 64,
       "name": "Liverpool FC",
       "shortName": "Liverpool"
      },
      "won": 9
-    },
-    {
-     "draw": 6,
-     "gd": 13,
-     "lost": 4,
-     "played": 18,
-     "points": 30,
-     "rank": 5,
-     "team": {
-      "id": 341,
-      "name": "Leeds United FC",
-      "shortName": "Leeds United"
-     },
-     "won": 8
     },
     {
      "draw": 8,
@@ -187,9 +187,9 @@
     },
     {
      "draw": 7,
-     "gd": -7,
-     "lost": 7,
-     "played": 18,
+     "gd": -9,
+     "lost": 8,
+     "played": 19,
      "points": 19,
      "rank": 14,
      "team": {
